@@ -10,7 +10,7 @@ Oferta definida em 14/11/2026:
 - decoração
 - objetos e peças autorais
 
-Fora do escopo: consultoria, que é do Oka Tauá. O `design.md` ainda mistura as duas coisas na tagline e no resumo ("consultoria intelectual criativa"). Ver seção 5.
+Fora do escopo: consultoria, que é do Oka Tauá. O `design.md` misturava as duas coisas na tagline e no resumo; corrigido em 14/11/2026 (seção 5).
 
 ## 2. Relação com Oka Tauá e Garatuja
 Há sobreposição natural: brinquedo pedagógico é infância e educação, território da Garatuja. Regra proposta:
@@ -61,7 +61,7 @@ Retorno de 14/11/2026: gostou da B, mas "falta personalidade". Versões da B com
 | B2 | **Serra, lixa, cola. Aguenta criança.** | Mais humor e liga ao brinquedo. Prende a marca ao universo infantil |
 | B3 | **Cortado, lixado, montado. Sem atalho.** | Mantém a B original e acrescenta atitude |
 
-**Aprovada em 14/11/2026: B3, "Cortado, lixado, montado. Sem atalho."** (B1 e B2 descartadas). Para trocar, editar `TAGLINE` em `tools/build_artesania.py`. Falta atualizar a tagline no `..\monograma\design.md` (fora deste repositório).
+**Aprovada em 14/11/2026: B3, "Cortado, lixado, montado. Sem atalho."** (B1 e B2 descartadas). Para trocar, editar `TAGLINE` em `tools/build_artesania.py`. Aplicada no `..\monograma\design.md` em 14/11/2026 (fora deste repositório, sem git).
 
 ## 5b. Peças geradas (v0.2) em `artesania/`
 Sistema do `design.md`: preto e branco duro, cantos retos, teal como único acento por peça, Archivo Black e Space Grotesk.
@@ -102,7 +102,6 @@ Enquanto for hobby, sem venda, o risco é menor. Vender ou dar em escola muda is
 CNAE a confirmar com o contador: classe 32.40-0 (brinquedos e jogos recreativos) e artefatos de madeira (grupo 16.2). Subclasses exatas não conferi.
 
 ## 7. Pendências
-- Trocar a tagline no `..\monograma\design.md`.
 - Testar a gravação do vetor em sobra de madeira.
 - Baixar JetBrains Mono (metadados), se quiser seguir o sistema à risca.
 - Decidir a nota fiscal dos brinquedos (seção 2).
