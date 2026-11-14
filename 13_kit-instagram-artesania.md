@@ -1,6 +1,6 @@
 # Kit Instagram da Artesania
 
-Rascunho para aprovação, 14/11/2026. Conta **separada** do Oka Tauá, com o sistema do `..\monograma\design.md`. Tom: curto, declarativo, ponto final, sem exclamação, sem emoji (ver design.md). Limites de caracteres conferidos na escrita; confirmar no app.
+Aprovado em 14/11/2026 (textos e peças). @ ainda não verificado. Conta **separada** do Oka Tauá, com o sistema do `..\monograma\design.md`. Tom: curto, declarativo, ponto final, sem exclamação, sem emoji (ver design.md). Limites de caracteres conferidos na escrita; confirmar no app.
 
 **Antes de postar, resolver:** o @ (não verifiquei disponibilidade) e a certificação de brinquedo (ver seção 4).
 
