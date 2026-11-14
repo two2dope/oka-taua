@@ -12,6 +12,21 @@ Premissas, todas ajustáveis:
 
 **Piso de cada pacote = horas estimadas × R$ 70.** As horas já têm folga de 20% para revisão e conversa. Se a sua hora real for outra, mude o valor e refaça a coluna.
 
+### 1b. Correção: horas produtivas por dia (resposta de 14/11/2026: "4 a 6")
+Você tem de **4 a 6 horas** produtivas por dia, não 6 fixas. Com 10 dias de produção por mês, isso são **40 a 60 horas faturáveis**. O R$ 70 por hora só fecha a meta com 6 horas por dia. Com menos, falta renda:
+
+| Horas produtivas por dia | Horas por mês | Hora necessária (Anexo V, R$ 4.150) | Hora necessária (Anexo III, R$ 3.720) | Líquido real se cobrar R$ 70 (Anexo V) |
+|---|---|---|---|---|
+| 4 | 40 | R$ 104 | R$ 93 | cerca de R$ 2.370 |
+| 5 | 50 | R$ 83 | R$ 74 | cerca de R$ 2.960 |
+| 6 | 60 | R$ 69 | R$ 62 | cerca de R$ 3.550 |
+
+Duas saídas, para você escolher:
+- **Piso de R$ 83 por hora** (base de 5 horas, meio do intervalo): fecha a meta com 50 horas por mês, mesmo no Anexo V. Pisos recalculados: A R$ 2.500, B R$ 1.000, C Essencial R$ 3.300, C Completa R$ 5.000, D R$ 3.300, foto/360° R$ 650. Ainda dentro da faixa de mercado de identidade (R$ 1.500 a 6.000).
+- **Manter R$ 70** e aceitar que a meta só chega com 6 horas produtivas por dia, ou com menos imposto (Anexo III) e mais dias de produção.
+
+Recomendação: **R$ 83**, por ser a base realista do seu intervalo. Os preços dos pacotes abaixo seguem em R$ 70 até você decidir. Os orçamentos locais da semana de 23/11 dizem se o mercado aguenta.
+
 ## 2. Os pacotes
 
 ### A. Material pedagógico sob medida
@@ -87,6 +102,6 @@ Em qualquer cenário o limite é a agenda: vender mais de 60 horas por mês exig
 ## 5. O que preciso de você para fechar
 1. ~~A meta de R$ 3.500 é líquida ou bruta?~~ Líquida (14/11/2026).
 2. ~~R$ 70 por hora, como piso, está certo?~~ Confirmado (14/11/2026). Segue sendo cálculo, não pesquisa: validar com os orçamentos locais.
-3. Quantas horas produtivas por dia você tem de verdade? (usei 6)
+3. ~~Quantas horas produtivas por dia?~~ De 4 a 6 (14/11/2026). Ver seção 1b.
 4. Em qual pacote você já tem material para mostrar como portfólio?
 5. Quais pacotes você **quer** vender primeiro? (Pelo público de `01` seção 4, a sugestão é A e B.)
