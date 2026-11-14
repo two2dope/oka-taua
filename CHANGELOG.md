@@ -3,6 +3,7 @@
 Formato livre, mais recente em cima. Datas em 2026.
 
 ## [v1.2-rascunho] 2026-11-14: Artesania
+- v0.3.1: etiqueta refeita com o monograma vetorial em preto sobre o papel (sem fundo preto) e mais folga entre os campos e a moldura.
 - v0.3: tagline B3 aprovada ("Cortado, lixado, montado. Sem atalho.") e monograma TF vetorizado em uma cor (`monograma-tf-1cor-preto.svg` e `-branco.svg`, `tools/vectorize_monograma.py`). Cartão regerado.
 - v0.2: cartão (frente e verso), etiqueta de peça 40x60 e avatar em `artesania/`, com tagline provisória "Corta. Lixa. Monta. Aguenta.". `tools/build_artesania.py`. Fontes Archivo Black e Space Grotesk (OFL) baixadas de `google/fonts`, fora do repositório.
 - `12_identidade-artesania.md`: escopo (brinquedos pedagógicos, decoração, peças autorais; hobby), regra de fronteira com Garatuja, monograma TF como marca, 3 opções de tagline só de marcenaria, cuidados com brinquedo. Sem peças geradas ainda.

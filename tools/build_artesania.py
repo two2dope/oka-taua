@@ -27,6 +27,10 @@ CORNER = '#090909'   # média do fundo com grão
 buf = io.BytesIO(); mono.resize((900, 900), Image.LANCZOS).save(buf, 'PNG', optimize=True)
 MONO_URI = 'data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode()
 
+import re
+_vec = os.path.join(PRJ, 'artesania', 'monograma-tf-1cor-preto.svg')   # gerado por vectorize_monograma.py
+MONO_D = re.search(r' d="([^"]+)"', open(_vec, encoding='utf-8').read()).group(1)
+
 def fmt(v):
     s = ('%.3f' % v).rstrip('0').rstrip('.')
     return s if s not in ('-0', '') else '0'
@@ -54,6 +58,7 @@ SG4, SG6 = sg(400), sg(600)
 
 def T(face, t, x, y, size, fill, ls=0.0, anchor='start'):
     if anchor == 'middle': x -= face.width(t, size, ls) / 2
+    elif anchor == 'end': x -= face.width(t, size, ls)
     return '<path fill="%s" d="%s"/>' % (fill, face.path(t, x, y, size, ls))
 def R(x, y, w, h, fill, extra=''):
     return '<rect x="%s" y="%s" width="%s" height="%s" fill="%s"%s/>' % (fmt(x), fmt(y), fmt(w), fmt(h), fill, extra)
@@ -85,14 +90,21 @@ W, H = 40, 60
 e = bg(W, H, PAPER)
 e += R(0.9, 0.9, W - 1.8, H - 1.8, 'none', ' stroke="%s" stroke-width="0.5"' % BLACK)
 e += '<circle cx="20" cy="5.5" r="1.7" fill="none" stroke="%s" stroke-width="0.4"/>' % BLACK
-e += IMG(9, 10, 22)
-e += T(SG6, 'ARTESANIA', 20, 38.2, 2.9, BLACK, 0.7, 'middle')
-e += T(SG4, 'por Thomáz Firmo', 20, 41.6, 2.2, BLACK, 0, 'middle')
-for i, lab in enumerate(['PEÇA', 'MADEIRA', 'Nº  /  MMXXVI']):
-    y = 48.2 + i * 4.6
-    e += T(SG6, lab, 4.5, y, 1.8, SMOKE, 0.35)
-    x0 = 4.5 + SG6.width(lab, 1.8, 0.35) + 1.2
-    e += R(x0, y + 0.5, 35.5 - x0, 0.3, BLACK)
+# monograma vetorial em preto direto no papel (sem quadrado preto), 26 mm
+e += '<g transform="translate(7 8) scale(%s)"><path fill="%s" fill-rule="evenodd" d="%s"/></g>' % (fmt(26 / 1800.0), BLACK, MONO_D)
+e += T(SG6, 'ARTESANIA', 20, 36.2, 2.9, BLACK, 0.7, 'middle')
+e += T(SG4, 'por Thomáz Firmo', 20, 39.6, 2.2, BLACK, 0, 'middle')
+XL, XR = 6.0, 34.0   # margem interna: 5 mm da moldura
+for i, lab in enumerate(['PEÇA', 'MADEIRA']):
+    y = 45.8 + i * 4.8
+    e += T(SG6, lab, XL, y, 1.8, SMOKE, 0.35)
+    x0 = XL + SG6.width(lab, 1.8, 0.35) + 1.2
+    e += R(x0, y + 0.5, XR - x0, 0.3, BLACK)
+y = 45.8 + 2 * 4.8
+e += T(SG6, 'Nº', XL, y, 1.8, SMOKE, 0.35)
+x0 = XL + SG6.width('Nº', 1.8, 0.35) + 1.2
+e += R(x0, y + 0.5, 11, 0.3, BLACK)
+e += T(SG6, 'MMXXVI', XR, y, 1.8, BLACK, 0.35, 'end')
 out['art-etiqueta'] = page(W, H, e)
 
 for k, v in out.items():
