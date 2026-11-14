@@ -16,7 +16,7 @@ PRJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(OUT, exist_ok=True)
 
 BLACK, WHITE, TEAL, PAPER, SMOKE = '#000000', '#FFFFFF', '#005B7F', '#EFE7DA', '#5B5D60'
-TAGLINE = ['CORTA.', 'LIXA.', 'MONTA.', 'AGUENTA.']   # proposta de trabalho, aguarda aprovação
+TAGLINE = ['CORTADO.', 'LIXADO.', 'MONTADO.', 'SEM ATALHO.']   # B3, aprovada em 14/11/2026
 CONTATO = dict(zap='(19) 99607-0150', mail='okatauaestudio@gmail.com', cidade='Mogi Guaçu, SP')
 BL = 3
 

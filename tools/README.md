@@ -21,3 +21,8 @@ Os argumentos podem variar por script; ler o cabeçalho de cada um. Para PNG dos
 python tools/build_artesania.py  fonts_art  artesania
 ```
 `fonts_art/` com `ArchivoBlack-Regular.ttf` e `SpaceGrotesk[wght].ttf` (renomeada para `SpaceGrotesk-wght.ttf`), ambas OFL, do `google/fonts`. Edite `TAGLINE` e `CONTATO` no script.
+
+```bash
+python tools/vectorize_monograma.py  ../monograma/tf-monograma-3000.png  artesania
+```
+Requer `potracer` e `numpy`. Gera o monograma em uma cor (preto e branco).

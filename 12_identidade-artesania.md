@@ -1,6 +1,6 @@
 # Artesania: linha de marcenaria de Thomáz Firmo
 
-Versão 0.2, 14/11/2026. Rascunho para aprovação. A Artesania usa o sistema **independente** `..\monograma\design.md` (brutalismo orgânico). Não mistura com o sistema do Oka Tauá (ver `05_memory-card-marca.md`).
+Versão 0.3, 14/11/2026. Tagline e vetorização aprovadas. A Artesania usa o sistema **independente** `..\monograma\design.md` (brutalismo orgânico). Não mistura com o sistema do Oka Tauá (ver `05_memory-card-marca.md`).
 
 ## 1. O que é
 Linha pessoal de marcenaria, assinada por Thomáz Firmo. Hoje é **hobby e portfólio**, sem venda regular.
@@ -57,11 +57,11 @@ Retorno de 14/11/2026: gostou da B, mas "falta personalidade". Versões da B com
 
 | # | Tagline | Leitura |
 |---|---|---|
-| B1 | **Corta. Lixa. Monta. Aguenta.** | A B vira comando e ganha um fecho que promete durabilidade. Em Archivo Black, em quatro linhas, é bruta e direta. **Usada nas peças** (provisória) |
+| B1 | **Corta. Lixa. Monta. Aguenta.** | A B vira comando e ganha um fecho que promete durabilidade. Em Archivo Black, em quatro linhas, é bruta e direta. Descartada |
 | B2 | **Serra, lixa, cola. Aguenta criança.** | Mais humor e liga ao brinquedo. Prende a marca ao universo infantil |
 | B3 | **Cortado, lixado, montado. Sem atalho.** | Mantém a B original e acrescenta atitude |
 
-Recomendação: **B1**. Para trocar, editar `TAGLINE` em `tools/build_artesania.py`.
+**Aprovada em 14/11/2026: B3, "Cortado, lixado, montado. Sem atalho."** (B1 e B2 descartadas). Para trocar, editar `TAGLINE` em `tools/build_artesania.py`. Falta atualizar a tagline no `..\monograma\design.md` (fora deste repositório).
 
 ## 5b. Peças geradas (v0.2) em `artesania/`
 Sistema do `design.md`: preto e branco duro, cantos retos, teal como único acento por peça, Archivo Black e Space Grotesk.
@@ -69,7 +69,7 @@ Sistema do `design.md`: preto e branco duro, cantos retos, teal como único acen
 | Peça | Tamanho | Observação |
 |---|---|---|
 | `art-cartao-frente` | 90 x 50 mm | Preto, monograma TF sem redesenho, `ARTESANIA`, `por Thomáz Firmo`, filete teal |
-| `art-cartao-verso` | 90 x 50 mm | Branco, regra grossa, tagline B1 em Archivo Black, "AGUENTA." em teal, contato |
+| `art-cartao-verso` | 90 x 50 mm | Branco, regra grossa, tagline B3 em Archivo Black, "SEM ATALHO." em teal, contato |
 | `art-etiqueta` | 40 x 60 mm | Papel Paper `#EFE7DA`, furo, moldura preta, campos de PEÇA, MADEIRA e Nº/ano para preencher à mão |
 | `art-avatar.png` | 1080 px | Círculo com o monograma, para Instagram ou Google da Artesania |
 | `monograma-tf-1200.png` | 1200 px | Cópia reduzida do original, usada nas peças |
@@ -80,8 +80,16 @@ Limites:
 - O PNG original tem uma faixa de preto puro na base e grão cinza no resto. Cortei a faixa e a borda lateral para o quadrado do monograma não aparecer no cartão. Em impressão com tinta preta chapada, uma leve diferença entre o quadrado e o fundo ainda pode aparecer. Prova impressa resolve.
 - JetBrains Mono (metadado do sistema) não foi baixada. Os campos da etiqueta usam Space Grotesk.
 - Contato do cartão usa o WhatsApp e o e-mail do estúdio. Confirmar se a Artesania usa os mesmos.
-- Vetorização do monograma em uma cor (para laser, ferro e carimbo) segue pendente de aprovação.
+- Vetorização aprovada em 14/11/2026 (ver 5c).
 
+
+## 5c. Monograma vetorial em uma cor
+Aprovado em 14/11/2026. Arquivos em `artesania/`: `monograma-tf-1cor-preto.svg` e `monograma-tf-1cor-branco.svg` (20 curvas fechadas, 1800 x 1800).
+- Traçado fiel, gerado por `tools/vectorize_monograma.py` (potrace sobre a caligrafia branca). Não redesenhei nada.
+- Só a caligrafia branca virou forma. **A sombra teal fica de fora**, porque uma cor só não carrega os dois tons. Para gravação a laser, ferro de marcar ou carimbo, a ausência da sombra é o esperado.
+- Preservou o aspecto de pincel seco (bordas irregulares). Se a gravação for em tamanho pequeno, testar em sobra de madeira: filetes muito finos podem não aguentar o ferro. Para laser, aguentam melhor.
+- Para ferro de marcar, o fabricante pede o desenho em SVG ou DXF, em geral invertido (espelhado). Confirmar com ele.
+- Tamanho mínimo sugerido para gravação: 25 mm de largura, a testar. O mínimo de 152 px do `design.md` vale para tela.
 
 ## 6. Cuidados com brinquedo (verificar antes de vender)
 Brinquedo para criança tem exigência de segurança no Brasil. Não sou fonte oficial; conferir no Inmetro e com o contador:
@@ -94,8 +102,8 @@ Enquanto for hobby, sem venda, o risco é menor. Vender ou dar em escola muda is
 CNAE a confirmar com o contador: classe 32.40-0 (brinquedos e jogos recreativos) e artefatos de madeira (grupo 16.2). Subclasses exatas não conferi.
 
 ## 7. Pendências
-- Aprovar a tagline (B1, B2, B3 ou outra) e trocar no `design.md`.
-- Aprovar a vetorização do monograma em uma cor.
+- Trocar a tagline no `..\monograma\design.md`.
+- Testar a gravação do vetor em sobra de madeira.
 - Baixar JetBrains Mono (metadados), se quiser seguir o sistema à risca.
 - Decidir a nota fiscal dos brinquedos (seção 2).
 - Checar certificação de brinquedos antes da primeira venda.
