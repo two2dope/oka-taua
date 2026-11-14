@@ -120,4 +120,40 @@ av.paste(mono.resize((int(S * 0.88),) * 2, Image.LANCZOS), (int(S * 0.06), int(S
 m = Image.new('L', (S, S), 0); ImageDraw.Draw(m).ellipse((0, 0, S - 1, S - 1), fill=255)
 av2 = Image.new('RGBA', (S, S), (0, 0, 0, 0)); av2.paste(av, mask=m)
 av2.save(os.path.join(OUT, 'art-avatar.png'), optimize=True)
-print('artesania', len(out) + 1)
+
+# ---- Instagram da Artesania e selo para fotos (px, sem sangria) ----
+def pxsvg(W, H, body):
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d">%s</svg>' % (W, H, W, H, body)
+def mono_px(x, y, size, fill):
+    return '<g transform="translate(%s %s) scale(%s)"><path fill="%s" fill-rule="evenodd" d="%s"/></g>' % (fmt(x), fmt(y), fmt(size / 1800.0), fill, MONO_D)
+def rect(x, y, w, h, fill): return R(x, y, w, h, fill)
+
+px = {}
+# Selo para fotos: transparente, para cantos de foto (branco e preto)
+for nome, cor in (('branco', WHITE), ('preto', BLACK)):
+    b = mono_px(0, 0, 200, cor)
+    b += T(SG6, 'ARTESANIA', 215, 98, 38, cor, 9)
+    b += T(SG4, 'por Thomáz Firmo', 215, 148, 30, cor)
+    px['art-selo-' + nome] = pxsvg(640, 200, b)
+
+# Post 1: apresentação com a tagline
+b = rect(0, 0, 1080, 1350, WHITE) + rect(0, 90, 1080, 9, BLACK)
+for i, w in enumerate(TAGLINE):
+    b += T(AB, w, 90, 330 + i * 118, 112, TEAL if i == len(TAGLINE) - 1 else BLACK, -2)
+b += mono_px(730, 920, 290, BLACK)
+b += T(SG6, 'ARTESANIA', 90, 1215, 44, BLACK, 11)
+b += T(SG4, 'por Thomáz Firmo', 90, 1268, 34, BLACK)
+px['art-ig-post-01'] = pxsvg(1080, 1350, b)
+
+# Capas de destaque 1080x1920
+for n, (rot) in enumerate(['BRINQUEDOS', 'DECORAÇÃO', 'PEÇAS', 'PROCESSO', 'CONTATO'], 1):
+    b = rect(0, 0, 1080, 1920, CORNER) + mono_px(340, 600, 400, WHITE)
+    b += T(AB, rot, 540, 1110, 76, WHITE, -1, 'middle')
+    b += rect(480, 1160, 120, 9, '#4A8AA3')
+    b += T(SG6, '%02d' % n, 540, 1240, 34, WHITE, 8, 'middle')
+    px['art-ig-destaque-%d-%s' % (n, rot.lower().replace('ç', 'c').replace('ã', 'a'))] = pxsvg(1080, 1920, b)
+
+for k, v in px.items():
+    sp = os.path.join(OUT, k + '.svg'); open(sp, 'w', encoding='utf-8').write(v)
+    pymupdf.open(sp)[0].get_pixmap(matrix=pymupdf.Matrix(1, 1), alpha=True).save(os.path.join(OUT, k + '.png'))
+print('artesania', len(out) + 1 + len(px))

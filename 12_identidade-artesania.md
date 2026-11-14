@@ -42,7 +42,7 @@ Mínimo necessário, por ordem de uso:
 4. **Cartão ou tag de embalagem:** preto e branco duro, uma cor de acento (teal ou umber, nunca as duas).
 5. **Ficha de segurança do brinquedo** (ver seção 6).
 
-Cartão, etiqueta e avatar geradas na v0.2 (seção 5b). Selo para fotos e gravação em vetor seguem pendentes.
+Cartão, etiqueta e avatar geradas na v0.2 (seção 5b). Selo para fotos e Instagram na v0.4 (doc 13). Falta testar a gravação em madeira.
 
 ## 5. Tagline
 A atual do `design.md`: "Artesania densa. Execução cabulosa. Consultoria intelectual criativa." Inclui consultoria, que não é da Artesania. Opções só de marcenaria, no tom do sistema (curto, declarativo, ponto final, sem exclamação):
