@@ -70,7 +70,7 @@ Sistema do `design.md`: preto e branco duro, cantos retos, teal como único acen
 |---|---|---|
 | `art-cartao-frente` | 90 x 50 mm | Preto, monograma TF sem redesenho, `ARTESANIA`, `por Thomáz Firmo`, filete teal |
 | `art-cartao-verso` | 90 x 50 mm | Branco, regra grossa, tagline B3 em Archivo Black, "SEM ATALHO." em teal, contato |
-| `art-etiqueta` | 40 x 60 mm | Papel Paper `#EFE7DA`, furo, moldura preta, monograma vetorial em preto direto no papel (sem quadrado preto), campos PEÇA, MADEIRA e Nº para preencher à mão, ano MMXXVI impresso. Refeita em 14/11/2026: campos com 5 mm de folga da moldura |
+| `art-etiqueta` | 40 x 60 mm | Papel Paper `#EFE7DA`, furo, moldura preta, monograma vetorial em preto direto no papel (sem quadrado preto), campos PEÇA, MADEIRA e Nº para preencher à mão, ano MMXXVI impresso. Refeita e **aprovada em 14/11/2026**: campos com 5 mm de folga da moldura |
 | `art-avatar.png` | 1080 px | Círculo com o monograma, para Instagram ou Google da Artesania |
 | `monograma-tf-1200.png` | 1200 px | Cópia reduzida do original, usada nas peças |
 
