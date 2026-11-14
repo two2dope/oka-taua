@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oka Tauá — AR Board, lote 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F2F2; --surface:#ffffff; --ink:#2b1f24; --muted:#5f5650; --line:#d9d4cf; --aroeira:#734959;
+  --ok-fg:#065f46; --ok-bg:#ecfdf5; --no-fg:#991b1b; --no-bg:#fef2f2; --wait-fg:#92400e; --wait-bg:#fffbeb;
+  --stage:#F2F2F2;
+  --serif:"Fraunces",Georgia,serif; --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#1d1619; --surface:#291f24; --ink:#f3ecef; --muted:#c9bcc2; --line:#4a3b42; --aroeira:#e3b9cb;
+    --ok-fg:#a7f3d0; --ok-bg:#064e3b; --no-fg:#fecaca; --no-bg:#7f1d1d; --wait-fg:#fde68a; --wait-bg:#78350f; --stage:#F2F2F2}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header{padding:36px 0 14px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,5vw,44px);line-height:1.08;margin:0 0 8px;color:var(--aroeira);font-variation-settings:"SOFT" 100}
+.lede{max-width:70ch;margin:0 0 8px}
+.keys{font-size:13px;color:var(--muted)}
+kbd{font-family:ui-monospace,Consolas,monospace;font-size:12px;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--surface)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.count{display:flex;gap:8px;flex-wrap:wrap;font-variant-numeric:tabular-nums;font-size:14px}
+.count span{padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button,.export{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:500;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--aroeira);color:#fff;border-color:var(--aroeira)}
+@media (prefers-color-scheme: dark){.filters button[aria-pressed="true"]{color:#2b1f24}}
+.export{background:var(--aroeira);color:#fff;border-color:var(--aroeira)}
+@media (prefers-color-scheme: dark){.export{color:#2b1f24}}
+.filters button:active,.export:active,.act:active{transform:scale(.97)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;padding:20px 0 30px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;outline:none}
+.card:focus-visible{border-color:var(--aroeira);box-shadow:0 0 0 3px rgba(115,73,89,.3)}
+.card[data-status="A"]{border-color:var(--ok-fg)}
+.card[data-status="R"]{border-color:var(--no-fg)}
+.card[data-status="S"]{border-color:var(--wait-fg)}
+.stage{background:var(--stage);display:flex;align-items:center;justify-content:center;padding:16px;min-height:200px;border-bottom:1px solid var(--line)}
+.stage svg{width:100%;max-width:340px;height:auto}
+.info{padding:12px 14px 4px}
+.tit{font-weight:700;font-size:15px;margin:0 0 2px;display:flex;gap:8px;align-items:center}
+.n{display:inline-flex;min-width:26px;height:26px;border-radius:50%;background:var(--aroeira);color:#fff;font-size:13px;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+@media (prefers-color-scheme: dark){.n{color:#2b1f24}}
+.why{font-size:13px;color:var(--muted);margin:2px 0 8px}
+.badge{margin-left:auto;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;display:none}
+.card[data-status="A"] .badge{display:inline-block;background:var(--ok-bg);color:var(--ok-fg)}
+.card[data-status="R"] .badge{display:inline-block;background:var(--no-bg);color:var(--no-fg)}
+.card[data-status="S"] .badge{display:inline-block;background:var(--wait-bg);color:var(--wait-fg)}
+.actions{display:flex;gap:6px;padding:4px 14px 8px}
+.act{flex:1;min-height:44px;border-radius:12px;border:2px solid transparent;font:inherit;font-weight:700;cursor:pointer;transition:transform .12s ease}
+.act.ok{background:var(--ok-bg);color:var(--ok-fg);border-color:var(--ok-fg)}
+.act.no{background:var(--no-bg);color:var(--no-fg);border-color:var(--no-fg)}
+.act.wait{background:var(--wait-bg);color:var(--wait-fg);border-color:var(--wait-fg)}
+.act[aria-pressed="true"]{box-shadow:inset 0 0 0 2px currentColor}
+.card textarea{margin:0 14px 14px;width:calc(100% - 28px);min-height:60px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;padding:8px;resize:vertical}
+.card textarea:focus-visible{outline:2px solid var(--aroeira)}
+section.extra{border-top:1px solid var(--line);padding:26px 0 60px}
+h2{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 6px;color:var(--aroeira);font-variation-settings:"SOFT" 100}
+pre{white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;overflow:auto}
+.copy{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;margin-bottom:12px}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);max-width:640px;width:92%}
+dialog textarea{width:100%;min-height:240px;font-family:ui-monospace,Consolas,monospace;font-size:12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>AR Board · lote 4<br>convergência do lockup, linhas e avatar</h1>
+    <p class="lede">Lote 4 converge. Cards 1 a 4: o lockup principal (positivo e negativo) com <b>barras que esmaecem</b>, a nuance de tons que você gostou. Cards 5 a 7: as <b>linhas horizontais</b> de borda a borda como sistema, em três intensidades. Cards 8 a 10: <b>avatar</b> circular em 3 tamanhos. Cards 11 e 12: Garatuja. Em cada card decida <b>Aprovar</b>, <b>Rejeitar</b> ou <b>Standby</b> e escreva <b>por quê</b>.</p>
+    <p class="keys">Atalhos com um card em foco: <kbd>A</kbd> aprovar · <kbd>R</kbd> rejeitar · <kbd>S</kbd> standby · <kbd>←</kbd><kbd>→</kbd> navegar. No fim, clique em <b>Terminei</b> e cole o resultado no chat.</p>
+  </div>
+</header>
+
+<div class="bar" role="region" aria-label="Resumo e filtros">
+  <div class="wrap">
+    <div class="count" aria-live="polite" id="count"></div>
+    <div class="filters" role="group" aria-label="Filtrar">
+      <button type="button" data-f="all" aria-pressed="true">Todos</button>
+      <button type="button" data-f="P" aria-pressed="false">Pendentes</button>
+      <button type="button" data-f="A" aria-pressed="false">✓ Aprovados</button>
+      <button type="button" data-f="R" aria-pressed="false">✗ Rejeitados</button>
+      <button type="button" data-f="S" aria-pressed="false">⏳ Standby</button>
+    </div>
+    <button type="button" class="export" id="export">Terminei · copiar decisões</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+
+  <section class="extra">
+    <h2>Prompts para o Nano Banana (Gemini), mesmos do lote 1</h2>
+    <p class="keys">Esta sessão não chama o Nano Banana. Cole estes prompts no Gemini, gere imagens, e traga as que gostar para a próxima rodada. Eles servem para <b>textura e atmosfera</b>, não para o logo final (logo se desenha em vetor).</p>
+    <button type="button" class="copy" data-copy="p1">Copiar prompt 1 · parede de taipa</button>
+    <pre id="p1">Textura de parede de taipa de pilão vista de frente, em luz natural suave de fim de tarde. Camadas horizontais de terra em tons de ocre, barro vermelho e palha, com pequenas fissuras e grão fino. Composição plana, sem pessoas, sem objetos, sem grafismos ou padrões indígenas. Paleta limitada: #A66151, #BF8E63, #D9BD8B, #F2F2F2, #734959. Estilo fotográfico documental, foco total, formato quadrado 1:1.</pre>
+    <button type="button" class="copy" data-copy="p2">Copiar prompt 2 · mutirão (blocos)</button>
+    <pre id="p2">Composição abstrata de blocos retangulares com cantos levemente arredondados, dispostos em grade irregular como uma colcha de retalhos feita de materiais crus (papel, tecido, argila seca). Cores: #734959, #7BA1A6, #838973, #D9BD8B, #BF8E63 sobre fundo #F2F2F2. Sem texto, sem rostos, sem símbolos étnicos. Luz difusa, sombra suave, vista de cima, formato 4:5.</pre>
+    <button type="button" class="copy" data-copy="p3">Copiar prompt 3 · mãos no barro</button>
+    <pre id="p3">Fotografia de duas mãos modelando argila avermelhada sobre mesa de madeira clara, vista de cima, luz de janela, tons terrosos, fundo desfocado em #F2F2F2. Sem rosto, sem joias, sem logotipos. Estilo editorial calmo, profundidade rasa, grão de filme sutil, formato 4:5.</pre>
+  </section>
+</main>
+
+<dialog id="dlg">
+  <h2>Suas decisões</h2>
+  <p id="dlgWarn" style="display:none;color:var(--wait-fg);background:var(--wait-bg);padding:8px 10px;border-radius:10px;font-size:14px"></p>
+  <p id="dlgMsg" style="font-size:14px">Copie o texto abaixo e cole no chat.</p>
+  <textarea id="dlgText" readonly></textarea>
+  <p style="display:flex;gap:8px;flex-wrap:wrap">
+    <button type="button" class="copy" id="dlgCopy">Copiar</button>
+    <button type="button" class="copy" id="dlgClose">Fechar</button>
+  </p>
+</dialog>
+<div class="sr" aria-live="polite" id="live"></div>
+
+<script>
+(function(){
+  var C={aro:'#734959',rio:'#7BA1A6',palha:'#D9BD8B',ocre:'#BF8E63',barro:'#A66151',arg:'#F2F2F2',mata:'#838973'};
+  var SER="font-family=\"Fraunces, Georgia, serif\" style=\"font-variation-settings:'SOFT' 100,'opsz' 144\"";
+  var SAN="font-family=\"DM Sans, system-ui, sans-serif\"";
+  function wm(x,y,size,fill,o){o=o||{};return '<text class="wm" data-drop="'+(o.drop||'')+'" data-k="'+(o.k||'')+'" data-stop="" x="'+x+'" y="'+y+'" '+(o.anchor?'text-anchor="'+o.anchor+'" ':'')+SER+' font-weight="'+(o.w||500)+'" font-size="'+size+'" fill="'+fill+'">'+(o.text||'oka taua')+'</text>'}
+  function bar(x,y,w,h,fill,op){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+(h/2)+'" fill="'+fill+'"'+(op?' fill-opacity="'+op+'"':'')+'/>'}
+  function desc(x,y,txt,fill,anchor,size){return '<text x="'+x+'" y="'+y+'" '+(anchor?'text-anchor="'+anchor+'" ':'')+SAN+' font-size="'+(size||13)+'" font-weight="500" letter-spacing="4" fill="'+fill+'">'+txt+'</text>'}
+  var BG=function(fill){return '<rect x="0" y="0" width="360" height="170" rx="10" fill="'+fill+'"/>'};
+  function hl(y,h,fill,op){return '<rect x="0" y="'+y+'" width="360" height="'+h+'" fill="'+fill+'"'+(op?' fill-opacity="'+op+'"':'')+'/>'}
+  // lockup base: positivo ou negativo, barras em 3 tons
+  function lock(neg,b){
+    var tx=neg?C.arg:C.aro, dr=neg?C.palha:C.ocre, ds=neg?C.palha:C.aro;
+    return '<svg viewBox="0 0 360 170">'+(neg?BG(C.aro):'')+wm(30,88,72,tx,{drop:dr,k:0.075})+desc(34,114,'ESTÚDIO CRIATIVO',ds,null,12)+bar(34,128,40,6,b[0][0],b[0][1])+bar(78,128,70,6,b[1][0],b[1][1])+bar(152,128,24,6,b[2][0],b[2][1])+'</svg>';
+  }
+  // avatares: desenhados em 100x100 e escalados
+  function av(kind,s,tx,ty){
+    var g='<g transform="translate('+tx+' '+ty+') scale('+s+')"><circle cx="50" cy="50" r="50" fill="'+C.aro+'"/>';
+    if(kind==='ot') g+='<text x="50" y="68" text-anchor="middle" '+SER+' font-weight="500" font-size="58" fill="'+C.arg+'">ot</text>';
+    if(kind==='oka') g+='<text x="50" y="66" text-anchor="middle" '+SER+' font-weight="500" font-size="52" fill="'+C.arg+'">oka</text>';
+    if(kind==='full') g+='<text x="50" y="52" text-anchor="middle" '+SER+' font-weight="500" font-size="19" fill="'+C.arg+'">oka tauá</text>'+bar(30,62,16,2.4,C.palha)+bar(49,62,24,2.4,C.palha,0.6)+bar(76,62,8,2.4,C.palha,0.3);
+    return g+'</g>';
+  }
+  function avs(kind){return '<svg viewBox="0 0 360 170">'+av(kind,1.3,45,20)+av(kind,0.5,205,60)+av(kind,0.28,286,71)+'</svg>'}
+
+  var cards=[
+   {t:'Positivo: verde que esmaece', w:'Primeira barra em Mata cheia, depois a mesma cor em 60% e 30%. Nuance de tom e a barra verde que você gostou.',
+    s:lock(false,[[C.mata],[C.mata,0.6],[C.mata,0.3]])},
+   {t:'Positivo: paleta suavizada', w:'Mata, Barro e Rio, mas as duas últimas com opacidade. Mantém a cor sem competir com o nome.',
+    s:lock(false,[[C.mata],[C.barro,0.7],[C.rio,0.55]])},
+   {t:'Positivo: do verde à palha', w:'Mata, Ocre, Palha: do mais escuro ao mais claro. Tons de terra, degradê em barras.',
+    s:lock(false,[[C.mata],[C.ocre],[C.palha]])},
+   {t:'Negativo: palha que esmaece', w:'Fusão 3 + 9 com a nuance tonal do card 3: palha cheia e depois 60% e 30%.',
+    s:lock(true,[[C.palha],[C.palha,0.6],[C.palha,0.3]])},
+   {t:'Negativo com linhas de borda a borda', w:'Linhas finas no pé, de ponta a ponta, em tons de palha. Adoção das "linhas horizontais" do card 7 como sistema.',
+    s:'<svg viewBox="0 0 360 170">'+BG(C.aro)+wm(30,84,72,C.arg,{drop:C.palha,k:0.075})+desc(34,110,'ESTÚDIO CRIATIVO',C.palha,null,12)+hl(138,2.5,C.palha)+hl(147,2.5,C.palha,0.6)+hl(156,2.5,C.palha,0.3)+'</svg>'},
+   {t:'Positivo com linhas de borda a borda', w:'Mesma ideia em argila clara. Linhas em Mata, Ocre e Palha.',
+    s:'<svg viewBox="0 0 360 170">'+wm(30,84,72,C.aro,{drop:C.ocre,k:0.075})+desc(34,110,'ESTÚDIO CRIATIVO',C.aro,null,12)+hl(138,2.5,C.mata)+hl(147,2.5,C.ocre)+hl(156,2.5,C.palha)+'</svg>'},
+   {t:'Uma linha só, sem barras', w:'Mínimo absoluto: uma linha fina de ponta a ponta sob o descritor. Teste de "elegante, não chique".',
+    s:'<svg viewBox="0 0 360 170">'+wm(30,84,72,C.aro,{drop:C.ocre,k:0.075})+desc(34,110,'ESTÚDIO CRIATIVO',C.aro,null,12)+hl(130,1.6,C.aro,0.4)+'</svg>'},
+   {t:'Avatar: monograma "ot"', w:'Círculo aroeira, duas letras, mostrado em três tamanhos (Instagram, Google, favicon).',
+    s:avs('ot')},
+   {t:'Avatar: "oka"', w:'Só a primeira palavra, grande. O nome completo aparece no nome do perfil.',
+    s:avs('oka')},
+   {t:'Avatar: nome completo pequeno', w:'"oka tauá" numa linha dentro do círculo, com barras. Mais fiel, mais frágil em tamanho pequeno.',
+    s:avs('full')},
+   {t:'Garatuja negativa com faixas', w:'Card 12 mais as linhas do card 7, agora finas e de borda a borda.',
+    s:'<svg viewBox="0 0 360 170">'+BG(C.aro)+'<text x="30" y="82" '+SER+' font-style="italic" font-weight="500" font-size="68" fill="'+C.arg+'">garatuja</text>'+desc(34,108,'MATERIAL PEDAGÓGICO',C.palha,null,11)+'<text x="34" y="128" '+SAN+' font-size="12" fill="'+C.palha+'">por oka tauá</text>'+hl(138,2.5,C.palha)+hl(147,2.5,C.palha,0.6)+hl(156,2.5,C.palha,0.3)+'</svg>'},
+   {t:'Garatuja positiva, barras tonais', w:'Card 11 com barras em Barro que esmaecem, mesma lógica do lockup principal.',
+    s:'<svg viewBox="0 0 360 170"><text x="30" y="84" '+SER+' font-style="italic" font-weight="500" font-size="68" fill="'+C.barro+'">garatuja</text>'+desc(34,110,'MATERIAL PEDAGÓGICO',C.aro,null,11)+bar(34,122,40,6,C.barro)+bar(78,122,56,6,C.barro,0.6)+bar(138,122,16,6,C.barro,0.3)+'<text x="34" y="150" '+SAN+' font-size="12" fill="'+C.aro+'">por oka tauá</text></svg>'}
+  ];
+
+  var STORE='okataua-arboard-4';
+  var state={}; // id -> {s: 'A'|'R'|'S'|'', c: ''}
+  try{var raw=localStorage.getItem(STORE); if(raw) state=JSON.parse(raw)||{};}catch(e){}
+  function save(){try{localStorage.setItem(STORE,JSON.stringify(state))}catch(e){}}
+  function get(i){return state[i]||(state[i]={s:'',c:''})}
+
+  var grid=document.getElementById('grid'), filter='all';
+  cards.forEach(function(c,i){
+    var id=i+1, a=document.createElement('article');
+    a.className='card'; a.tabIndex=0; a.dataset.id=id; a.dataset.status=get(id).s;
+    a.setAttribute('role','group'); a.setAttribute('aria-label','Variação '+id+': '+c.t);
+    a.innerHTML=
+      '<div class="stage">'+c.s+'</div>'+
+      '<div class="info"><p class="tit"><span class="n">'+id+'</span>'+c.t+'<span class="badge"></span></p><p class="why">'+c.w+'</p></div>'+
+      '<div class="actions">'+
+        '<button type="button" class="act ok" data-a="A" aria-pressed="false">✓ Aprovar</button>'+
+        '<button type="button" class="act no" data-a="R" aria-pressed="false">✗ Rejeitar</button>'+
+        '<button type="button" class="act wait" data-a="S" aria-pressed="false">⏳ Standby</button>'+
+      '</div>'+
+      '<textarea aria-label="Por quê? Comentário da variação '+id+'" placeholder="Por quê? (ex.: a fita de retalhos funciona, mas as cores brigam com o nome)"></textarea>';
+    grid.appendChild(a);
+    a.querySelector('textarea').value=get(id).c;
+    paint(a);
+  });
+
+  function paint(a){
+    var id=a.dataset.id, st=get(id).s;
+    a.dataset.status=st;
+    a.querySelectorAll('.act').forEach(function(b){b.setAttribute('aria-pressed', b.dataset.a===st?'true':'false')});
+    var bd=a.querySelector('.badge'); bd.textContent = st==='A'?'✓ Aprovado': st==='R'?'✗ Rejeitado': st==='S'?'⏳ Standby':'';
+  }
+  function setStatus(a,s){
+    var id=a.dataset.id, cur=get(id);
+    cur.s = (cur.s===s)?'':s; save(); paint(a); counts(); applyFilter();
+    document.getElementById('live').textContent='Variação '+id+': '+(cur.s||'sem decisão');
+  }
+  function counts(){
+    var n={A:0,R:0,S:0,P:0};
+    cards.forEach(function(_,i){var s=get(i+1).s; n[s||'P']++});
+    document.getElementById('count').innerHTML=
+      '<span>✓ Aprovados <b>'+n.A+'</b></span><span>✗ Rejeitados <b>'+n.R+'</b></span><span>⏳ Standby <b>'+n.S+'</b></span><span>Pendentes <b>'+n.P+'</b></span>';
+  }
+  function applyFilter(){
+    grid.querySelectorAll('.card').forEach(function(a){
+      var s=get(a.dataset.id).s||'P';
+      a.hidden = !(filter==='all'||filter===s);
+    });
+  }
+  grid.addEventListener('click',function(e){
+    var b=e.target.closest('.act'); if(!b) return;
+    setStatus(b.closest('.card'), b.dataset.a);
+  });
+  grid.addEventListener('input',function(e){
+    if(e.target.tagName!=='TEXTAREA') return;
+    get(e.target.closest('.card').dataset.id).c=e.target.value; save();
+  });
+  document.addEventListener('keydown',function(e){
+    var t=e.target;
+    if(t.tagName==='TEXTAREA'||t.tagName==='INPUT') return;
+    if(e.ctrlKey||e.metaKey||e.altKey) return;
+    var card=t.closest&&t.closest('.card'); if(!card) return;
+    var k=e.key.toLowerCase();
+    if(k==='a'||k==='r'||k==='s'){e.preventDefault(); setStatus(card,k.toUpperCase());}
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+      var vis=[].slice.call(grid.querySelectorAll('.card')).filter(function(x){return !x.hidden});
+      var i=vis.indexOf(card), j=i+(e.key==='ArrowRight'?1:-1);
+      if(vis[j]){e.preventDefault(); vis[j].focus();}
+    }
+  });
+  document.querySelectorAll('.filters button').forEach(function(b){
+    b.addEventListener('click',function(){
+      filter=b.dataset.f;
+      document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      applyFilter();
+    });
+  });
+
+  // exportação com fallback duplo
+  // sem alert/confirm: iframes isolados bloqueiam os dois e a função aborta em silêncio
+  function tryCopy(txt,done){
+    function viaExec(){
+      var ok=false;
+      try{
+        var ta=document.createElement('textarea'); ta.value=txt; ta.setAttribute('readonly','');
+        ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+        ok=document.execCommand('copy'); document.body.removeChild(ta);
+      }catch(e){ok=false}
+      done(ok);
+    }
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){done(true)},viaExec);
+      } else viaExec();
+    }catch(e){viaExec()}
+  }
+  function showDialog(txt,warn){
+    var dlg=document.getElementById('dlg'), ta=document.getElementById('dlgText'),
+        w=document.getElementById('dlgWarn'), m=document.getElementById('dlgMsg');
+    ta.value=txt;
+    w.style.display=warn?'block':'none'; w.textContent=warn||'';
+    m.textContent='Copiando…';
+    try{ if(dlg.showModal&&!dlg.open) dlg.showModal(); else dlg.setAttribute('open',''); }catch(e){dlg.setAttribute('open','')}
+    ta.focus(); ta.select();
+    tryCopy(txt,function(ok){
+      m.textContent= ok?'Copiado para a área de transferência. Cole no chat.':'O navegador bloqueou a cópia automática. O texto abaixo está selecionado: use Ctrl+C e cole no chat.';
+      ta.focus(); ta.select();
+    });
+  }
+  function copyText(txt,btn){
+    tryCopy(txt,function(ok){
+      var live=document.getElementById('live');
+      if(ok){ live.textContent='Copiado'; if(btn){var o=btn.textContent; btn.textContent='✓ Copiado'; setTimeout(function(){btn.textContent=o},1600);} }
+      else showDialog(txt,'');
+    });
+  }
+  document.getElementById('dlgCopy').addEventListener('click',function(){
+    var ta=document.getElementById('dlgText'), m=document.getElementById('dlgMsg');
+    tryCopy(ta.value,function(ok){m.textContent=ok?'Copiado. Cole no chat.':'Sem permissão para copiar automaticamente. Selecione o texto e use Ctrl+C.'; ta.focus(); ta.select();});
+  });
+  document.getElementById('export').addEventListener('click',function(){
+    var out={Aprovados:[],Rejeitados:[],Standby:[],Pendentes:[]}, semMotivo=[];
+    cards.forEach(function(c,i){
+      var id=i+1, st=get(id), line=id+' · '+c.t+(st.c.trim()?' — '+st.c.trim():'');
+      if(st.s==='A') out.Aprovados.push(line); else if(st.s==='R') out.Rejeitados.push(line);
+      else if(st.s==='S') out.Standby.push(line); else out.Pendentes.push(id+' · '+c.t);
+      if(st.s&&!st.c.trim()) semMotivo.push(id);
+    });
+    var txt='Terminei. AR Board lote 4 (convergência).\n\n';
+    ['Aprovados','Rejeitados','Standby','Pendentes'].forEach(function(k){
+      txt+=k.toUpperCase()+' ('+out[k].length+')\n'+(out[k].length?out[k].map(function(l){return '- '+l}).join('\n'):'- nenhum')+'\n\n';
+    });
+    txt+='Extraia os padrões aprovados e rejeitados, atualize o memory card da marca e gere o lote 5 ou feche a versão final.';
+    var warn= semMotivo.length ? 'Atenção: as variações '+semMotivo.join(', ')+' estão decididas sem comentário. Sem o "por quê" não dá para extrair o critério. Feche, comente e exporte de novo, ou envie assim mesmo.' : '';
+    showDialog(txt,warn);
+  });
+  document.getElementById('dlgClose').addEventListener('click',function(){var d=document.getElementById('dlg'); d.close?d.close():d.removeAttribute('open')});
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){copyText(document.getElementById(b.dataset.copy).textContent,b)});
+  });
+
+  // gota de pigmento sobre o último "a" do wordmark
+  function drops(){
+    document.querySelectorAll('svg text.wm').forEach(function(t){
+      var col=t.dataset.drop, stop=t.dataset.stop;
+      if(stop){
+        try{
+          var n2=t.getNumberOfChars(), e2=t.getExtentOfChar(n2-1), fs2=parseFloat(t.getAttribute('font-size'))||70, ns2='http://www.w3.org/2000/svg';
+          var r2=fs2*0.1, c2=t.parentNode.querySelector('circle[data-stopfor]');
+          if(!c2){c2=document.createElementNS(ns2,'circle'); c2.setAttribute('data-stopfor','1'); t.parentNode.appendChild(c2);}
+          c2.setAttribute('cx',e2.x+e2.width+r2*1.3); c2.setAttribute('cy',parseFloat(t.getAttribute('y'))-r2); c2.setAttribute('r',r2); c2.setAttribute('fill',stop);
+        }catch(e){}
+        return;
+      }
+      if(!col) return;
+      try{
+        var n=t.getNumberOfChars(), ext=t.getExtentOfChar(n-1);
+        var ns='http://www.w3.org/2000/svg', c=t.parentNode.querySelector('circle[data-for="'+(t.dataset.uid||'')+'"]');
+        if(!t.dataset.uid) t.dataset.uid=Math.random().toString(36).slice(2);
+        if(!c){c=document.createElementNS(ns,'circle'); c.setAttribute('data-for',t.dataset.uid); t.parentNode.appendChild(c);}
+        var fs=parseFloat(t.getAttribute('font-size'))||70;
+        c.setAttribute('cx',ext.x+ext.width*0.52);
+        c.setAttribute('cy',ext.y+ext.height*0.22);
+        c.setAttribute('r',Math.max(3,fs*(parseFloat(t.dataset.k)||0.07)));
+        c.setAttribute('fill',col);
+      }catch(e){}
+    });
+  }
+  counts(); applyFilter();
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drops);
+  window.addEventListener('load',drops); drops();
+})();
+</script>
+</body>
+</html>

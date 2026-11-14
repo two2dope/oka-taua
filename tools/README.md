@@ -1,0 +1,16 @@
+# tools: scripts que geram `logo/` e `kit/`
+
+Fonte reproduzível dos arquivos de marca. Texto sempre convertido em curvas (fontTools), sem depender de fonte instalada.
+
+## Requisitos
+- Python 3.11+, `fonttools`, `pymupdf`, `pillow` (de preferência num venv).
+- Fontes **Fraunces** e **DM Sans** (licença OFL), arquivos variáveis `Fraunces-roman.ttf` e `DMSans-roman.ttf`. Baixar do repositório `google/fonts` (pastas `ofl/fraunces` e `ofl/dmsans`) para uma pasta própria, ex.: `fonts_dl/` (ignorada pelo git).
+
+## Ordem
+```bash
+python tools/build_logo.py  fonts_dl  logo        # 9 SVGs do logo
+python tools/build_kit.py   fonts_dl  kit         # peças do kit sem foto (SVG)
+python tools/build_kit2.py  fonts_dl  ov          # overlays de texto para as peças com foto
+python tools/compose.py     ov        .           # compõe as fotos Gemini + overlays em kit/
+```
+Os argumentos podem variar por script; ler o cabeçalho de cada um. Para PNG dos SVGs, `build_kit.py` usa PyMuPDF.

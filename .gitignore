@@ -1,0 +1,12 @@
+# Dado sensível: contém CNPJ, e-mail e telefone. Manter só localmente.
+CNPJ Virtual.pdf
+
+# Ambiente local e temporários
+.venv/
+venv/
+fonts_dl/
+__pycache__/
+*.pyc
+*.tmp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,32 @@
+# Changelog
+
+Formato livre, mais recente em cima. Datas em 2026.
+
+## [v1.0] 2026-11-13: logo v1 e kit
+### Adicionado
+- Logo v1 em 9 SVGs com texto em curvas (`logo/`): positivo, negativo com linhas e com barras, mono aroeira, mono branco, avatar, Garatuja positivo e negativo.
+- Folha do sistema de marca (`08_sistema-de-marca.html`).
+- Kit Google/Instagram: avatar, logo e capa Google, 5 destaques, 4 posts de lançamento, 2 posts extras com foto (`kit/`).
+- Textos do kit, calendário de 9 posts, ficha Google (`09_kit-textos-google-instagram.md`).
+- Scripts reproduzíveis (`tools/`).
+- Imagens Gemini de blocos e de taipa nos destaques Mutirão e Tauá e nos posts extras, com faixa sólida de aroeira atrás do texto.
+### Decidido
+- Linha Artesania (só marcenaria), sistema independente.
+- "Mutirão" mantido como nome do 3º pilar, com origem tupi citada nos textos.
+- Fotos de IA assumidas e sinalizadas nas legendas.
+### Corrigido
+- Descritor da Garatuja colidia com as hastes de "g" e "j": descritor e barras movidos para baixo.
+- Rótulos em palha ilegíveis sobre a foto: troca da tinta geral por faixa sólida.
+- Botão de exportar do AR Board falhava em iframe (`confirm`/`alert` bloqueados): diálogo próprio com fallback de cópia.
+
+## [v0.4] 2026-11-13: lotes 2 a 4 do AR Board
+- Convergência do lockup: wordmark Fraunces 500 alinhado à esquerda, "estúdio criativo", gota ocre, barras Mata/Barro/Rio, versão negativa em aroeira com 3 linhas de borda a borda. Critérios em `05_memory-card-marca.md`.
+
+## [v0.3] 2026-11-13: direção visual
+- Moodboards A/B/C. Escolhida B (Mutirão) com conceito de logo 1. Conceitos 2 e 3 descartados. Lote 1 do AR Board.
+
+## [v0.2] 2026-11-13: naming
+- Rodadas de nome. Hierarquia: Oka Tauá (marca-mãe), Garatuja, Artesania, Rá. Domínios okataua.com.br e okataua.com livres em 13/11.
+
+## [v0.1] 2026-11-13: estratégia
+- Diagnóstico da Virtual Panorâmicas, nova proposta de valor, pilares, plano de 8 semanas até 04/01/2027, riscos.
