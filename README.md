@@ -26,6 +26,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 | `kit/` | Avatar, capa Google, destaques e posts (PNG, SVG quando não há foto) |
 | `11_cores-impressas.md` | CMYK de partida, orientação para gráfica, lista das aplicações |
 | `aplicacoes/` | Cartão, papel timbrado, capa de proposta, capa Garatuja (SVG, PDF RGB, PNG) |
+| `12_identidade-artesania.md` | Linha Artesania (marcenaria): escopo, assinatura, tagline, cuidados com brinquedo. Rascunho |
 | `tools/` | Scripts que geram `logo/` e `kit/` |
 | `Gemini_Generated_Image_*.jpeg` | Imagens de origem (geradas por IA) usadas nas peças com foto |
 
@@ -41,5 +42,5 @@ Nome fantasia no CNPJ, @ do Instagram, selo Street View Trusted, avaliações de
 
 ## Próximas etapas
 1. Fechar contatos reais, pedir prova impressa e escolher papel (ver `11_cores-impressas.md`).
-2. Identidade da linha Artesania.
+2. Artesania: aprovar tagline e vetorização do monograma, depois gerar etiqueta, selo e cartão (`12_identidade-artesania.md`).
 3. Aplicar o kit nas contas (Google, Instagram, Facebook) depois de resolver as pendências.

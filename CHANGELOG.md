@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.2-rascunho] 2026-11-14: Artesania
+- `12_identidade-artesania.md`: escopo (brinquedos pedagógicos, decoração, peças autorais; hobby), regra de fronteira com Garatuja, monograma TF como marca, 3 opções de tagline só de marcenaria, cuidados com brinquedo. Sem peças geradas ainda.
+
 ## [v1.1.1] 2026-11-14: contatos reais
 - Cartão, timbrado e capas com WhatsApp (19) 99607-0150 e e-mail okatauaestudio@gmail.com. Site segue placeholder. Docs 09 e 11 atualizados.
 
