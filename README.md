@@ -2,7 +2,7 @@
 
 Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual Panorâmicas (2017, fotografia 360°) por um estúdio de educação, imagem e cultura, com meta de R$ 3.500/mês a partir de janeiro de 2027.
 
-**Estado: v1 do logo aprovada (13/11/2026). Kit Google/Instagram pronto, nada publicado.**
+**Estado: v1 do logo aprovada (13/11/2026). Kit Google/Instagram e aplicações impressas prontos (contatos provisórios), nada publicado ou impresso.**
 
 ## Marca em uma tela
 - **Marca-mãe:** Oka Tauá, "estúdio criativo". Oka = casa, Tauá = argila, pigmento (tupi).
@@ -24,6 +24,8 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 | `10_kit-previa.html` | Prévia das 14 peças do kit |
 | `logo/` | 9 SVGs do logo, texto em curvas |
 | `kit/` | Avatar, capa Google, destaques e posts (PNG, SVG quando não há foto) |
+| `11_cores-impressas.md` | CMYK de partida, orientação para gráfica, lista das aplicações |
+| `aplicacoes/` | Cartão, papel timbrado, capa de proposta, capa Garatuja (SVG, PDF RGB, PNG) |
 | `tools/` | Scripts que geram `logo/` e `kit/` |
 | `Gemini_Generated_Image_*.jpeg` | Imagens de origem (geradas por IA) usadas nas peças com foto |
 
@@ -38,6 +40,6 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 Número de WhatsApp único, nome fantasia no CNPJ, @ do Instagram, selo Street View Trusted, avaliações de clientes antigos, CNAEs com o contador, busca de anterioridade no INPI. Detalhe em `01_estrategia-de-marca.md` seção 10.
 
 ## Próximas etapas
-1. Cores impressas (CMYK/Pantone) e aplicações: cartão, papel timbrado, capa de proposta, capa de apostila Garatuja.
+1. Fechar contatos reais, pedir prova impressa e escolher papel (ver `11_cores-impressas.md`).
 2. Identidade da linha Artesania.
 3. Aplicar o kit nas contas (Google, Instagram, Facebook) depois de resolver as pendências.

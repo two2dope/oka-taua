@@ -2,6 +2,17 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.1] 2026-11-14: aplicações impressas
+### Adicionado
+- `aplicacoes/`: cartão (frente e verso), papel timbrado A4, capa de proposta A4, capa de apostila Garatuja A4. SVG, PDF em RGB com sangria de 3 mm, PNG de conferência.
+- `11_cores-impressas.md`: CMYK de partida (conversão simples, a validar com a gráfica), orientação de impressão, pendências.
+- `tools/build_apps.py`.
+### Corrigido durante a geração
+- Última linha do verso do cartão encostava nas faixas: texto subiu.
+- Logos começavam recuados em relação ao texto: alinhados pela margem esquerda do conteúdo.
+### Pendente
+- Contatos provisórios (WhatsApp e e-mail), prova impressa, papel.
+
 ## [v1.0] 2026-11-13: logo v1 e kit
 ### Adicionado
 - Logo v1 em 9 SVGs com texto em curvas (`logo/`): positivo, negativo com linhas e com barras, mono aroeira, mono branco, avatar, Garatuja positivo e negativo.
