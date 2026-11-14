@@ -15,3 +15,9 @@ python tools/compose.py     ov        .           # compõe as fotos Gemini + ov
 python tools/build_apps.py  fonts_dl  aplicacoes  # cartão, timbrado, capas (editar CONTATO no script)
 ```
 Os argumentos podem variar por script; ler o cabeçalho de cada um. Para PNG dos SVGs, `build_kit.py` usa PyMuPDF.
+
+## Artesania
+```bash
+python tools/build_artesania.py  fonts_art  artesania
+```
+`fonts_art/` com `ArchivoBlack-Regular.ttf` e `SpaceGrotesk[wght].ttf` (renomeada para `SpaceGrotesk-wght.ttf`), ambas OFL, do `google/fonts`. Edite `TAGLINE` e `CONTATO` no script.

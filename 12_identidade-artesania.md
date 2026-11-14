@@ -1,6 +1,6 @@
 # Artesania: linha de marcenaria de Thomáz Firmo
 
-Versão 0.1, 14/11/2026. Rascunho para aprovação. A Artesania usa o sistema **independente** `..\monograma\design.md` (brutalismo orgânico). Não mistura com o sistema do Oka Tauá (ver `05_memory-card-marca.md`).
+Versão 0.2, 14/11/2026. Rascunho para aprovação. A Artesania usa o sistema **independente** `..\monograma\design.md` (brutalismo orgânico). Não mistura com o sistema do Oka Tauá (ver `05_memory-card-marca.md`).
 
 ## 1. O que é
 Linha pessoal de marcenaria, assinada por Thomáz Firmo. Hoje é **hobby e portfólio**, sem venda regular.
@@ -42,7 +42,7 @@ Mínimo necessário, por ordem de uso:
 4. **Cartão ou tag de embalagem:** preto e branco duro, uma cor de acento (teal ou umber, nunca as duas).
 5. **Ficha de segurança do brinquedo** (ver seção 6).
 
-Ainda **não geradas**. Dependem de você aprovar a direção e a vetorização do monograma.
+Cartão, etiqueta e avatar geradas na v0.2 (seção 5b). Selo para fotos e gravação em vetor seguem pendentes.
 
 ## 5. Tagline
 A atual do `design.md`: "Artesania densa. Execução cabulosa. Consultoria intelectual criativa." Inclui consultoria, que não é da Artesania. Opções só de marcenaria, no tom do sistema (curto, declarativo, ponto final, sem exclamação):
@@ -53,7 +53,35 @@ A atual do `design.md`: "Artesania densa. Execução cabulosa. Consultoria intel
 | B | **Cortado, lixado, montado. À mão.** | Mostra o processo, como o texto do Oka Tauá ("processo à mostra"). Funciona para brinquedo e para móvel |
 | C | **Brinquedo é coisa séria. Madeira também.** | Puxa o lado infantil, mas é frase conhecida e prende a marca a brinquedo |
 
-Recomendação: **B**. Escolha pendente.
+Retorno de 14/11/2026: gostou da B, mas "falta personalidade". Versões da B com mais voz, no tom do sistema ("Artesania densa. Execução cabulosa."):
+
+| # | Tagline | Leitura |
+|---|---|---|
+| B1 | **Corta. Lixa. Monta. Aguenta.** | A B vira comando e ganha um fecho que promete durabilidade. Em Archivo Black, em quatro linhas, é bruta e direta. **Usada nas peças** (provisória) |
+| B2 | **Serra, lixa, cola. Aguenta criança.** | Mais humor e liga ao brinquedo. Prende a marca ao universo infantil |
+| B3 | **Cortado, lixado, montado. Sem atalho.** | Mantém a B original e acrescenta atitude |
+
+Recomendação: **B1**. Para trocar, editar `TAGLINE` em `tools/build_artesania.py`.
+
+## 5b. Peças geradas (v0.2) em `artesania/`
+Sistema do `design.md`: preto e branco duro, cantos retos, teal como único acento por peça, Archivo Black e Space Grotesk.
+
+| Peça | Tamanho | Observação |
+|---|---|---|
+| `art-cartao-frente` | 90 x 50 mm | Preto, monograma TF sem redesenho, `ARTESANIA`, `por Thomáz Firmo`, filete teal |
+| `art-cartao-verso` | 90 x 50 mm | Branco, regra grossa, tagline B1 em Archivo Black, "AGUENTA." em teal, contato |
+| `art-etiqueta` | 40 x 60 mm | Papel Paper `#EFE7DA`, furo, moldura preta, campos de PEÇA, MADEIRA e Nº/ano para preencher à mão |
+| `art-avatar.png` | 1080 px | Círculo com o monograma, para Instagram ou Google da Artesania |
+| `monograma-tf-1200.png` | 1200 px | Cópia reduzida do original, usada nas peças |
+
+SVG, PDF (RGB, com sangria de 3 mm) e PNG (300 dpi, conferência). O monograma entra como imagem embutida, não como vetor.
+
+Limites:
+- O PNG original tem uma faixa de preto puro na base e grão cinza no resto. Cortei a faixa e a borda lateral para o quadrado do monograma não aparecer no cartão. Em impressão com tinta preta chapada, uma leve diferença entre o quadrado e o fundo ainda pode aparecer. Prova impressa resolve.
+- JetBrains Mono (metadado do sistema) não foi baixada. Os campos da etiqueta usam Space Grotesk.
+- Contato do cartão usa o WhatsApp e o e-mail do estúdio. Confirmar se a Artesania usa os mesmos.
+- Vetorização do monograma em uma cor (para laser, ferro e carimbo) segue pendente de aprovação.
+
 
 ## 6. Cuidados com brinquedo (verificar antes de vender)
 Brinquedo para criança tem exigência de segurança no Brasil. Não sou fonte oficial; conferir no Inmetro e com o contador:
@@ -66,8 +94,8 @@ Enquanto for hobby, sem venda, o risco é menor. Vender ou dar em escola muda is
 CNAE a confirmar com o contador: classe 32.40-0 (brinquedos e jogos recreativos) e artefatos de madeira (grupo 16.2). Subclasses exatas não conferi.
 
 ## 7. Pendências
-- Aprovar a tagline (A, B ou C) e trocar no `design.md`.
+- Aprovar a tagline (B1, B2, B3 ou outra) e trocar no `design.md`.
 - Aprovar a vetorização do monograma em uma cor.
-- Baixar as fontes do sistema: Archivo Black e Space Grotesk (OFL), para gerar etiqueta, selo e cartão.
+- Baixar JetBrains Mono (metadados), se quiser seguir o sistema à risca.
 - Decidir a nota fiscal dos brinquedos (seção 2).
 - Checar certificação de brinquedos antes da primeira venda.
