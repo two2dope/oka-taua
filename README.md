@@ -43,5 +43,5 @@ Nome fantasia no CNPJ, @ do Instagram, selo Street View Trusted, avaliações de
 
 ## Próximas etapas
 1. Fechar contatos reais, pedir prova impressa e escolher papel (ver `11_cores-impressas.md`).
-2. Artesania: testar gravação do vetor em madeira, trocar a tagline no `design.md`, fazer selo para fotos (`12_identidade-artesania.md`).
+2. Artesania: testar gravação do vetor em madeira, fazer selo para fotos (`12_identidade-artesania.md`).
 3. Aplicar o kit nas contas (Google, Instagram, Facebook) depois de resolver as pendências.
