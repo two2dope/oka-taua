@@ -86,7 +86,7 @@ Em qualquer cenário o limite é a agenda: vender mais de 60 horas por mês exig
 
 ## 5. O que preciso de você para fechar
 1. ~~A meta de R$ 3.500 é líquida ou bruta?~~ Líquida (14/11/2026).
-2. R$ 70 por hora, como piso, está certo? (calculado, não pesquisado)
+2. ~~R$ 70 por hora, como piso, está certo?~~ Confirmado (14/11/2026). Segue sendo cálculo, não pesquisa: validar com os orçamentos locais.
 3. Quantas horas produtivas por dia você tem de verdade? (usei 6)
 4. Em qual pacote você já tem material para mostrar como portfólio?
 5. Quais pacotes você **quer** vender primeiro? (Pelo público de `01` seção 4, a sugestão é A e B.)
