@@ -2,7 +2,7 @@
 
 Rascunho para aprovação. Tom de voz: claro, direto, processo à mostra. Sem promessa de milagre, sem exclamação, sem emoji. IA citada com transparência. Limites de caracteres conferidos na hora da escrita; confirmar no painel de cada plataforma, que muda sem aviso.
 
-**Antes de publicar, resolver:** o número de WhatsApp que vai aparecer (o CNPJ e o Facebook têm números diferentes), o nome fantasia no CNPJ e o endereço (ver seção 3).
+**Antes de publicar, resolver:** o WhatsApp está decidido ((19) 99607-0150), falta atualizar o CNPJ; resolver o nome fantasia no CNPJ e o endereço (ver seção 3).
 
 ---
 
@@ -115,8 +115,8 @@ Confirmar, antes de trocar o nome, se a mudança afeta o perfil de fotógrafo St
 |---|---|---|
 | Nome | Virtual Panorâmicas | Oka Tauá (estúdio criativo) |
 | Endereço | CNPJ nº 57 x Google nº 53, Sl 02 | Endereço residencial atual, informado na sessão. Ocultar na ficha Google |
-| Telefone | CNPJ (19) 3861-3573, FB/Google (19) 99607-0150 | Definir um WhatsApp Business único |
-| E-mail | contato@virtualpanoramicas.com.br | Novo e-mail do domínio `okataua.com.br` (livre, reservar) |
+| Telefone | CNPJ (19) 3861-3573, FB/Google (19) 99607-0150 | **Decidido: (19) 99607-0150** como WhatsApp único (14/11/2026). Atualizar o CNPJ |
+| E-mail | contato@virtualpanoramicas.com.br | **Decidido: okatauaestudio@gmail.com** por ora. E-mail do domínio `okataua.com.br` depois de registrar |
 | Categoria | FB "Fotógrafo", Google "Agência de Marketing" | Serviço de design |
 
 Ordem sugerida: 1) contador atualiza CNAEs e nome fantasia; 2) reservar domínio e e-mail; 3) Google; 4) Instagram; 5) Facebook (arquivar com aviso).

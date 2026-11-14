@@ -37,7 +37,7 @@ Os valores CMYK abaixo são **conversão matemática simples** a partir do hex. 
 Cada peça tem SVG (editável, texto em curvas), PDF (RGB) e PNG (200 dpi, só conferência).
 
 ## Pendente antes de imprimir
-- **Contatos são provisórios**: WhatsApp `(19) 9XXXX-XXXX` e e-mail `contato@okataua.com.br` (domínio ainda não registrado). Editar `CONTATO` em `tools/build_apps.py` e gerar de novo.
+- Contatos definidos em 14/11/2026: WhatsApp (19) 99607-0150 e e-mail okatauaestudio@gmail.com (o pedido veio com `.com.br`; Gmail é `.com`, usei `.com`, confirmar). O **site `okataua.com.br` segue como placeholder** até o domínio ser registrado. Para mudar, editar `CONTATO` em `tools/build_apps.py` e gerar de novo.
 - Cargo no cartão ("Direção criativa") é sugestão. Confirmar.
 - Texto da capa de proposta e da apostila é de exemplo. Para uso real, editar no Affinity/Inkscape/Illustrator a partir do SVG, ou parametrizar o script.
 - Tamanho de texto do cartão: contato em 2,9 mm de corpo (cerca de 8 pt). Não reduzir.

@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.1.1] 2026-11-14: contatos reais
+- Cartão, timbrado e capas com WhatsApp (19) 99607-0150 e e-mail okatauaestudio@gmail.com. Site segue placeholder. Docs 09 e 11 atualizados.
+
 ## [v1.1] 2026-11-14: aplicações impressas
 ### Adicionado
 - `aplicacoes/`: cartão (frente e verso), papel timbrado A4, capa de proposta A4, capa de apostila Garatuja A4. SVG, PDF em RGB com sangria de 3 mm, PNG de conferência.

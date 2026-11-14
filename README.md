@@ -2,7 +2,7 @@
 
 Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual Panorâmicas (2017, fotografia 360°) por um estúdio de educação, imagem e cultura, com meta de R$ 3.500/mês a partir de janeiro de 2027.
 
-**Estado: v1 do logo aprovada (13/11/2026). Kit Google/Instagram e aplicações impressas prontos (contatos provisórios), nada publicado ou impresso.**
+**Estado: v1 do logo aprovada (13/11/2026). Kit Google/Instagram e aplicações impressas prontos (site ainda placeholder), nada publicado ou impresso.**
 
 ## Marca em uma tela
 - **Marca-mãe:** Oka Tauá, "estúdio criativo". Oka = casa, Tauá = argila, pigmento (tupi).
@@ -37,7 +37,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 - Imagens do kit foram geradas por IA: dizer isso na legenda.
 
 ## Pendências fora do repositório
-Número de WhatsApp único, nome fantasia no CNPJ, @ do Instagram, selo Street View Trusted, avaliações de clientes antigos, CNAEs com o contador, busca de anterioridade no INPI. Detalhe em `01_estrategia-de-marca.md` seção 10.
+Nome fantasia no CNPJ, @ do Instagram, selo Street View Trusted, avaliações de clientes antigos, CNAEs com o contador, busca de anterioridade no INPI. Detalhe em `01_estrategia-de-marca.md` seção 10.
 
 ## Próximas etapas
 1. Fechar contatos reais, pedir prova impressa e escolher papel (ver `11_cores-impressas.md`).

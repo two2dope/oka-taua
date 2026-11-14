@@ -1,7 +1,7 @@
 """Aplicações impressas do Oka Tauá (mm, com sangria de 3 mm), texto em curvas.
 Uso: python tools/build_apps.py <fonts_dir> <out_dir>
 Saída: SVG + PNG (200 dpi) + PDF (RGB) de cartão, papel timbrado, capa de proposta e capa Garatuja.
-Contatos são PLACEHOLDERS: trocar em CONTATO antes de enviar à gráfica.
+Contatos reais em CONTATO (site ainda é placeholder até registrar o domínio).
 """
 import os, re, sys
 from fontTools.ttLib import TTFont
@@ -14,8 +14,8 @@ FONTS, OUT = sys.argv[1], sys.argv[2]
 PRJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(OUT, exist_ok=True)
 C = dict(aro='#734959', rio='#7BA1A6', palha='#D9BD8B', ocre='#BF8E63', barro='#A66151', arg='#F2F2F2', mata='#838973')
-CONTATO = dict(nome='Thomáz Firmo', cargo='Direção criativa', zap='(19) 9XXXX-XXXX',
-               mail='contato@okataua.com.br', site='okataua.com.br', cidade='Mogi Guaçu, SP')
+CONTATO = dict(nome='Thomáz Firmo', cargo='Direção criativa', zap='(19) 99607-0150',
+               mail='okatauaestudio@gmail.com', site='okataua.com.br', cidade='Mogi Guaçu, SP')
 BL = 3  # sangria mm
 
 def load(n, axes):

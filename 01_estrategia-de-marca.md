@@ -199,7 +199,7 @@ Em aberto:
 - Qual faixa de preço cobrará em cada pacote? (após orçamentos locais)
 - O contador aceita a lista de CNAEs? Qual o impacto em imposto?
 - Os sistemas escolares têm demo pronta para mostrar?
-- Qual WhatsApp único vai aparecer nas contas? Nome fantasia no CNPJ vai ser "Oka Tauá Estúdio Criativo"?
+- Nome fantasia no CNPJ vai ser "Oka Tauá Estúdio Criativo"?
 - @okataua está livre no Instagram? Busca de anterioridade no INPI (gratuita) ainda não feita.
 - Renomear a ficha Google afeta o selo Street View Trusted?
 - Cores impressas (CMYK/Pantone) e aplicações (cartão, papel timbrado, proposta, capa de apostila Garatuja): próxima etapa.
