@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.4] 2026-11-14: checklist de lançamento
+- `14_checklist-lancamento.md`: plano até 04/01/2027 reordenado a partir da seção 8 do doc 01, com caminho crítico (contador), prazos de gráfica e riscos.
+
 ## [v1.2-rascunho] 2026-11-14: Artesania
 - v0.4 (aprovada): selo para fotos (branco e preto), post 1 com a tagline, 5 capas de destaque e textos do Instagram (`13_kit-instagram-artesania.md`).
 - v0.3.1: etiqueta refeita com o monograma vetorial em preto sobre o papel (sem fundo preto) e mais folga entre os campos e a moldura.
