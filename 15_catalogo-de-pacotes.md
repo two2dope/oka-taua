@@ -4,7 +4,7 @@ Versão 0.1, 14/11/2026. **Rascunho de partida.** Escopo, prazo e regras são pr
 
 ## 1. De onde vêm os preços (conta aberta)
 Premissas, todas ajustáveis:
-- Meta: **R$ 3.500 líquidos por mês** (confirmar se você pensa em líquido ou bruto).
+- Meta: **R$ 3.500 líquidos por mês** (confirmado em 14/11/2026).
 - Imposto: depende do enquadramento. Uso os dois extremos de `01` seção 7: **Anexo V, cerca de 15,5%** (design, publicidade, consultoria) ou **Anexo III, cerca de 6%**. O contador decide.
 - Faturamento necessário: R$ 3.500 ÷ (1 − imposto) = **cerca de R$ 4.150** (Anexo V) ou **R$ 3.720** (Anexo III). Não conta custos de ferramenta e IA, que somam por cima. Preencher: R$ ____/mês.
 - Capacidade: 3,5 dias por semana, 1 de prospecção, então **2,5 dias de produção por semana**, cerca de **10 dias por mês**. Com 6 horas produtivas por dia: **60 horas faturáveis por mês**.
@@ -85,7 +85,7 @@ Em qualquer cenário o limite é a agenda: vender mais de 60 horas por mês exig
 - **Entrega dos arquivos finais:** só depois do pagamento final.
 
 ## 5. O que preciso de você para fechar
-1. A meta de R$ 3.500 é **líquida ou bruta**?
+1. ~~A meta de R$ 3.500 é líquida ou bruta?~~ Líquida (14/11/2026).
 2. R$ 70 por hora, como piso, está certo? (calculado, não pesquisado)
 3. Quantas horas produtivas por dia você tem de verdade? (usei 6)
 4. Em qual pacote você já tem material para mostrar como portfólio?
