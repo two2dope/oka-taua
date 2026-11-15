@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.6-rascunho] 2026-11-15: proposta
+- `16_modelo-de-proposta.md`: modelo de proposta comercial com blocos A, B, C, D e foto/360°, usando `aplicacoes/capa-proposta`. Cláusulas a revisar com quem entenda de contrato.
+
 ## [v1.5-rascunho] 2026-11-14: catálogo
 - `15_catalogo-de-pacotes.md`: 4 pacotes e entrada fotográfica, piso por hora (hipótese de R$ 70), cenários de venda, funil e regras comerciais. Preços a validar. v0.2: piso fixado em R$ 83 por hora (5 horas produtivas por dia, 50 horas por mês). v0.3: portfólio pronto em A, B, D e tour 360°; venda inicial A, B e D; carômetro como infoproduto em aberto.
 

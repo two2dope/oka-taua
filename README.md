@@ -30,6 +30,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 | `13_kit-instagram-artesania.md` | Perfil, bio, destaques e 6 primeiros posts da Artesania |
 | `artesania/` | Cartão, etiqueta, avatar, selo para fotos, post e capas de destaque do Instagram, monograma TF vetorial em uma cor |
 | `15_catalogo-de-pacotes.md` | 4 pacotes e entrada fotográfica: escopo, prazo, piso de preço calculado, regras comerciais. Rascunho |
+| `16_modelo-de-proposta.md` | Modelo de proposta de 2 páginas com blocos por pacote, prazo, investimento e regras. Rascunho |
 | `14_checklist-lancamento.md` | Checklist semana a semana até 04/01/2027, com dependências e riscos |
 | `tools/` | Scripts que geram `logo/` e `kit/` |
 | `Gemini_Generated_Image_*.jpeg` | Imagens de origem (geradas por IA) usadas nas peças com foto |

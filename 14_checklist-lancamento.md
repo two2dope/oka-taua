@@ -19,7 +19,7 @@ O que mais falta. Sem pacote com escopo, prazo e preço, a prospecção não tem
 - [ ] **[Eu + Você]** Escrever 4 pacotes (ver `01` seções 4 e 5): escopo, prazo, preço, o que não inclui. **Rascunho v0.1 em `15_catalogo-de-pacotes.md`; falta validar preço e horas.**
 - [ ] **[Você]** Pedir 3 a 5 orçamentos locais para calibrar preço (agências e freelancers de Mogi Guaçu e região).
 - [ ] **[Você]** Resposta do contador. Se atrasar, cobrar.
-- [ ] **[Eu]** Modelo de proposta comercial usando a capa de `aplicacoes/capa-proposta`.
+- [x] **[Eu]** Modelo de proposta comercial usando a capa de `aplicacoes/capa-proposta`. **Rascunho em `16_modelo-de-proposta.md`; falta revisar cláusulas.**
 
 ## Semana 3 · 30/11: contas e prazos de gráfica
 - [ ] **[Você]** Resolver os dados cadastrais: WhatsApp (19) 99607-0150 já decidido, atualizar no CNPJ. Nome fantasia no CNPJ, conforme o contador.
