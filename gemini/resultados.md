@@ -74,6 +74,14 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
 4. **Texto de marca** em HTML do Stitch: revisar tudo, apagar "edição limitada" e números inventados.
 5. Para impressão: checar tamanho em pixels contra o tamanho em mm do `11_cores-impressas.md` antes de aprovar.
 
+## Primeira peça final (logo sobre imagem de IA)
+`tools/compose_ia.py` aplicou o **logo oficial** e o título (Fraunces e DM Sans em curvas) sobre duas imagens:
+- `kit/ia-post-pigmentos.png`, 1080 × 1080: P1 do Gemini (2048 px, reduzida) com logo, título "Imagem e marca, sob medida." e as três linhas de borda a borda.
+- `kit/ia-quadro-video-colcha.png`, 1920 × 1080: P6 do Stitch por MCP, ampliada de 1376 para 1920 px (o fundo é desfocado, então a ampliação passa).
+- Os textos são **exemplos**, não texto aprovado. Trocar no script antes de publicar.
+- **Declarar IA** na legenda ("imagem feita com IA"), como manda a marca.
+- Ajustes na composição: título menor para não tocar nos pigmentos, linhas mais para baixo, texto do vídeo subido para não cair sobre a dobra do tecido.
+
 ## Próximos passos
 | Passo | Quem |
 |---|---|

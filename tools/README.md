@@ -16,6 +16,12 @@ python tools/build_apps.py  fonts_dl  aplicacoes  # cartão, timbrado, capas (ed
 ```
 Os argumentos podem variar por script; ler o cabeçalho de cada um. Para PNG dos SVGs, `build_kit.py` usa PyMuPDF.
 
+## Imagens de IA com logo
+```bash
+python tools/compose_ia.py  fonts_dl  <foto_1x1>  <foto_16x9>  kit
+```
+Põe o logo oficial (`logo/oka-taua-positivo.svg`) e o texto em curvas sobre fotos geradas por IA. O modelo gera só a imagem. Edite `POST_TITULO` e `VIDEO_LINHA`. Gera `kit/ia-post-pigmentos.png` e `kit/ia-quadro-video-colcha.png`.
+
 ## Artesania
 ```bash
 python tools/build_artesania.py  fonts_art  artesania

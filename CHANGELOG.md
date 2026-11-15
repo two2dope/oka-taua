@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.12] 2026-11-15: logo sobre imagem de IA
+- `tools/compose_ia.py` e duas peças em `kit/` (`ia-post-pigmentos.png`, `ia-quadro-video-colcha.png`). Textos de exemplo.
+
 ## [v1.11-teste] 2026-11-15: resultado do teste
 - `gemini/resultados.md`: notas das rodadas a (Gemini), b e c (Stitch). Gemini melhor (10,3 contra 9,2 e 8,0). Imagens de teste fora do git. Lições no `05`.
 
