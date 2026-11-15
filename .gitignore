@@ -10,3 +10,7 @@ __pycache__/
 *.tmp
 Thumbs.db
 .DS_Store
+
+# Imagens de teste do Gemini/Stitch (46 MB), só locais
+gemini/teste/*
+!gemini/teste/.gitkeep

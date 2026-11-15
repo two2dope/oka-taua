@@ -97,6 +97,13 @@ Logo v1 em curvas (pasta `logo/`) e folha `08_sistema-de-marca.html` aprovados p
 3. Sempre testar a versão negativa em aroeira ao lado da positiva.
 4. Todo card novo traz o "por quê" da variação, para facilitar o comentário.
 
+### Geração de imagem com IA (teste de 15/11/2026, ver `gemini/resultados.md`)
+- Gemini com estilo salvo rendeu melhor que o Stitch. Referências com logo e texto pioraram o Stitch.
+- **Logo, título e contatos entram sempre em arquivo, por cima.** O modelo refaz o logo centralizado e com barras erradas.
+- Foto com tecido ou kraft traz 3 terrosas juntas: aceitável em foto, não em peça gráfica.
+- Texto de marca gerado em HTML vem com afirmação inventada ("edição limitada"): revisar tudo.
+- Imagens do Stitch saem pequenas (até 1376 px): só rascunho, não impressão.
+
 ## Histórico
 - 13/11/2026: lote 1 (12 variações). Aprovados: 2, 11. Standby: 1, 4, 9. Rejeitados: 3, 5, 6, 7, 8, 10, 12.
 - 13/11/2026: lote 2 (12 variações). Aprovados: 3, 8, 9, 11. Standby: 4, 5, 10. Rejeitados: 1, 2, 6, 7, 12.

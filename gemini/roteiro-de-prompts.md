@@ -96,6 +96,8 @@ Também anotar: **as 3 versões do mesmo prompt parecem da mesma família?** Ess
 - Antes de usar em material impresso: conferir a **cor** no papel (a imagem sai em RGB, e a gráfica converte).
 - Guardar em `gemini/teste/` só os testes. O que for aprovado vai para `kit/` com o nome da peça.
 
+Resultado do primeiro teste: `gemini/resultados.md`.
+
 ## 6. Registro do resultado
 | Prompt | Nota a | Nota b | Nota c | Parecem da mesma família? | Observação |
 |---|---|---|---|---|---|

@@ -1,0 +1,72 @@
+# Resultado do teste: Estilo personalizado e Stitch
+
+Versão 0.1, 15/11/2026. Avaliação feita por mim, olhando **uma imagem por prompt** (a cota do Gemini acabou, então não houve 3 gerações). Notas são minhas, de 0 a 2 nos 6 critérios de `roteiro-de-prompts.md` seção 4. **Corrija as que discordar**: gosto é seu. Como só há uma imagem por prompt, a pergunta central do teste (as versões parecem da mesma família?) **não foi medida**.
+
+## Rodadas
+| Rodada | Ferramenta | O que recebeu | Imagens |
+|---|---|---|---|
+| **a** | Gemini, Estilo personalizado salvo | Diretrizes, cores, fontes e referências | P1 a P7, de 1792 a 2752 px de lado |
+| **b** | Stitch | `DESIGN.md` e diretrizes, **sem** referências | P1 a P6, de 896 a 1376 px |
+| **c** | Stitch | `DESIGN.md`, diretrizes **e** referências | P1 a P6, de 896 a 1376 px |
+
+P7 pedia um cartaz com logo e texto. No Gemini saiu imagem. No Stitch saiu **página HTML**.
+
+## Notas (paleta, uma terrosa, sem texto, espaço livre, tom, evita; máx. 12)
+| Prompt | a | b | c |
+|---|---|---|---|
+| P1 Fundo de post | 12 | 11 | 11 |
+| P2 Mutirão | 10 | 9 | 6 |
+| P3 Oka | 11 | 9 | 8 |
+| P4 Garatuja | 9 | 8 | 9 |
+| P5 Capa de apostila | 11 | 9 | 7 |
+| P6 Quadro de vídeo | 9 | 9 | 7 |
+| **Média P1 a P6** | **10,3** | **9,2** | **8,0** |
+
+Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), a rodada **a** serve, a **b** fica no limite e a **c** precisa de ajuste.
+
+## O que aprendi
+
+### 1. Gemini (rodada a) foi o melhor e o mais próximo da marca
+- **P1** é a imagem mais forte: aroeira e palha sobre papel, a metade esquerda livre para texto. Pode virar fundo de post sem retoque.
+- **P2, P3 e P5** servem. P2 não mostra rostos, como pedido. P5 tem o terço superior livre para o título.
+- **Cor:** em P2, P4 e P6 entram barro, palha e cinza ao mesmo tempo. A regra de **uma cor terrosa por peça** (`05`) não foi seguida em foto de tecido ou papel kraft. Em foto isso é aceitável, em peça gráfica não.
+- **Resolução:** 1792 a 2752 px. Dá para post, vídeo e capa de tela. Para A4 a 300 dpi são necessários 2480 × 3508 px, então P5 **não serve direto para impressão** de apostila.
+
+### 2. Referências pioraram o Stitch (c abaixo de b), com ressalva
+- Em **c**, P2 virou foto de oficina cheia, P3 ficou toda bege e P6 ficou escura e desfocada. Pesaram mais que as diretrizes de "muito ar" e "calmo".
+- **Hipótese, não confirmada:** as referências incluíam peças com logo e texto, e o modelo tentou imitar o conjunto em vez do estilo. Para testar: repetir c só com as fotos aprovadas da marca (as duas imagens Gemini já usadas), sem logo.
+- Uma amostra por prompt não prova isso. Pode ser variação normal.
+
+### 3. Texto dentro da imagem
+- **c · P5** escreveu um rabisco legível que forma "Garatuja". Quebra a regra "sem texto", mas é um achado bonito. Não aprovar para uso: a palavra sai deformada.
+- **a · P7** (pedido de cartaz com logo) refez o logo do zero. Ficou **próximo, não igual**: centralizado (o layout aprovado é à esquerda, `05` lote 2), três barras em palha, ocre e cinza em degradê (as aprovadas são Mata, Barro 70% e Rio 55%) e descritor mais largo. Confirma a regra do roteiro: **o logo entra depois, em arquivo**, nunca gerado pelo modelo.
+
+### 4. Stitch com HTML (P7 b e c)
+- Usou **Fraunces e DM Sans de verdade** e os hex exatos da marca. Foi o ponto mais fiel do teste.
+- **c** acertou mais as regras: logo à esquerda, descritor em palha, gota ocre, linhas finas de borda a borda no rodapé, muito ar. **b** também, com um layout mais carregado.
+- Os dois **inventaram texto de marca**: "Edição limitada MMXXVII" e "Mais de 70% da área preservada" (c); "Tiragem limitada", "Interior Paulista" e "Criação & Ofício" (b). Nada disso é afirmação da marca. Conferir sempre antes de publicar.
+- O logo foi **reconstruído em HTML**, com 4 barras em c. Não é o arquivo oficial. Para peça final, trocar pelo SVG de `logo/`.
+
+### 5. Automação via MCP
+- Esta sessão tem as ferramentas do Stitch (criar projeto, criar sistema de design a partir de `DESIGN.md`, gerar tela a partir de texto, baixar HTML e imagem). O formato do `gemini/DESIGN.md` funcionou lá, o que sugere que o fluxo é viável por script.
+- Limite: as imagens do Stitch saíram em **896 a 1376 px**, menores que as do Gemini. Para foto e fundo, Stitch serve rascunho. Para peça impressa, vale gerar no Gemini ou ampliar com ferramenta própria, e conferir.
+- Ainda não testei a geração por MCP. Primeiro teste proposto: 1 prompt (P1) por MCP, ver tamanho e qualidade, antes de automatizar os 7.
+
+## Decisões propostas
+1. **Gemini para fundo e foto** (P1, P2, P3, P5). **Stitch para layout em HTML** (cartaz, capa de proposta, página de links).
+2. **Logo, título e contatos sempre por cima, em arquivo.** Nunca aceitar logo gerado.
+3. **Não usar referências com logo e texto** no estilo. Só fotos da marca.
+4. **Texto de marca** em HTML do Stitch: revisar tudo, apagar "edição limitada" e números inventados.
+5. Para impressão: checar tamanho em pixels contra o tamanho em mm do `11_cores-impressas.md` antes de aprovar.
+
+## Próximos passos
+| Passo | Quem |
+|---|---|
+| Corrigir as notas com o seu olho | [Você] |
+| Escolher quais imagens viram peça (sugiro a1, a2, a3, a5) | [Você] |
+| Aplicar o logo e o título sobre a1 e a5 com os scripts de `tools/` | [Eu] |
+| Rodar P1 por MCP no Stitch e medir tamanho | [Eu], se você quiser |
+| Repetir c sem logo nas referências, quando houver cota | [Você] |
+
+## Arquivos
+As imagens ficam **só na sua máquina** (`gemini/teste/`, 46 MB, fora do git por tamanho). Este arquivo e o roteiro ficam versionados.

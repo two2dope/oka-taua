@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.11-teste] 2026-11-15: resultado do teste
+- `gemini/resultados.md`: notas das rodadas a (Gemini), b e c (Stitch). Gemini melhor (10,3 contra 9,2 e 8,0). Imagens de teste fora do git. Lições no `05`.
+
 ## [v1.10-teste] 2026-11-15: Gemini
 - `gemini/`: `DESIGN.md` Oka Tauá, `diretrizes.txt` e `roteiro-de-prompts.md` (7 prompts, nota 0 a 2 por critério) para testar o Estilo personalizado com Nano Banana. Sem resultado ainda.
 
