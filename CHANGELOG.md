@@ -3,7 +3,7 @@
 Formato livre, mais recente em cima. Datas em 2026.
 
 ## [v1.5-rascunho] 2026-11-14: catálogo
-- `15_catalogo-de-pacotes.md`: 4 pacotes e entrada fotográfica, piso por hora (hipótese de R$ 70), cenários de venda, funil e regras comerciais. Preços a validar. v0.2: piso fixado em R$ 83 por hora (5 horas produtivas por dia, 50 horas por mês).
+- `15_catalogo-de-pacotes.md`: 4 pacotes e entrada fotográfica, piso por hora (hipótese de R$ 70), cenários de venda, funil e regras comerciais. Preços a validar. v0.2: piso fixado em R$ 83 por hora (5 horas produtivas por dia, 50 horas por mês). v0.3: portfólio pronto em A, B, D e tour 360°; venda inicial A, B e D; carômetro como infoproduto em aberto.
 
 ## [v1.4] 2026-11-14: checklist de lançamento
 - `14_checklist-lancamento.md`: plano até 04/01/2027 reordenado a partir da seção 8 do doc 01, com caminho crítico (contador), prazos de gráfica e riscos.

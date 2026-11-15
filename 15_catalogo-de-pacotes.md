@@ -1,6 +1,6 @@
 # Catálogo de pacotes do Oka Tauá
 
-Versão 0.2, 14/11/2026. **Rascunho de partida.** Escopo, prazo e regras são propostas minhas. **Preços são hipóteses** calculadas pela meta de renda, não pesquisa de mercado: validar com os 3 a 5 orçamentos locais da semana 2 (`14_checklist-lancamento.md`) e com o contador antes de publicar qualquer valor.
+Versão 0.3, 14/11/2026. **Rascunho de partida.** Escopo, prazo e regras são propostas minhas. **Preços são hipóteses** calculadas pela meta de renda, não pesquisa de mercado: validar com os 3 a 5 orçamentos locais da semana 2 (`14_checklist-lancamento.md`) e com o contador antes de publicar qualquer valor.
 
 ## 1. De onde vêm os preços (conta aberta)
 Premissas, todas ajustáveis:
@@ -63,7 +63,7 @@ Duas saídas, para você escolher:
 - **Inclui:** instalação ou acesso, treinamento de 1 hora para a equipe, relatório curto de uso.
 - **Prazo:** 2 semanas de preparação e 4 de piloto.
 - **Não inclui:** suporte contínuo, integração com sistema da escola, customização depois do piloto.
-- **Horas:** 40 h, **piso R$ 3.300**. Como ainda não há case, **sugestão: 1 piloto com desconto**, em troca de depoimento e autorização de uso do nome. O abatimento entra na proposta, por escrito, e vira crédito se a escola contratar a versão completa.
+- **Horas:** 40 h, **piso R$ 3.300**. Já há material de demonstração, mas ainda não há cliente de referência, então **sugestão: 1 piloto com desconto**, em troca de depoimento e autorização de uso do nome. O abatimento entra na proposta, por escrito, e vira crédito se a escola contratar a versão completa.
 - **Marca:** Garatuja.
 
 ### Entrada discreta: fotografia e tour 360° pontual
@@ -103,5 +103,6 @@ Em qualquer cenário o limite é a agenda: vender mais de 50 horas por mês exig
 1. ~~A meta de R$ 3.500 é líquida ou bruta?~~ Líquida (14/11/2026).
 2. ~~Piso por hora~~ R$ 83 (14/11/2026), base de 5 horas produtivas por dia. Segue sendo cálculo, não pesquisa: validar com os orçamentos locais.
 3. ~~Quantas horas produtivas por dia?~~ De 4 a 6 (14/11/2026). Ver seção 1b.
-4. Em qual pacote você já tem material para mostrar como portfólio?
-5. Quais pacotes você **quer** vender primeiro? (Pelo público de `01` seção 4, a sugestão é A e B.)
+4. ~~Portfólio~~ Pronto em **A, B, D e tour 360°** (14/11/2026). **C (marca) não tem material**: fazer 1 a 2 estudos de caso próprios (ex.: Oka Tauá e Artesania) antes de vender.
+5. ~~Quais vender primeiro~~ **A, B e D** (14/11/2026). C e foto/360° ficam como oferta de apoio, sem prospecção ativa no início.
+6. **Em aberto, tratar à parte:** o carômetro virou infoproduto para a oferta D. Fora do catálogo de serviço: precisa de preço, canal e escopo próprios. Confirmar com você se o infoproduto é o próprio piloto D ou um produto separado.
