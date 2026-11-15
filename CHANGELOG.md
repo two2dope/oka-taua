@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.8-rascunho] 2026-11-15: calendário
+- `18_calendario-posts.md`: 9 posts de 28/12/2026 a 18/01/2027, legendas finais, 4 reservas. Post 8 troca 360° por vídeo personalizado.
+
 ## [v1.7-rascunho] 2026-11-15: contador
 - `17_roteiro-contador.md`: perguntas sobre nome fantasia, CNAEs, Anexo III ou V, Fator R, nota fiscal, Artesania, infoproduto e efeito do CNPJ em benefício.
 

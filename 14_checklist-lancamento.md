@@ -44,7 +44,7 @@ Só depois de o contador confirmar o nome fantasia e de as avaliações estarem 
 
 ## Semana 6 · 21/12: conteúdo
 - [ ] **[Você]** Produzir fotos reais da Artesania (madeira bruta, peça, processo) para os posts 2 a 5 de `13`.
-- [ ] **[Eu]** Preparar o calendário dos 9 primeiros posts do Oka Tauá com datas e legendas finais. Base em `09`.
+- [x] **[Eu]** Calendário dos 9 primeiros posts do Oka Tauá. **Em `18_calendario-posts.md`; faltam artes dos posts 7 e 9.**
 - [ ] **[Você]** Receber e conferir o material impresso. Se a cor da aroeira vier fora do esperado, pedir reimpressão ainda em dezembro.
 
 ## Semana 7 · 28/12: prospecção
