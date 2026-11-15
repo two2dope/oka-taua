@@ -56,7 +56,10 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
   - O papel aparece como **folha com borda e margem**, não como fundo de borda a borda. Para post, precisa de corte.
   - A imagem baixada é grande em base64 (cerca de 1,2 milhão de caracteres) e estoura a leitura direta. Para automatizar, é preciso decodificar o arquivo salvo por script, como fiz.
   - Salvo em `gemini/teste/mcp_P1.jpg`, só local.
-  - Falta testar o que mais importa: 3 gerações do mesmo prompt para medir consistência.
+  - **Consistência (3 gerações do mesmo P1, mesmo sistema de design):** as três parecem da **mesma família**. Todas têm folha de papel artesanal com borda irregular, pigmentos em montes à direita, metade esquerda limpa, luz suave e nenhum texto. Notas: **11, 10 e 11** (a segunda mostra mesa de madeira ao redor e mais cinza). Diferenças: o fundo ao redor da folha (neutro, madeira, neutro), a quantidade de montes e a terceira traz bolas de argila.
+  - O Stitch gerou **um prompt expandido diferente a cada vez** (ele reescreve o seu texto). A família se manteve porque o estilo vem do sistema de design, não do texto exato.
+  - Comparativo lado a lado em `gemini/teste/mcp_P1_comparativo.jpg`, só local.
+  - **Conclusão:** para fundo de post, o Stitch por MCP segura a consistência. A limitação é o tamanho (1024 px) e a folha com margem, que exige corte.
 
 ## Decisões propostas
 1. **Gemini para fundo e foto** (P1, P2, P3, P5). **Stitch para layout em HTML** (cartaz, capa de proposta, página de links).
@@ -72,7 +75,8 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
 | Escolher quais imagens viram peça (sugiro a1, a2, a3, a5) | [Você] |
 | Aplicar o logo e o título sobre a1 e a5 com os scripts de `tools/` | [Eu] |
 | ~~Rodar P1 por MCP no Stitch e medir tamanho~~ Feito: 1024 px, nota 11 | [Eu] |
-| Rodar P1 três vezes por MCP e comparar a família | [Eu], se você quiser |
+| ~~Rodar P1 três vezes por MCP e comparar a família~~ Feito: mesma família, notas 11, 10, 11 | [Eu] |
+| Testar P2 a P6 por MCP e medir a família de cada um | [Eu], se você quiser |
 | Repetir c sem logo nas referências, quando houver cota | [Você] |
 
 ## Arquivos
