@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.10-teste] 2026-11-15: Gemini
+- `gemini/`: `DESIGN.md` Oka Tauá, `diretrizes.txt` e `roteiro-de-prompts.md` (7 prompts, nota 0 a 2 por critério) para testar o Estilo personalizado com Nano Banana. Sem resultado ainda.
+
 ## [v1.9-rascunho] 2026-11-15: abordagem
 - `19_roteiro-abordagem.md`: mensagens por segmento, 3 toques de acompanhamento, objeções, registro e plano dos 5 primeiros dias.
 

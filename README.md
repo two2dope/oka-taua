@@ -34,6 +34,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 | `17_roteiro-contador.md` | 19 perguntas ao contador em ordem de urgência, com tabela de decisões. Rascunho |
 | `18_calendario-posts.md` | 9 primeiros posts do Oka Tauá com datas, legendas finais, reservas e o que falta produzir. Rascunho |
 | `19_roteiro-abordagem.md` | Abordagem por canal (WhatsApp, e-mail, visita), acompanhamento, objeções, registro e primeira semana. Rascunho |
+| `gemini/` | `DESIGN.md` da marca, texto de diretrizes e roteiro de 7 prompts para testar o Estilo personalizado do Gemini. Teste |
 | `14_checklist-lancamento.md` | Checklist semana a semana até 04/01/2027, com dependências e riscos |
 | `tools/` | Scripts que geram `logo/` e `kit/` |
 | `Gemini_Generated_Image_*.jpeg` | Imagens de origem (geradas por IA) usadas nas peças com foto |
