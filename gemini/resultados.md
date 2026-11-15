@@ -50,7 +50,13 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
 ### 5. Automação via MCP
 - Esta sessão tem as ferramentas do Stitch (criar projeto, criar sistema de design a partir de `DESIGN.md`, gerar tela a partir de texto, baixar HTML e imagem). O formato do `gemini/DESIGN.md` funcionou lá, o que sugere que o fluxo é viável por script.
 - Limite: as imagens do Stitch saíram em **896 a 1376 px**, menores que as do Gemini. Para foto e fundo, Stitch serve rascunho. Para peça impressa, vale gerar no Gemini ou ampliar com ferramenta própria, e conferir.
-- Ainda não testei a geração por MCP. Primeiro teste proposto: 1 prompt (P1) por MCP, ver tamanho e qualidade, antes de automatizar os 7.
+- **Teste P1 por MCP (15/11/2026): funcionou de ponta a ponta.** Seis chamadas, sem abrir o navegador: criar projeto, enviar o `gemini/DESIGN.md` em base64, criar o sistema de design a partir dele, gerar a tela com o prompt P1 e baixar o arquivo.
+  - Resultado: JPEG de **1024 × 1024 px**, aroeira e palha sobre papel, metade esquerda livre. Nota **11 de 12**, igual ao P1 das rodadas b e c. Fica abaixo do P1 do Gemini (2048 px, nota 12).
+  - O Stitch **reescreveu o prompt** antes de gerar: acrescentou "high-end craft studio aesthetic" e citou os hex. Isso vem da conversão do `DESIGN.md` em sistema de design (o Stitch também reescreveu o texto de estilo).
+  - O papel aparece como **folha com borda e margem**, não como fundo de borda a borda. Para post, precisa de corte.
+  - A imagem baixada é grande em base64 (cerca de 1,2 milhão de caracteres) e estoura a leitura direta. Para automatizar, é preciso decodificar o arquivo salvo por script, como fiz.
+  - Salvo em `gemini/teste/mcp_P1.jpg`, só local.
+  - Falta testar o que mais importa: 3 gerações do mesmo prompt para medir consistência.
 
 ## Decisões propostas
 1. **Gemini para fundo e foto** (P1, P2, P3, P5). **Stitch para layout em HTML** (cartaz, capa de proposta, página de links).
@@ -65,7 +71,8 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
 | Corrigir as notas com o seu olho | [Você] |
 | Escolher quais imagens viram peça (sugiro a1, a2, a3, a5) | [Você] |
 | Aplicar o logo e o título sobre a1 e a5 com os scripts de `tools/` | [Eu] |
-| Rodar P1 por MCP no Stitch e medir tamanho | [Eu], se você quiser |
+| ~~Rodar P1 por MCP no Stitch e medir tamanho~~ Feito: 1024 px, nota 11 | [Eu] |
+| Rodar P1 três vezes por MCP e comparar a família | [Eu], se você quiser |
 | Repetir c sem logo nas referências, quando houver cota | [Você] |
 
 ## Arquivos
