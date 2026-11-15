@@ -12,15 +12,15 @@ Versão 0.1, 15/11/2026. Avaliação feita por mim, olhando **uma imagem por pro
 P7 pedia um cartaz com logo e texto. No Gemini saiu imagem. No Stitch saiu **página HTML**.
 
 ## Notas (paleta, uma terrosa, sem texto, espaço livre, tom, evita; máx. 12)
-| Prompt | a | b | c |
-|---|---|---|---|
-| P1 Fundo de post | 12 | 11 | 11 |
-| P2 Mutirão | 10 | 9 | 6 |
-| P3 Oka | 11 | 9 | 8 |
-| P4 Garatuja | 9 | 8 | 9 |
-| P5 Capa de apostila | 11 | 9 | 7 |
-| P6 Quadro de vídeo | 9 | 9 | 7 |
-| **Média P1 a P6** | **10,3** | **9,2** | **8,0** |
+| Prompt | a (Gemini) | b (Stitch) | c (Stitch + ref.) | MCP (Stitch, 1 geração) |
+|---|---|---|---|---|
+| P1 Fundo de post | 12 | 11 | 11 | 11 |
+| P2 Mutirão | 10 | 9 | 6 | 9 |
+| P3 Oka | 11 | 9 | 8 | 7 |
+| P4 Garatuja | 9 | 8 | 9 | 9 |
+| P5 Capa de apostila | 11 | 9 | 7 | 10 |
+| P6 Quadro de vídeo | 9 | 9 | 7 | 11 |
+| **Média P1 a P6** | **10,3** | **9,2** | **8,0** | **9,5** |
 
 Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), a rodada **a** serve, a **b** fica no limite e a **c** precisa de ajuste.
 
@@ -59,6 +59,12 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
   - **Consistência (3 gerações do mesmo P1, mesmo sistema de design):** as três parecem da **mesma família**. Todas têm folha de papel artesanal com borda irregular, pigmentos em montes à direita, metade esquerda limpa, luz suave e nenhum texto. Notas: **11, 10 e 11** (a segunda mostra mesa de madeira ao redor e mais cinza). Diferenças: o fundo ao redor da folha (neutro, madeira, neutro), a quantidade de montes e a terceira traz bolas de argila.
   - O Stitch gerou **um prompt expandido diferente a cada vez** (ele reescreve o seu texto). A família se manteve porque o estilo vem do sistema de design, não do texto exato.
   - Comparativo lado a lado em `gemini/teste/mcp_P1_comparativo.jpg`, só local.
+  - **P2 a P6 por MCP (uma geração cada, mesmo sistema de design).** Notas: P2 9, P3 7, P4 9, P5 10, P6 11. Média P1 a P6: **9,5**, entre o Gemini (10,3) e as rodadas b e c do Stitch (9,2 e 8,0). Tamanhos: 1376 × 768 (P2, P6) e 896 × 1200 (P3, P4, P5), os mesmos das rodadas b e c.
+    - **Melhor:** P6 (quadro de colcha, centro desfocado e livre para título, 11) e P5 (capa, terço superior limpo, 10).
+    - **Pior:** P3 (mesa de professor): cheia de objetos (tesouras, folhas, plantas) e bege dominante, sem a aroeira. Contraria "composição calma, muito ar" (7).
+    - **P5, atenção:** os recortes formam uma figura que lembra uma **cruz** sobre um arco. Não foi pedido. Conferir antes de usar em capa de apostila escolar.
+    - **P2:** mãos e mesa de madeira, sem rostos (cortados na altura dos ombros). Cumpre o pedido.
+    - Entre prompts diferentes, as 6 imagens têm o mesmo ar (luz natural suave, paleta terrosa em tons baixos, papel e tecido). A consistência **dentro do mesmo prompt** só foi medida no P1.
   - **Conclusão:** para fundo de post, o Stitch por MCP segura a consistência. A limitação é o tamanho (1024 px) e a folha com margem, que exige corte.
 
 ## Decisões propostas
@@ -76,7 +82,8 @@ Pela régua do roteiro (9 a 12: usar; 6 a 8: ajustar; abaixo de 6: não pegou), 
 | Aplicar o logo e o título sobre a1 e a5 com os scripts de `tools/` | [Eu] |
 | ~~Rodar P1 por MCP no Stitch e medir tamanho~~ Feito: 1024 px, nota 11 | [Eu] |
 | ~~Rodar P1 três vezes por MCP e comparar a família~~ Feito: mesma família, notas 11, 10, 11 | [Eu] |
-| Testar P2 a P6 por MCP e medir a família de cada um | [Eu], se você quiser |
+| ~~Testar P2 a P6 por MCP~~ Feito: média 9,5 | [Eu] |
+| Repetir P3 e P5 por MCP (os extremos) para ver se o resultado varia | [Eu], se você quiser |
 | Repetir c sem logo nas referências, quando houver cota | [Você] |
 
 ## Arquivos
