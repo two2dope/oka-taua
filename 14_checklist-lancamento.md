@@ -49,7 +49,7 @@ Só depois de o contador confirmar o nome fantasia e de as avaliações estarem 
 
 ## Semana 7 · 28/12: prospecção
 - [ ] **[Você]** Lista de 20 a 30 contatos: antigos clientes, lojistas, escolas, produtores culturais, pequenas indústrias.
-- [ ] **[Eu]** Roteiro de abordagem por canal (WhatsApp, e-mail, visita), curto e sem promessa de milagre.
+- [x] **[Eu]** Roteiro de abordagem por canal. **Em `19_roteiro-abordagem.md`; testar com 5 pessoas antes de ampliar.**
 - [ ] **[Você]** Ver editais abertos para 2027 (cultura, educação) e anotar prazos.
 - [ ] **[Você]** Postar os dois ou três primeiros posts, em ritmo de aquecimento.
 

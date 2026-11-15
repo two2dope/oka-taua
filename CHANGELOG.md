@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.9-rascunho] 2026-11-15: abordagem
+- `19_roteiro-abordagem.md`: mensagens por segmento, 3 toques de acompanhamento, objeções, registro e plano dos 5 primeiros dias.
+
 ## [v1.8-rascunho] 2026-11-15: calendário
 - `18_calendario-posts.md`: 9 posts de 28/12/2026 a 18/01/2027, legendas finais, 4 reservas. Post 8 troca 360° por vídeo personalizado.
 

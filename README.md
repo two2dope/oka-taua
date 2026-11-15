@@ -33,6 +33,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 | `16_modelo-de-proposta.md` | Modelo de proposta de 2 páginas com blocos por pacote, prazo, investimento e regras. Rascunho |
 | `17_roteiro-contador.md` | 19 perguntas ao contador em ordem de urgência, com tabela de decisões. Rascunho |
 | `18_calendario-posts.md` | 9 primeiros posts do Oka Tauá com datas, legendas finais, reservas e o que falta produzir. Rascunho |
+| `19_roteiro-abordagem.md` | Abordagem por canal (WhatsApp, e-mail, visita), acompanhamento, objeções, registro e primeira semana. Rascunho |
 | `14_checklist-lancamento.md` | Checklist semana a semana até 04/01/2027, com dependências e riscos |
 | `tools/` | Scripts que geram `logo/` e `kit/` |
 | `Gemini_Generated_Image_*.jpeg` | Imagens de origem (geradas por IA) usadas nas peças com foto |
