@@ -12,7 +12,7 @@ Contador (CNAEs e nome fantasia) → Google e Instagram renomeados → anúncio.
 - [ ] **[Você]** Registrar `okataua.com.br`. Depois criar o e-mail do domínio, se quiser.
 - [ ] **[Você]** Conferir @ livres: `@okataua` (e reservas `@okataua.estudio`, `@okatauaestudio`) e `@artesania.tf` (reservas `@artesaniatf`, `@artesania.thomaz`).
 - [ ] **[Você]** Busca de anterioridade no INPI (gratuita) para "Oka Tauá", "Garatuja" e "Artesania". Anotar o que aparecer em classes 35, 41, 42 e 20/28.
-- [ ] **[Eu]** Roteiro de perguntas para o contador, em uma página.
+- [x] **[Eu]** Roteiro de perguntas para o contador. **Em `17_roteiro-contador.md`.**
 
 ## Semana 2 · 23/11: catálogo
 O que mais falta. Sem pacote com escopo, prazo e preço, a prospecção não tem o que oferecer.

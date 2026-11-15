@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.7-rascunho] 2026-11-15: contador
+- `17_roteiro-contador.md`: perguntas sobre nome fantasia, CNAEs, Anexo III ou V, Fator R, nota fiscal, Artesania, infoproduto e efeito do CNPJ em benefício.
+
 ## [v1.6-rascunho] 2026-11-15: proposta
 - `16_modelo-de-proposta.md`: modelo de proposta comercial com blocos A, B, C, D e foto/360°, usando `aplicacoes/capa-proposta`. Cláusulas a revisar com quem entenda de contrato.
 
