@@ -110,3 +110,39 @@ Imagens do Thomáz em `quatia/mascote/` (10 arquivos, 1376 × 768, Nano Banana).
 - Pedir "fundo transparente" faz o modelo **desenhar o xadrez**. Peça fundo liso #F2F2F2 e recorte depois.
 - A folha escolhida serve de referência: `Coati_character_sheet_views_a18e3d23.jpg`.
 - Para a pose "plantando", pedir "expressão serena, sobrancelhas relaxadas, olhos abertos".
+
+## 8. Ícone: cabeça com um pedaço do rabo anelado (escolha do Thomáz, 16/11/2026)
+Resolve o problema da cabeça de frente (vira urso): o **rabo anelado** e o **focinho longo** identificam o quati. Use no avatar, no favicon do carômetro e nos estados vazios.
+
+**Como gerar:** abra o Gemini (Nano Banana) ou o Flow, **anexe a folha do personagem** (`Coati_character_sheet_views_a18e3d23.jpg`) como referência e use o prompt abaixo. Gere 4 a 8 e escolha uma.
+
+### Prompt C2 (ícone principal)
+```
+O mesmo quati da imagem de referência, mantendo exatamente o desenho, as proporções e as cores. Faça um ícone quadrado: a cabeça do quati de perfil, virada para a direita, com o focinho longo e pontudo bem visível, uma orelha pequena e redonda, um olho pequeno e calmo, nariz escuro, leve sorriso. Atrás da cabeça, o rabo comprido do quati sobe curvando-se em arco por cima e ao lado da cabeça, mostrando só um pedaço do rabo, com 3 anéis largos bem visíveis, que se alternam entre aroeira #734959 e barro #A66151. O rabo não cobre o rosto.
+
+Corpo da cabeça em barro #A66151, focinho e bochecha em palha #D9BD8B, olho e nariz em aroeira #734959. Uma cor terrosa dominante, o barro.
+
+Estilo: ilustração plana de guache ou papel recortado, formas chapadas e grandes, bordas suaves, sem contorno preto, sem gradiente, sem 3D, sem brilho, sem sombra. Silhueta simples e legível em 64 pixels: poucos detalhes, sem pelos desenhados. Composição centralizada com margem generosa. Fundo totalmente liso em argila clara #F2F2F2, sem textura, sem xadrez, sem transparência desenhada. Sem texto, sem letras, sem logotipo, sem marca d'água.
+```
+
+### Variações (se a principal não servir)
+- **C2-b, três quartos:** troque "de perfil, virada para a direita" por "em três quartos, olhando levemente para a direita, as duas orelhas visíveis". Mantém o focinho longo.
+- **C2-c, rabo em "C":** acrescente "o rabo forma um C aberto envolvendo a cabeça por trás, como um abraço". Fica mais gráfico e simétrico.
+- **C2-d, em círculo:** acrescente "dentro de um círculo de fundo palha claro #F0E5D1, com o rabo saindo um pouco para fora do círculo". Bom para avatar redondo.
+
+### Régua (0 a 2, máx. 12)
+| Critério | 2 pontos |
+|---|---|
+| **É um quati** | Focinho longo e pontudo, orelha pequena, **rabo com anéis** visível |
+| **Leitura a 64 px** | Reduza a 64 px: ainda se vê cabeça, focinho e anéis |
+| **Rabo** | Só um pedaço, com 3 anéis, sem cobrir o rosto |
+| **Paleta** | Barro dominante; palha, aroeira; nada fora da marca |
+| **Consistência** | Parece o mesmo da folha (cabeça, focinho, tom) |
+| **Limpo** | Fundo liso, sem xadrez, texto ou marca d'água |
+
+### Depois de escolher
+1. **Reduza a 64 e a 32 px** e veja se ainda é um quati. Se os anéis virarem mancha, reduza a 2 anéis.
+2. **Recorte do fundo** e refaça em vetor por cima, à mão (ou vetorize e limpe), para ter um SVG de poucas formas e cores exatas da marca.
+3. **Guarde** o ícone em `kit/mascote-icone.svg` e a folha em `kit/mascote-folha.jpg`. Os arquivos de trabalho (as 4 a 8 tentativas) ficam fora do git.
+4. **Declare:** "mascote feito com IA e finalizado à mão".
+5. **Sem ele dentro do logo.** O mascote fica ao lado do logo Quatiá, nunca dentro.

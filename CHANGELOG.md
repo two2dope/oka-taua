@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.23] 2026-11-16: prompt do ícone do mascote
+- `gemini/mascote-quati.md` seção 8: prompt C2 (cabeça de perfil com um pedaço do rabo anelado, escolha do Thomáz), 3 variações, régua com teste a 64 px e passos de tratamento.
+
 ## [v1.22] 2026-11-16: logo Quatiá v1.1 aprovado e artes refeitas
 - Thomáz aprovou o logo (semente a 22%, 9° à direita, 0,68 da largura do "a"). `tools/build_kit.py` usa os mesmos valores. Refeitos: `kit/ig-post-03` (post da Quatiá), `kit/ig-destaque-quatia` (rótulo e linhas descidos para não cruzar o rabo do "q") e `aplicacoes/capa-quatia`. Removidos `kit/ig-destaque-garatuja.*` e `aplicacoes/capa-garatuja.*`.
 - Corrigido o `18_calendario-posts.md`: o post da Quatiá usa `ig-post-03` e o post "IA com direção humana" usa `ig-post-04` (estavam trocados).
