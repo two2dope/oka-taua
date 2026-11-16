@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.21] 2026-11-16: semente deslocada para a direita
+- Logo Quatiá: semente movida um pouco para a direita do "a" (posição 0,68 da largura da letra, antes 0,60). Tamanho e inclinação mantidos. **Aguardando aprovação final.**
+
 ## [v1.20] 2026-11-16: logo Quatiá v1.1 com semente
 - Thomáz escolheu a semente no lugar do acento, menor (0,22 do corpo, antes 0,28) e girada 9 graus à direita. `logo/quatia-positivo.svg` e `logo/quatia-negativo.svg` são a versão oficial. **Aguardando aprovação final.**
 

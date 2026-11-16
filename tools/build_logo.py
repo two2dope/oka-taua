@@ -178,7 +178,7 @@ def quatia(variant, negative):
     d, info = FIf.path('quatia', 30, y, size)
     ch, cx0, adv = info[-1]
     xh = FIf.xheight_top('a', size)
-    cx = cx0 + adv * 0.60
+    cx = cx0 + adv * 0.68  # 16/11/2026: semente um pouco mais à direita do "a" (antes 0.60)
     by = y - xh - 7
     h = 0.22 * size
     mk = semente
