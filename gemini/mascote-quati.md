@@ -198,3 +198,45 @@ Doze imagens novas em `quatia/mascote/` (`Coati_...` e `Simplified_coati_...`, 1
 - **Recorte rascunho** atualizado em `kit/mascote-icone-rascunho.png` (fundo transparente, 839 × 839). A borda é suave, não é vetor.
 
 **Próximo passo:** refazer em vetor, por cima, em 6 formas (corpo, focinho Palha, orelha e miolo, olho e nariz, rabo, anéis), com as cores exatas da marca. Depois, as poses do corpo inteiro com este mesmo quati como referência.
+
+## 11. Monograma "Q": o rabo vira o círculo da letra (ideia do Thomáz, 16/11/2026)
+**Ideia:** o rabo anelado do quati curva-se em volta da cabeça e forma o **círculo do Q**; a ponta do rabo cruza para fora, embaixo à direita, e vira a **cauda do Q**. A cabeça entra em **perspectiva de três quartos** dentro do círculo.
+
+**Por que tende a funcionar melhor que o ícone de perfil**
+- Na primeira rodada de ícones o rabo em "C" envolvendo a cabeça já saiu, mas lia como "C" ou "G". Com a **cauda cruzando**, esse defeito vira a característica: é um **Q**, a inicial de Quatiá.
+- O círculo dá **silhueta fixa** (cabe em avatar redondo, favicon e selo) e o rabo faz o trabalho do contorno, sem precisar de círculo extra.
+- Liga o mascote ao nome, como o "oka" com a gota liga o avatar do Oka Tauá.
+
+**Riscos**
+- **Ler como "C" ou "O"** se a cauda do Q não cruzar com clareza. A cauda precisa sair do círculo.
+- **Anéis do rabo viram o contorno**: em fundo Aroeira os anéis escuros somem. Na versão escura, anéis em **Palha e Mata**.
+- **Competir com o logo**: o logo é o wordmark "quatiá" em itálico. O monograma é só para avatar, favicon e selo; **não entra dentro do logo**.
+- **Registro:** figura nova. Antes de usar como marca, buscar "quati" e "Q com animal" no INPI e consultar advogado de PI **[não verificado]**.
+
+**Papéis**
+- **Monograma Q:** avatar, favicon, selo, canto de cartão, carômetro (cabeçalho e estado vazio pequeno).
+- **Quati de corpo inteiro (folha):** poses, capa, estados vazios grandes. As duas coisas **coexistem**; o monograma não substitui o personagem.
+
+### Prompt C3 (monograma Q principal)
+Anexe a folha do personagem **e** a imagem `Simplified_coati_head_design_0d5a840a` como referências.
+```
+O mesmo quati e o mesmo estilo chapado das imagens de referência, agora como um monograma da letra Q maiúscula. O rabo comprido e anelado do quati curva-se em volta e forma o círculo da letra Q, quase completo, com 4 anéis largos que se alternam entre aroeira #734959 e barro #A66151. A ponta do rabo cruza o círculo na parte de baixo à direita e sai para fora em um traço curto e grosso, formando a cauda do Q, bem visível. Dentro do círculo, a cabeça do quati em perspectiva de três quartos, olhando levemente para a direita, focinho longo e pontudo, uma orelha pequena e redonda, olho pequeno e calmo, nariz escuro, sorriso suave. A cabeça não toca o rabo.
+
+Cores: cabeça em barro #A66151, focinho e bochecha em palha #D9BD8B, olho e nariz em aroeira #734959. Estilo: formas planas de guache ou papel recortado, sem contorno preto, sem gradiente, sem 3D, sem brilho. Poucos detalhes, legível em 32 pixels. Composição centralizada, simétrica em peso, com margem. Fundo totalmente liso #F2F2F2, sem textura, sem xadrez. Sem texto, sem letras além da forma do Q, sem logotipo, sem marca d'água.
+```
+
+### Variações
+- **C3-b, para fundo escuro:** troque "alternam entre aroeira e barro" por "alternam entre palha #D9BD8B e mata #838973", e peça "fundo liso aroeira #734959".
+- **C3-c, só a letra:** "a cabeça do quati aparece só da altura dos olhos para cima, espiando por cima de uma borda do círculo".
+- **C3-d, perspectiva:** acrescente "cabeça em perspectiva de três quartos, com as duas orelhas visíveis, como se o quati olhasse para o espectador".
+- **C3-e, semente:** acrescente "uma pequena semente em mata #838973 flutua perto da cauda do Q", ecoando a semente do logo.
+
+### Régua (0 a 2, máx. 12)
+| Critério | 2 pontos |
+|---|---|
+| **Lê como Q** | Círculo + cauda que cruza e sai; não parece C, G ou O |
+| **É um quati** | Focinho longo, orelha pequena, anéis no rabo |
+| **Perspectiva** | Cabeça em três quartos, sem virar urso |
+| **Leitura a 32 px** | O Q e a cabeça ainda aparecem |
+| **Paleta** | Só a da marca; barro dominante |
+| **Limpo** | Fundo liso, sem texto ou xadrez, formas chapadas |

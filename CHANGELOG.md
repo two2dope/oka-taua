@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.26] 2026-11-16: monograma Q com o rabo do quati
+- `gemini/mascote-quati.md` seção 11: ideia do Thomáz (rabo anelado forma o círculo do Q, a ponta vira a cauda da letra, cabeça em perspectiva dentro). Prompt C3, quatro variações, régua e riscos (ler como C, anéis somem em fundo escuro, registro de figura). Coexiste com o quati de corpo inteiro.
+
 ## [v1.25] 2026-11-16: rodada C2-e do mascote
 - 12 imagens novas em `quatia/mascote/`. Escolhida `Simplified_coati_head_design_0d5a840a` (11 de 12): forma fechada, rabo menor, legível a 32 px. Recorte rascunho atualizado em `kit/mascote-icone-rascunho.png`. Avaliação em `gemini/mascote-quati.md` seção 10.
 
