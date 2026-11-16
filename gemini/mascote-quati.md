@@ -1,0 +1,90 @@
+# Mascote da Quatiá: prompts para Nano Banana (Gemini ou Flow)
+
+Versão 0.1, 16/11/2026. Mascote **quati** da linha Quatiá (educação e infância). Decisão do Thomáz em 16/11/2026: o mascote **pode** ser gerado com IA, com revisão humana e declarado ("feito com IA"). O **logo** continua só em arquivo.
+
+## 1. O que o mascote precisa ser
+- **Pequeno e simples.** Vai aparecer em estados vazios, mensagens de sucesso, capa de apostila e avatar. Precisa ler bem a 64 px.
+- **Acolhedor, não infantil demais.** O comprador é a escola. Nada de olhos gigantes brilhantes, estrelinhas ou cara de desenho comercial.
+- **Paleta da marca**, com **uma cor terrosa dominante**: corpo em **Barro** `#A66151`, barriga e focinho em **Palha** `#D9BD8B` e **Argila Clara** `#F2F2F2`, anéis do rabo em **Aroeira** `#734959`, olho e nariz em Aroeira.
+- **Anatomia do quati** (*Nasua nasua*): focinho comprido e móvel, orelhas pequenas e redondas, corpo alongado, **rabo comprido e erguido, com anéis**. Sem o rabo anelado ele vira gambá ou guaxinim.
+- **Traço:** forma chapada, bordas suaves, textura leve de papel ou guache, sem contorno preto duro, sem brilho plástico, sem gradiente 3D.
+- **Sem texto, sem logo, sem marca d'água** dentro da imagem.
+- **Ideia de marca:** o quati planta sementes. Um **brotinho ou semente** pode aparecer em uma das poses, sempre em Mata `#838973`.
+
+## 2. Fluxo (nesta ordem)
+1. **Folha do personagem** (prompt A) no Gemini com Nano Banana. Gere 4 a 8 variações e **escolha uma**. Essa é a referência de tudo.
+2. **Poses** (prompts B1 a B5): anexe a folha escolhida como imagem de referência e peça a mesma personagem. No **Flow**, use a folha como "ingrediente" (imagem de referência) em cada geração.
+3. **Pontuar** com a régua da seção 4. Descarte o que passar de duas falhas.
+4. **Tratar:** recortar do fundo, ajustar cores aos hex da marca, limpar o rabo e o focinho à mão (ideal: redesenhar por cima em um editor vetorial para virar SVG).
+5. **Legenda:** "mascote feito com IA e finalizado à mão".
+
+## 3. Prompts
+
+### A. Folha do personagem (gere primeiro)
+```
+Folha de personagem de um quati (Nasua nasua) mascote de uma linha educacional brasileira, para crianças de 6 a 11 anos e para escolas. Mostre o mesmo quati em três vistas: de frente, de três quartos e de perfil, em fundo liso Argila Clara #F2F2F2, com bastante espaço ao redor.
+
+Corpo alongado e arredondado, focinho comprido e simpático, orelhas pequenas e redondas, olhos pequenos e calmos, expressão acolhedora com um leve sorriso. Rabo comprido, erguido, com anéis. Proporção de mascote: cabeça um pouco maior que o normal, mas realista, sem olhos gigantes.
+
+Cores só desta paleta: corpo em barro #A66151, barriga e focinho em palha #D9BD8B, detalhes claros em #F2F2F2, anéis do rabo e olhos e nariz em aroeira #734959. Uma única cor terrosa dominante, o barro.
+
+Estilo: ilustração feita à mão em guache ou papel recortado, formas chapadas, bordas suaves, textura leve de papel, sem contorno preto, sem gradiente, sem brilho, sem sombra pesada. Calmo, elegante, terroso. Sem texto, sem letras, sem logotipo, sem marca d'água.
+```
+
+### B1. Pose "olá" (boas-vindas)
+Anexe a folha escolhida.
+```
+O mesmo quati da imagem de referência, mantendo exatamente o desenho, as proporções e as cores. Pose: em pé, acenando com uma pata, olhando para o espectador, sorriso leve. Corpo de frente ou três quartos. Fundo liso #F2F2F2 com muito espaço livre. Mesmo estilo: guache chapado, bordas suaves, paleta barro, palha, aroeira. Sem texto, sem logotipo.
+```
+
+### B2. Pose "plantando" (a ideia da marca)
+```
+O mesmo quati da imagem de referência, mesmo desenho e cores. Pose: de lado, agachado, usando as patas e o focinho para plantar uma semente pequena na terra, com um brotinho verde-musgo #838973 saindo do chão. Expressão concentrada e doce. Fundo liso #F2F2F2. Mesmo estilo chapado de guache. Sem texto, sem logotipo.
+```
+
+### B3. Pose "lendo" (educação)
+```
+O mesmo quati da imagem de referência, mesmo desenho e cores. Pose: sentado, segurando um caderno aberto de capa em rio #7BA1A6, olhando para a página com curiosidade. O caderno não tem nenhuma letra ou desenho nas páginas, apenas cor. Fundo liso #F2F2F2. Mesmo estilo chapado. Sem texto, sem logotipo.
+```
+
+### B4. Pose "feito" (mensagem de sucesso)
+```
+O mesmo quati da imagem de referência, mesmo desenho e cores. Pose: de frente, com as duas patas levantadas, rabo bem erguido, olhos fechados de contentamento. Alguns pontinhos pequenos em mata #838973, barro e rio #7BA1A6 ao redor, como confete discreto, sem estrelas. Fundo liso #F2F2F2. Mesmo estilo chapado. Sem texto, sem logotipo.
+```
+
+### B5. Pose "vazio" (estado sem dados)
+```
+O mesmo quati da imagem de referência, mesmo desenho e cores. Pose: sentado de lado, olhando para um espaço vazio à frente, cabeça levemente inclinada, expressão calma e curiosa. Muito espaço livre ao redor. Fundo liso #F2F2F2. Mesmo estilo chapado. Sem texto, sem logotipo.
+```
+
+### C. Ícone pequeno (avatar e favicon)
+```
+Apenas a cabeça do mesmo quati da imagem de referência, de frente, centralizada num círculo de fundo palha claro #F0E5D1. Silhueta simples e legível em 64 pixels: focinho comprido, orelhas redondas, dois olhos pequenos, nariz em aroeira #734959. Formas chapadas, sem detalhe fino. Sem texto, sem logotipo.
+```
+
+## 4. Régua de avaliação (0 a 2 por critério, máximo 12)
+| Critério | 2 pontos |
+|---|---|
+| **Paleta** | Só as cores da marca; uma terrosa dominante (Barro) |
+| **É um quati** | Focinho comprido, orelhas pequenas, **rabo anelado** erguido |
+| **Consistência** | Mesma personagem da folha: cabeça, focinho, anéis, proporção |
+| **Tom** | Acolhedor e calmo; nada de olho gigante, brilho ou 3D |
+| **Leitura pequena** | Reconhecível a 64 px; silhueta clara |
+| **Sem texto e sem erro** | Sem letras, logo ou marca d'água; patas e dedos corretos |
+
+Notas: 10 a 12 usar, 7 a 9 retocar à mão, abaixo de 7 regerar. O **ponto mais provável de falha** é a consistência entre poses: gere sempre com a folha anexada e peça "o mesmo quati".
+
+## 5. Problemas esperados e correção
+- **Vira guaxinim, raposa ou gambá:** acrescente "focinho longo e pontudo, tipo quati brasileiro, rabo anelado erguido" e cite "Nasua nasua".
+- **Cor fora da paleta:** peça "apenas estas cores hex" e corrija depois no editor (substituir cores).
+- **Fica 3D, fofo demais ou com brilho:** acrescente "ilustração plana de guache, sem 3D, sem brilho, sem olhos grandes".
+- **Texto ou rabisco legível no caderno:** peça "páginas sem nenhuma marca" e apague à mão.
+- **Fundo não é liso:** peça "fundo totalmente liso #F2F2F2" e recorte depois. O Nano Banana não entrega fundo transparente.
+- **Mãos e patas erradas:** regerar ou redesenhar a pata.
+
+## 6. Cuidados
+- **Autoria e registro [não verificado]:** imagem gerada só por IA pode ter proteção autoral e registro de marca mais frágeis. Para o mascote virar ativo da marca, **retoque ou redesenhe à mão por cima** e guarde os arquivos de trabalho. Antes de registrar no INPI como figura, consulte um advogado de PI. Isto não é parecer jurídico.
+- **Semelhança com personagens existentes:** pesquise "quati mascote" e "personagem quati" no INPI e no Google Imagens antes de fixar o desenho.
+- **Declarar o uso de IA** na legenda e no material de venda, como a marca já faz.
+- **Um mascote só.** Quando um desenho passar da nota 10, congele a folha em `kit/` e use sempre a mesma como referência.
+- O mascote **não substitui o logo**. O logo Quatiá (`logo/quatia-*.svg`) continua em arquivo; o quati aparece ao lado, nunca dentro do logo, até haver aprovação.

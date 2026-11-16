@@ -2,6 +2,10 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.18] 2026-11-16: logo Quatiá v1.1 e prompts do mascote
+- `logo/quatia-positivo.svg` e `logo/quatia-negativo.svg`: gerados por `tools/build_logo.py` (Fraunces itálico em curvas, mesmo layout aprovado da Garatuja, descritor "material pedagógico", "por oka tauá"). Logo v1.1, motivo: troca de nome por anterioridade no INPI. **Aguardando aprovação.** Os `garatuja-*.svg` ficam como histórico.
+- `gemini/mascote-quati.md`: folha do personagem, 5 poses e ícone, régua de nota, problemas esperados e cuidados de autoria.
+
 ## [v1.17] 2026-11-16: teste v0.3 do carômetro, regras v0.4 e mascote
 - Stitch v0.3 (projeto "Quatiá · teste carômetro v0.3"): barras com os hex certos, cartão sem nascimento nem responsável, texto de apoio e aviso aplicados. **Falhas:** retratos sintéticos de crianças em 7 de 12 cartões (HTML guardado), selo em 12 px, texto Mata sobre Mata clara (2,8:1), filtro ativo branco sobre Rio (2,8:1), tokens do Material redefinidos. O retry pediu 8 cartões só com iniciais; o HTML guardado ainda mostra 12 com fotos.
 - `carometro/DESIGN.md` v0.4: regras de texto sobre tinta, filtro ativo em Aroeira, proibição de foto de criança (inclusive IA), mínimo de 14 px no selo.

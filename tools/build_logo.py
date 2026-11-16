@@ -162,6 +162,19 @@ body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + desc(34, 98, 'MATERIAL PEDA
         line(144, 2.5, C['palha']) + line(153, 2.5, C['palha'], 0.6) + line(162, 2.5, C['palha'], 0.3))
 files['garatuja-negativo.svg'] = svg(360, 170, body, 'Garatuja, por Oka Tauá', 'Linha de educação e infância, versão negativa, com folga para as faixas', bg=C['aro'])
 
+# --- Quatiá (v1.1, 16/11/2026): troca de nome da linha Garatuja, mesma construção e mesmo layout
+d, _ = FIf.path('quatiá', 30, 84, 68)
+body = ('<path fill="%s" d="%s"/>' % (C['barro'], d) + desc(34, 118, 'MATERIAL PEDAGÓGICO', C['aro'], 11) +
+        bar(34, 130, 40, 6, C['barro']) + bar(78, 130, 56, 6, C['barro'], 0.6) + bar(138, 130, 16, 6, C['barro'], 0.3) +
+        '<path fill="%s" d="%s"/>' % (C['aro'], DMf.path('por oka tauá', 34, 158, 12)[0]))
+files['quatia-positivo.svg'] = svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão positiva')
+
+d, _ = FIf.path('quatiá', 30, 66, 68)
+body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + desc(34, 98, 'MATERIAL PEDAGÓGICO', C['palha'], 11) +
+        '<path fill="%s" d="%s"/>' % (C['palha'], DMf.path('por oka tauá', 34, 120, 12)[0]) +
+        line(144, 2.5, C['palha']) + line(153, 2.5, C['palha'], 0.6) + line(162, 2.5, C['palha'], 0.3))
+files['quatia-negativo.svg'] = svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão negativa', bg=C['aro'])
+
 for name, content in files.items():
     open(os.path.join(OUT, name), 'w', encoding='utf-8').write(content)
 
