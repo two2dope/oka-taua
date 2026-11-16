@@ -2,6 +2,10 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.15] 2026-11-16: carômetro v0.2 após teste no Stitch
+- Teste da tela "5º ano B" no Stitch: leitura boa, mas **sóbria demais**. A saída não tinha SVG, itálico, barras nem rabisco, e o Stitch inventou cores fora da paleta (vermelho #ba1a1a, verdes) e usou tokens do Material.
+- `carometro/DESIGN.md`: camada lúdica reescrita em 10 itens concretos (mínimo de quatro por tela), cinco tintas com contraste medido (5,6 a 6,0:1), paleta travada e proibição de tela "limpa demais". Não retestado.
+
 ## [v1.14] 2026-11-16: DESIGN.md do carômetro
 - `carometro/DESIGN.md`: sistema de interface do carômetro (linha Quatiá), derivado de `gemini/DESIGN.md`. Contrastes medidos (WCAG), estados com ícone e texto, camada lúdica, regras de privacidade de imagem. Nome do produto e logo Quatiá v1.1 ainda por definir.
 

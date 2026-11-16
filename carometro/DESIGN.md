@@ -17,6 +17,11 @@ colors:
   surface-dark: "#734959"
   on-surface-dark: "#F2F2F2"
   border: "#A1978E"
+  tint-palha: "#F0E5D1"
+  tint-rio: "#D7E3E4"
+  tint-barro: "#EFE3E0"
+  tint-mata: "#E0E2DC"
+  tint-ocre: "#ECDDD0"
 typography:
   display:
     fontFamily: Fraunces
@@ -89,8 +94,19 @@ Fundo claro como padrão. Fundo em Aroeira só para cabeçalho, rodapé e telas 
 - Mata sobre Argila 3,2:1, Rio 2,5:1, Ocre 2,6:1, Pedra Seca 2,6:1: **nunca** como cor de texto. Servem para fundo, borda, barra e ícone.
 - Aroeira sobre Palha 4,1:1: só para texto grande. Texto pequeno sobre Palha ou Rio não passa.
 
+**Tintas** (a cor da paleta misturada com branco, para fundos de cartão e de resumo). Aroeira sobre elas passa em todas, de 5,6:1 a 6,0:1:
+
+| Tinta | Hex | Origem |
+|---|---|---|
+| Palha clara | #F0E5D1 | Palha 40% |
+| Rio claro | #D7E3E4 | Rio 30% |
+| Barro claro | #EFE3E0 | Barro 18% |
+| Mata clara | #E0E2DC | Mata 25% |
+| Ocre claro | #ECDDD0 | Ocre 30% |
+
 Regras:
-- **No máximo uma cor terrosa de acento por tela** (Ocre ou Barro), fora os estados.
+- **Paleta travada:** só as cores das tabelas acima. **Não gerar** vermelho, verde ou azul de sistema, nem tokens do Material Design. Erro e pendência usam Barro, sucesso usa Mata.
+- **No máximo uma cor terrosa de acento forte por tela** (Ocre ou Barro), fora os estados. As **tintas** podem aparecer à vontade, porque são suaves.
 - **Estados nunca dependem só da cor**: sempre ícone mais texto. Sucesso em Mata, atenção em Palha, erro em Barro, cada um com o rótulo escrito.
 - Sem azul, vermelho vivo ou verde saturado de sistema. Sem gradiente chamativo, sombra dura ou brilho plástico.
 
@@ -109,10 +125,20 @@ Regras:
 - **Foco por teclado visível** (anel de 2 px em Aroeira) e alvos de toque de pelo menos 44 px.
 
 ## Camada lúdica (o que a Quatiá acrescenta)
-- **Rabisco à mão** em Aroeira ou Palha, uma linha só, nos estados vazios, nas telas de boas-vindas e no rodapé. Desenho humano, sem gerar com IA.
-- **Mascote quati**: pequeno, nos estados vazios e nas mensagens de sucesso. Só quando existir o desenho oficial.
-- **Cantos mais macios** que o Oka Tauá (12 e 16 px, contra 4 px), mantendo a paleta.
-- Microtexto acolhedor, uma frase por tela, nunca em tela de erro ou de dado sensível.
+Sem esta camada a tela fica de painel administrativo genérico. **Toda tela precisa ter pelo menos quatro itens da lista abaixo**, sem perder a leitura rápida.
+
+1. **Nome em itálico:** "Quatiá" no cabeçalho em Fraunces itálico, com "por oka tauá" em DM Sans pequeno ao lado.
+2. **Três barras de pontas arredondadas** (Mata, Barro, Rio; 4 px de altura, 48, 32 e 20 px de largura) abaixo do título da página. Nunca encostam no texto.
+3. **Título da tela em Fraunces 40 px** com um **sublinhado rabiscado**: traço ondulado único, à mão, em Palha, de 6 px, que passa por baixo de parte do título. É um SVG simples, desenhado por uma pessoa, com leve irregularidade.
+4. **Cartões de resumo coloridos por tinta**: cada número (alunos, autorizadas, pendentes) em um cartão de tinta diferente (Rio claro, Mata clara, Barro clara), com ícone grande em Aroeira e número em Fraunces 40 px.
+5. **Avatares de iniciais coloridos em rodízio**: círculos nas cinco tintas, iniciais em Fraunces Aroeira, aro de 2 px na cor cheia da mesma família. Sem silhueta cinza.
+6. **Cartões de aluno com forma própria**: cantos de 16 px e um **canto superior direito cortado em arco maior (32 px)**, como uma folha ou etiqueta. O selo de autorização fica nessa dobra.
+7. **Selo de estado em pílula** com ícone e texto, na tinta do estado (Mata clara para autorizado, Barro clara para pendente).
+8. **Respiros desenhados:** rodapé com uma linha rabiscada e a frase de acolhimento em itálico ("Uma turma de cada vez."). Estados vazios com o **quati** pequeno e três pontos (Mata, Barro, Rio) em volta, só quando existir o desenho oficial. Até lá, usar só os pontos.
+9. **Cantos macios** em tudo: 12 px nos controles, 16 px nos cartões, pílula nos filtros.
+10. **Fundo em dois níveis:** a tela em Argila Clara e uma faixa de cabeçalho em Aroeira com as barras do item 2 no pé.
+
+Limites: rabisco e mascote são **desenho humano, nunca IA**. Microtexto acolhedor só em tela comum, nunca em erro ou dado sensível. O lúdico nunca reduz o contraste nem o tamanho do texto.
 
 ## Privacidade e imagem
 - O produto lida com **fotos e dados de crianças**. A interface mostra o estado da autorização dos responsáveis em cada cartão e nunca exibe foto sem ela.
@@ -121,6 +147,8 @@ Regras:
 
 ## O que evitar
 - Cores primárias de brinquedo, balões, estrelinhas e fonte de desenho animado. O comprador é a escola.
+- Tela "limpa demais": só cartão branco, fio cinza e ícone de sistema. É o que o Stitch entregou no primeiro teste (16/11/2026).
+- Cores fora da paleta e tokens do Material Design.
 - Letras em blocos coloridos e os quatro quadrados coloridos.
 - Texto de apoio em Pedra Seca, Rio ou Mata sobre fundo claro.
 - Estado indicado só por cor.
