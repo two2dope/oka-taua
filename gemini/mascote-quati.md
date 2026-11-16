@@ -146,3 +146,36 @@ Estilo: ilustração plana de guache ou papel recortado, formas chapadas e grand
 3. **Guarde** o ícone em `kit/mascote-icone.svg` e a folha em `kit/mascote-folha.jpg`. Os arquivos de trabalho (as 4 a 8 tentativas) ficam fora do git.
 4. **Declare:** "mascote feito com IA e finalizado à mão".
 5. **Sem ele dentro do logo.** O mascote fica ao lado do logo Quatiá, nunca dentro.
+
+## 9. Resultado do ícone (16/11/2026)
+Quatro imagens novas em `quatia/mascote/` (`Coati_head_icon_design_*.jpg`, 1024 × 1024), todas com o **rabo em "C"** envolvendo a cabeça de perfil. Thomáz testou as variações e considerou a **C2-b** a mais aceitável; as demais não melhoraram. Notas minhas pela régua da seção 8 (corrija se discordar):
+
+| Arquivo (final) | Nota | Observação |
+|---|---|---|
+| `...48d0aad0` | **10** | Menos anéis (4 escuros), forma mais limpa, focinho longo, sorriso suave. **Escolhida como base** |
+| `...0613c739` | 9 | Boa, mas 7 anéis e o pescoço fica largo |
+| `...7e19f4bc` | 9 | Cabeça mais bem desenhada, mas o rabo domina o quadro e tem anéis demais |
+| `...991bc983` | 9 | Parecida com a anterior, rabo grande |
+
+**O que acertou:** é um quati (focinho longo e pontudo, orelha pequena, rabo anelado); paleta da marca (barro dominante, palha, aroeira); fundo liso sem xadrez; sem texto. A cabeça de perfil resolveu o problema do urso.
+
+**O que ficou fora do pedido:**
+- **Anéis demais.** Pedi 3; vieram de 4 a 7. A 32 px viram faixas e o ícone lembra uma letra **"C" ou "G"** com uma cabeça dentro.
+- **O rabo é maior que a cabeça**, então o ícone lê como um "C" gráfico antes de ler como quati.
+- **Mancha clara sobre o olho** (parece sobrancelha) e **orelha de trás mais escura**: aceitável, mas pode virar ruído em tamanho pequeno.
+
+**Teste de fundo (recorte automático da escolhida):**
+- **Argila Clara e Palha clara:** funciona bem, a 128, 64 e 32 px.
+- **Aroeira:** os anéis escuros **somem**, porque têm a mesma cor do fundo. Em fundo Aroeira (cabeçalho do carômetro, post escuro) usar o ícone dentro de um círculo Palha claro `#F0E5D1` (variação C2-d), ou uma versão com anéis em Mata `#838973`.
+- Recorte salvo como `kit/mascote-icone-rascunho.png` (fundo transparente, 682 × 682). **Rascunho:** a borda é suave, mas não é vetor.
+
+**Próximos passos**
+1. Gerar uma versão com **2 a 3 anéis largos** e o rabo **menor** (prompt C2-e abaixo).
+2. Escolher a final e refazer em **vetor** por cima, à mão, em poucas formas.
+3. Criar a versão para fundo escuro (círculo Palha ou anéis em Mata).
+
+### Prompt C2-e (menos anéis, rabo menor)
+Anexe a folha do personagem **e** a imagem `...48d0aad0` como referências.
+```
+O mesmo quati e o mesmo estilo da imagem de referência (cabeça de perfil virada para a direita, focinho longo, sorriso suave), mas simplifique: o rabo é bem menor, uma curva curta que sobe atrás da cabeça e para na altura das orelhas, com apenas 3 anéis largos, sem passar da altura da cabeça. A cabeça ocupa dois terços do quadro. Sem mancha clara sobre o olho. Mesma paleta (barro #A66151, palha #D9BD8B, aroeira #734959), formas chapadas, fundo liso #F2F2F2, sem texto, sem xadrez.
+```

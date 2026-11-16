@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.24] 2026-11-16: avaliação do ícone do mascote
+- 4 imagens novas em `quatia/mascote/`. Melhor: `...48d0aad0` (10). Problemas: 4 a 7 anéis (pedi 3), rabo maior que a cabeça, anéis escuros somem em fundo Aroeira. Recorte rascunho em `kit/mascote-icone-rascunho.png`. Prompt C2-e em `gemini/mascote-quati.md` seção 9. `download.zip` da pasta não foi aberto nem versionado.
+
 ## [v1.23] 2026-11-16: prompt do ícone do mascote
 - `gemini/mascote-quati.md` seção 8: prompt C2 (cabeça de perfil com um pedaço do rabo anelado, escolha do Thomáz), 3 variações, régua com teste a 64 px e passos de tratamento.
 
