@@ -88,3 +88,25 @@ Notas: 10 a 12 usar, 7 a 9 retocar à mão, abaixo de 7 regerar. O **ponto mais 
 - **Declarar o uso de IA** na legenda e no material de venda, como a marca já faz.
 - **Um mascote só.** Quando um desenho passar da nota 10, congele a folha em `kit/` e use sempre a mesma como referência.
 - O mascote **não substitui o logo**. O logo Quatiá (`logo/quatia-*.svg`) continua em arquivo; o quati aparece ao lado, nunca dentro do logo, até haver aprovação.
+
+## 7. Resultado da primeira rodada (16/11/2026)
+Imagens do Thomáz em `quatia/mascote/` (10 arquivos, 1376 × 768, Nano Banana). Notas minhas pela régua da seção 4; **corrija as que discordar**.
+
+| Imagem | Nota | Observação |
+|---|---|---|
+| Folha do personagem (3 vistas) | 11 | É um quati de verdade: focinho longo, rabo anelado, paleta certa. Vista do meio mais magra |
+| Olá (acenando) | 11 | Consistente com a folha. Pequeno no quadro |
+| Lendo (caderno em Rio) | 11 | Boa. Caderno sem letras, como pedido |
+| Feito (patas para cima, pontinhos) | 11 | Confete discreto nas cores da marca, sem estrelas |
+| Vazio (sentado) | 10 | Rabo mais curto e corpo diferente da folha |
+| Plantando (brotinho) | 9 | **Sobrancelha franzida** (parece bravo) e corpo mais pesado. A ideia da marca está certa |
+| Cabeça 1 (barro, círculo palha) | 9 | Mais fiel à folha. Manchinhas sobre os olhos parecem sobrancelhas |
+| Cabeça 2 (aroeira, máscara clara) | 8 | Melhor como ícone gráfico, mas parece **urso ou texugo**: o focinho some de frente |
+| Cabeça 3 (aroeira, "transparente") | 5 | O **xadrez de transparência veio dentro da imagem**; urso. Descartar |
+| Cabeça 4 (ocre) | 7 | Fora do Barro (Ocre dominante); parece raposa |
+
+**Lições**
+- O corpo inteiro funciona. A **cabeça de frente não**: sem o focinho longo e sem o rabo, o quati vira urso. Para ícone, usar **cabeça de três quartos ou de perfil**, com o focinho longo, ou a cabeça com um pedaço do rabo anelado.
+- Pedir "fundo transparente" faz o modelo **desenhar o xadrez**. Peça fundo liso #F2F2F2 e recorte depois.
+- A folha escolhida serve de referência: `Coati_character_sheet_views_a18e3d23.jpg`.
+- Para a pose "plantando", pedir "expressão serena, sobrancelhas relaxadas, olhos abertos".

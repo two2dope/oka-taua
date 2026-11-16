@@ -2,6 +2,10 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.19] 2026-11-16: acento do logo vira broto ou semente; primeira rodada do mascote
+- Thomáz aprovou o logo Quatiá com ressalva: acento mais próximo de broto ou semente. `tools/build_logo.py` gera `logo/quatia-broto-*.svg` e `logo/quatia-semente-*.svg` (positivo e negativo; Mata no positivo, Palha no negativo). Os `quatia-positivo/negativo.svg` com acento ficam até a escolha.
+- Mascote: 10 imagens em `quatia/mascote/`; avaliação em `gemini/mascote-quati.md` seção 7. Corpo inteiro serve; cabeça de frente vira urso.
+
 ## [v1.18] 2026-11-16: logo Quatiá v1.1 e prompts do mascote
 - `logo/quatia-positivo.svg` e `logo/quatia-negativo.svg`: gerados por `tools/build_logo.py` (Fraunces itálico em curvas, mesmo layout aprovado da Garatuja, descritor "material pedagógico", "por oka tauá"). Logo v1.1, motivo: troca de nome por anterioridade no INPI. **Aguardando aprovação.** Os `garatuja-*.svg` ficam como histórico.
 - `gemini/mascote-quati.md`: folha do personagem, 5 poses e ícone, régua de nota, problemas esperados e cuidados de autoria.
