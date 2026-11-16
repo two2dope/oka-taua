@@ -179,3 +179,22 @@ Anexe a folha do personagem **e** a imagem `...48d0aad0` como referências.
 ```
 O mesmo quati e o mesmo estilo da imagem de referência (cabeça de perfil virada para a direita, focinho longo, sorriso suave), mas simplifique: o rabo é bem menor, uma curva curta que sobe atrás da cabeça e para na altura das orelhas, com apenas 3 anéis largos, sem passar da altura da cabeça. A cabeça ocupa dois terços do quadro. Sem mancha clara sobre o olho. Mesma paleta (barro #A66151, palha #D9BD8B, aroeira #734959), formas chapadas, fundo liso #F2F2F2, sem texto, sem xadrez.
 ```
+
+## 10. Rodada do prompt C2-e (16/11/2026)
+Doze imagens novas em `quatia/mascote/` (`Coati_...` e `Simplified_coati_...`, 1376 × 768). Todas seguiram o pedido: **rabo menor, atrás da cabeça, cabeça de perfil virada para a direita**. Notas minhas pela régua da seção 8.
+
+| Imagem | Nota | Observação |
+|---|---|---|
+| `Simplified_coati_head_design_0d5a840a` | **11** | **Forma fechada**: cabeça e rabo formam uma peça só, base curva, 4 anéis escuros, formas chapadas. Única que já funciona como ícone sem recorte |
+| `Simplified_coati_profile_design_768dc40f` | 8 | Boa cabeça, mas o corpo sai do quadro e o rabo fica solto |
+| `Coati_head_illustration_description_80983c5b` | 8 | Rabo em gancho bonito, mas o corpo sai do quadro e tem riscos nas costas |
+| `Simplified_coati_head_design_b1fce0d8`, `..._profile_il…_f90e3e63`, `Coati_graphic_design_description_5c478079`, `Coati_illustration_design_prompt_4c418a20`, `Simplified_coati_illustration_de…_bbc1139a`, `..._b2b20071` | 7 a 8 | Cabeça de perfil correta, mas o corpo continua até a borda e o rabo é separado: precisariam de recorte e redesenho |
+| `Coati_illustration_design_specif…_11450c5b`, `..._39248475`, `Simplified_coati_head_in_profile_0e88d73c` | 6 | Textura de pincel e rabo com manchas claras: fogem do estilo chapado |
+
+**Escolhida: `Simplified_coati_head_design_0d5a840a` (11).**
+- **A favor:** reconhecível como quati, focinho longo, rabo com anéis legíveis a 64 e a 32 px, sorriso suave, paleta certa, sem texto, fundo liso.
+- **Contra:** o rabo continua soltando do corpo na base (só se une embaixo); o sorriso encosta na borda do focinho; o olho é um círculo duro. Tudo corrigível no desenho vetorial.
+- **Fundo escuro:** em Aroeira os anéis escuros somem (confirmado de novo). Para o cabeçalho do carômetro e posts escuros, usar o ícone sobre círculo Palha claro `#F0E5D1`.
+- **Recorte rascunho** atualizado em `kit/mascote-icone-rascunho.png` (fundo transparente, 839 × 839). A borda é suave, não é vetor.
+
+**Próximo passo:** refazer em vetor, por cima, em 6 formas (corpo, focinho Palha, orelha e miolo, olho e nariz, rabo, anéis), com as cores exatas da marca. Depois, as poses do corpo inteiro com este mesmo quati como referência.

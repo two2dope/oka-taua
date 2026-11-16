@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.25] 2026-11-16: rodada C2-e do mascote
+- 12 imagens novas em `quatia/mascote/`. Escolhida `Simplified_coati_head_design_0d5a840a` (11 de 12): forma fechada, rabo menor, legível a 32 px. Recorte rascunho atualizado em `kit/mascote-icone-rascunho.png`. Avaliação em `gemini/mascote-quati.md` seção 10.
+
 ## [v1.24] 2026-11-16: avaliação do ícone do mascote
 - 4 imagens novas em `quatia/mascote/`. Melhor: `...48d0aad0` (10). Problemas: 4 a 7 anéis (pedi 3), rabo maior que a cabeça, anéis escuros somem em fundo Aroeira. Recorte rascunho em `kit/mascote-icone-rascunho.png`. Prompt C2-e em `gemini/mascote-quati.md` seção 9. `download.zip` da pasta não foi aberto nem versionado.
 
