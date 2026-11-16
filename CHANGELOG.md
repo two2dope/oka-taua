@@ -2,6 +2,11 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.16] 2026-11-16: reteste do carômetro (v0.2) e v0.3
+- Stitch com a v0.2 (projeto "Quatiá · teste carômetro v0.2"): a tela passou a ter nome em itálico, três barras, sublinhado rabiscado, cartões de resumo em tintas, avatares em rodízio, cartão com canto em arco, pílulas e frase em itálico. A geração leva mais de 5 minutos e o MCP dá timeout; a tela aparece depois.
+- Falhas do teste: texto em Pedra Seca (2,2 a 2,9:1) e em Barro sobre tinta (3,6:1), texto de 12 px, terceira barra em teal escuro no lugar de Rio, e dados pessoais (nascimento, responsável) no cartão.
+- `carometro/DESIGN.md` v0.3: cores `text-support` (#886472) e `text-barro` (#7C493D) com contraste medido, mínimo de 14 px, hex exatos das barras, cartão só com nome, turma e estado. Não retestado.
+
 ## [v1.15] 2026-11-16: carômetro v0.2 após teste no Stitch
 - Teste da tela "5º ano B" no Stitch: leitura boa, mas **sóbria demais**. A saída não tinha SVG, itálico, barras nem rabisco, e o Stitch inventou cores fora da paleta (vermelho #ba1a1a, verdes) e usou tokens do Material.
 - `carometro/DESIGN.md`: camada lúdica reescrita em 10 itens concretos (mínimo de quatro por tela), cinco tintas com contraste medido (5,6 a 6,0:1), paleta travada e proibição de tela "limpa demais". Não retestado.

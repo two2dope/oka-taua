@@ -17,6 +17,8 @@ colors:
   surface-dark: "#734959"
   on-surface-dark: "#F2F2F2"
   border: "#A1978E"
+  text-support: "#886472"
+  text-barro: "#7C493D"
   tint-palha: "#F0E5D1"
   tint-rio: "#D7E3E4"
   tint-barro: "#EFE3E0"
@@ -94,6 +96,12 @@ Fundo claro como padrão. Fundo em Aroeira só para cabeçalho, rodapé e telas 
 - Mata sobre Argila 3,2:1, Rio 2,5:1, Ocre 2,6:1, Pedra Seca 2,6:1: **nunca** como cor de texto. Servem para fundo, borda, barra e ícone.
 - Aroeira sobre Palha 4,1:1: só para texto grande. Texto pequeno sobre Palha ou Rio não passa.
 
+**Cores de texto de apoio** (criadas após o teste de 16/11/2026, em que a tela usou Pedra Seca e Barro como texto e reprovou o contraste):
+- **Texto de apoio** `#886472` (Aroeira a 85%): 5,1:1 sobre branco e 4,6:1 sobre Argila Clara. **Só sobre branco e Argila**. Sobre tintas, usar Aroeira cheia.
+- **Texto de aviso** `#7C493D` (Barro escurecido): 5,5:1 a 7,3:1 sobre branco, Argila e todas as tintas. É a cor do texto "Pendente" e de rótulos de alerta. O Barro `#A66151` continua para borda, ícone e fundo.
+- Pedra Seca **nunca** como texto: 2,2:1 a 2,9:1.
+- **Tamanho mínimo de texto: 14 px.** Nada de `text-xs` (12 px), salvo o rótulo em caixa alta da tabela de cores.
+
 **Tintas** (a cor da paleta misturada com branco, para fundos de cartão e de resumo). Aroeira sobre elas passa em todas, de 5,6:1 a 6,0:1:
 
 | Tinta | Hex | Origem |
@@ -119,7 +127,7 @@ Regras:
 - Alinhamento à **esquerda**, muito ar, poucos elementos por tela.
 - **Botões** com cantos de 12 px. O principal é Aroeira cheio com texto Argila. O secundário tem contorno Aroeira. A ação de risco usa contorno Barro com ícone e texto.
 - **Cartões** brancos, cantos de 16 px, borda fina em Pedra Seca, sem sombra pesada. Folga interna de 24 px.
-- **Cartão de aluno:** foto redonda, nome em Fraunces, turma em DM Sans, estado da autorização (ícone mais texto). Sem foto: iniciais sobre Palha, nunca silhueta cinza.
+- **Cartão de aluno:** foto redonda, nome em Fraunces, turma em DM Sans, estado da autorização (ícone mais texto). Sem foto: iniciais sobre Palha, nunca silhueta cinza. **Só esses dados no cartão.** Data de nascimento, responsável e telefone ficam na ficha, não na grade (minimização de dados de crianças).
 - **Tabelas** com cabeçalho em rótulo caixa alta pequena, linhas separadas por fio fino, linha selecionada em Palha com texto Aroeira.
 - **Barras de apoio:** três barras finas e curtas, de pontas arredondadas, em Mata, Barro e Rio, só no cabeçalho e nos estados vazios. Não competem com o conteúdo.
 - **Foco por teclado visível** (anel de 2 px em Aroeira) e alvos de toque de pelo menos 44 px.
@@ -128,7 +136,7 @@ Regras:
 Sem esta camada a tela fica de painel administrativo genérico. **Toda tela precisa ter pelo menos quatro itens da lista abaixo**, sem perder a leitura rápida.
 
 1. **Nome em itálico:** "Quatiá" no cabeçalho em Fraunces itálico, com "por oka tauá" em DM Sans pequeno ao lado.
-2. **Três barras de pontas arredondadas** (Mata, Barro, Rio; 4 px de altura, 48, 32 e 20 px de largura) abaixo do título da página. Nunca encostam no texto.
+2. **Três barras de pontas arredondadas** (Mata `#838973`, Barro `#A66151`, Rio `#7BA1A6`, exatamente estes hex; 4 px de altura, 48, 32 e 20 px de largura) abaixo do título da página. Nunca encostam no texto.
 3. **Título da tela em Fraunces 40 px** com um **sublinhado rabiscado**: traço ondulado único, à mão, em Palha, de 6 px, que passa por baixo de parte do título. É um SVG simples, desenhado por uma pessoa, com leve irregularidade.
 4. **Cartões de resumo coloridos por tinta**: cada número (alunos, autorizadas, pendentes) em um cartão de tinta diferente (Rio claro, Mata clara, Barro clara), com ícone grande em Aroeira e número em Fraunces 40 px.
 5. **Avatares de iniciais coloridos em rodízio**: círculos nas cinco tintas, iniciais em Fraunces Aroeira, aro de 2 px na cor cheia da mesma família. Sem silhueta cinza.
