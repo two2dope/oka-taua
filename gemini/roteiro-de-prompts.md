@@ -19,7 +19,7 @@ Se o Gemini aceitar importar um `DESIGN.md` inteiro, usar `gemini/DESIGN.md`. **
 2. `aplicacoes/capa-proposta.png`: a aroeira com o logo e as linhas de borda.
 3. `kit/google-capa.png`: composição horizontal.
 4. `Gemini_Generated_Image_77d6hd77d6hd77d6.jpeg` e `Gemini_Generated_Image_aljulvaljulvalju.jpeg`: imagens de origem já usadas e aprovadas.
-5. `aplicacoes/capa-garatuja.png`: só para testar a linha Garatuja.
+5. `aplicacoes/capa-garatuja.png`: só para testar a linha Quatiá.
 
 **Não enviar** `logo/*.svg` como referência de estilo: o modelo tende a tentar redesenhar o logo. O logo entra depois, em arquivo (seção 5).
 
@@ -50,7 +50,7 @@ Mãos de várias pessoas trabalhando juntas sobre uma mesa de madeira: tecendo t
 Mesa de professor vista de cima: caderno aberto sem texto, lápis de cor, retalhos de papel e uma folha de rascunho, em aroeira, argila clara e ocre. Composição calma, muito ar. Formato 4:5.
 ```
 
-### P4 · Garatuja (infância, camada lúdica)
+### P4 · Quatiá (infância, camada lúdica)
 ```
 Rabisco de criança em traço grosso sobre papel kraft: linhas soltas e manchas de cor em rio, barro e palha, sem formar desenho reconhecível. Sem rosto. Formato 4:5, com espaço na parte de cima.
 ```

@@ -26,7 +26,7 @@ Duas a quatro frases com as palavras do cliente. Mostra que ouvi antes de vender
 ## 2. O que será entregue
 Bloco do pacote escolhido (copiar um e apagar os outros).
 
-### Pacote A. Material pedagógico sob medida (Garatuja)
+### Pacote A. Material pedagógico sob medida (Quatiá)
 - Apostila ou caderno de atividades, **até 24 páginas**, com projeto gráfico, ilustrações e diagramação.
 - Briefing, estrutura, 1 proposta de capa e miolo, **2 rodadas de revisão**.
 - PDF para impressão e para tela, e arquivo editável.
@@ -38,7 +38,7 @@ Bloco do pacote escolhido (copiar um e apagar os outros).
 - **2 rodadas de revisão**, arquivo final em 16:9 e vertical.
 - **Não inclui:** captação externa, locução profissional, direitos de música comercial, versões extras.
 
-### Pacote D. Piloto de jogo ou sistema escolar (Garatuja)
+### Pacote D. Piloto de jogo ou sistema escolar (Quatiá)
 - Demonstração funcional com **escopo reduzido e fechado**: `[uma turma, um conteúdo]`.
 - Instalação ou acesso, treinamento de 1 hora para a equipe, relatório curto de uso.
 - Piloto de **4 semanas**, depois de 2 de preparação.

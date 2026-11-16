@@ -7,7 +7,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 ## Marca em uma tela
 - **Marca-mãe:** Oka Tauá, "estúdio criativo". Oka = casa, Tauá = argila, pigmento (tupi).
 - **Pilares:** Oka (educação), Tauá (imagem e marca), Mutirão (cultura e parceria).
-- **Linhas:** Garatuja (infância e educação), Artesania (só marcenaria, sistema independente), Rá (tatuagem, só se Raíssa voltar).
+- **Linhas:** Quatiá (infância e educação), Artesania (só marcenaria, sistema independente), Rá (tatuagem, só se Raíssa voltar).
 - **Paleta:** Aroeira `#734959`, Rio `#7BA1A6`, Palha `#D9BD8B`, Ocre `#BF8E63`, Barro `#A66151`, Argila Clara `#F2F2F2`, Pedra Seca `#A1978E`, Mata `#838973`. Só a Aroeira tem contraste para texto pequeno.
 - **Tipografia:** Fraunces (marca) e DM Sans (apoio), ambas OFL.
 
@@ -25,7 +25,7 @@ Estúdio criativo de Thomáz Firmo (Mogi Guaçu-SP). Substitui a marca Virtual P
 | `logo/` | 9 SVGs do logo, texto em curvas |
 | `kit/` | Avatar, capa Google, destaques e posts (PNG, SVG quando não há foto) |
 | `11_cores-impressas.md` | CMYK de partida, orientação para gráfica, lista das aplicações |
-| `aplicacoes/` | Cartão, papel timbrado, capa de proposta, capa Garatuja (SVG, PDF RGB, PNG) |
+| `aplicacoes/` | Cartão, papel timbrado, capa de proposta, capa da linha de educação (arquivo ainda `capa-garatuja`) (SVG, PDF RGB, PNG) |
 | `12_identidade-artesania.md` | Linha Artesania (marcenaria): escopo, assinatura, tagline, cuidados com brinquedo. Rascunho |
 | `13_kit-instagram-artesania.md` | Perfil, bio, destaques e 6 primeiros posts da Artesania |
 | `artesania/` | Cartão, etiqueta, avatar, selo para fotos, post e capas de destaque do Instagram, monograma TF vetorial em uma cor |

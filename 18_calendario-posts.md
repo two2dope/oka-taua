@@ -14,7 +14,7 @@ Versão 0.1, 15/11/2026. Base: `09_kit-textos-google-instagram.md` seção 1. Da
 | 2 | 28/12/2026 | seg | Os três caminhos | `ig-post-02` ou `ig-post-extra-mutirao` | Arte pronta |
 | 3 | 30/12/2026 | qua | IA com direção humana | `ig-post-03` ou `ig-post-extra-taua` | Arte pronta |
 | 1 | 04/01/2027 | seg | **Anúncio, fixado** | `ig-post-01` | Arte pronta |
-| 4 | 06/01/2027 | qua | Garatuja | `ig-post-04` | Arte pronta |
+| 4 | 06/01/2027 | qua | Quatiá | `ig-post-04` | Arte pronta |
 | 5 | 08/01/2027 | sex | Caso local | foto real | Falta autorização e foto |
 | 6 | 11/01/2027 | seg | Bastidor do material pedagógico (A) | foto ou vídeo curto | Falta produzir |
 | 7 | 13/01/2027 | qua | Como pedir orçamento | carrossel de 4 telas | Falta arte |
@@ -63,9 +63,9 @@ Orçamento: link na bio.
 ```
 Depois de postar: **fixar**, e mandar a mensagem de lançamento para a lista de contatos (checklist semana 8).
 
-### 06/01 · Post 4 · Garatuja
+### 06/01 · Post 4 · Quatiá
 ```
-Garatuja é a linha de educação e infância do Oka Tauá.
+Quatiá é a linha de educação e infância do Oka Tauá.
 
 Apostilas, jogos e oficinas feitos sob medida. Primeiro rabisco, depois letra.
 

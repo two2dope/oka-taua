@@ -3,12 +3,12 @@
 Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: manter abaixo de 120 linhas; o que for obsoleto sai.
 
 ## Fatos fixos (não repetir pergunta)
-- Marca-mãe: **Oka Tauá**, estúdio criativo. Linha infantil/educação: **Garatuja**. Pilares: Oka (educação), Tauá (imagem e marca), Mutirão (cultura e parceria).
+- Marca-mãe: **Oka Tauá**, estúdio criativo. Linha infantil/educação: **Quatiá**. Pilares: Oka (educação), Tauá (imagem e marca), Mutirão (cultura e parceria).
 - Paleta oficial (hex no manifesto): Aroeira #734959, Rio #7BA1A6, Palha #D9BD8B, Ocre #BF8E63, Barro #A66151, Argila Clara #F2F2F2, Pedra Seca #A1978E, Mata #838973. Só a Aroeira tem contraste para texto pequeno.
 - **Mutirão mantido (13/11/2026)** como nome do 3º pilar. Origem tupi (*motyrõ*, trabalho em comum). Alternativas consideradas e descartadas: "collab" (anglicismo, contra o manifesto), "coletivo" (perde a ideia de ajuda mútua), variantes tupi regionais "ajuri" e "puxirão" (pouco conhecidas em Mogi Guaçu). Risco assumido: conotação de trabalho voluntário. Mitigação: sempre acompanhar com "cultura e parceria" e citar a origem ("do tupi, trabalho feito junto") em texto de marca.
 - Direção visual: **Mutirão** (blocos, tiras, colcha), base ancestral-terrosa, camada lúdica só na linha infantil.
 - Tipografia em teste: Fraunces (SOFT 100) para marca, DM Sans para apoio.
-- **Linhas sob Oka Tauá**: Garatuja (educação e infância, usa o sistema Oka Tauá com itálico) e **Artesania** (**só marcenaria**; consultoria é do Oka Tauá; Thomáz Firmo assina como autor, sistema **independente** em `..\monograma\design.md`: preto e branco duro, teal #005B7F, umber #715E22, Archivo Black e Space Grotesk, cantos retos, sombra rígida no hover). Oferta Artesania (14/11/2026): brinquedos infantis didático-pedagógicos, decoração, peças autorais; hobby e portfólio. Marca = monograma TF (não redesenhar). Tagline: "Cortado, lixado, montado. Sem atalho.". Detalhe em `12_identidade-artesania.md`. Nunca misturar os dois sistemas: nada de Fraunces, barras ou aroeira na Artesania, nada de sombra rígida ou preto duro no Oka Tauá.
+- **Linhas sob Oka Tauá**: Quatiá (antes Garatuja) (educação e infância, usa o sistema Oka Tauá com itálico) e **Artesania** (**só marcenaria**; consultoria é do Oka Tauá; Thomáz Firmo assina como autor, sistema **independente** em `..\monograma\design.md`: preto e branco duro, teal #005B7F, umber #715E22, Archivo Black e Space Grotesk, cantos retos, sombra rígida no hover). Oferta Artesania (14/11/2026): brinquedos infantis didático-pedagógicos, decoração, peças autorais; hobby e portfólio. Marca = monograma TF (não redesenhar). Tagline: "Cortado, lixado, montado. Sem atalho.". Detalhe em `12_identidade-artesania.md`. Nunca misturar os dois sistemas: nada de Fraunces, barras ou aroeira na Artesania, nada de sombra rígida ou preto duro no Oka Tauá.
 - Conceitos de logo descartados: arco das camadas (conceito 2) e impressão digital (conceito 3), por leitura visual indesejada.
 
 ## Critérios aprendidos
@@ -109,3 +109,7 @@ Logo v1 em curvas (pasta `logo/`) e folha `08_sistema-de-marca.html` aprovados p
 - 13/11/2026: lote 2 (12 variações). Aprovados: 3, 8, 9, 11. Standby: 4, 5, 10. Rejeitados: 1, 2, 6, 7, 12.
 - 13/11/2026: lote 3 (12 variações). Aprovados: 1, 2, 3, 12. Standby: 7, 8, 9, 11. Rejeitados: 4, 5, 6, 10.
 - 13/11/2026: lote 4 (12 variações). Aprovados: 2, 5, 6, 9. Standby: 4, 12. Rejeitados: 1, 3, 7, 8, 10, 11 (11 com ressalva: reduzir sobreposição).
+
+## Renomeação da linha (16/11/2026)
+
+Garatuja virou **Quatiá** (conflito no INPI, classe 16). Os cards acima, aprovados com a palavra Garatuja, valem para as decisões de **forma** (itálico, sem traço sob a palavra, barras pequenas, "por oka tauá", negativo com linhas e ar entre texto e faixas). A palavra precisa ser redesenhada em curvas: logo **Quatiá v1.1**, motivo: troca de nome por anterioridade no INPI. Mascote quati: desenho humano, nunca gerado por IA.

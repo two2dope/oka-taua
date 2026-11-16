@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Oka Tauá
-description: Estúdio criativo de Mogi Guaçu. Elegante, não chique. Base ancestral-terrosa, serifa suave, barras finas e linhas de borda a borda. Camada lúdica só na linha Garatuja.
+description: Estúdio criativo de Mogi Guaçu. Elegante, não chique. Base ancestral-terrosa, serifa suave, barras finas e linhas de borda a borda. Camada lúdica só na linha Quatiá.
 colors:
   primary: "#734959"
   on-primary: "#F2F2F2"
@@ -22,7 +22,7 @@ typography:
     fontWeight: 500
     lineHeight: 1.05
     letterSpacing: -0.01em
-    note: SOFT 100, opsz 144, WONK 0. Garatuja usa o itálico.
+    note: SOFT 100, opsz 144, WONK 0. Quatiá usa o itálico.
   headline:
     fontFamily: Fraunces
     fontSize: 32px
@@ -51,7 +51,7 @@ spacing:
 ## Visão geral
 Estúdio criativo de Mogi Guaçu, em três pilares: **Oka** (educação), **Tauá** (imagem e marca) e **Mutirão** (cultura e parceria, do tupi: trabalho feito junto). A marca é **elegante, não chique**: calma, terrosa, feita à mão e com direção humana. Usa IA como ferramenta e diz quando usa.
 
-Linhas sob a marca: **Garatuja** (educação e infância, a única com camada lúdica). A **Artesania** (marcenaria) tem sistema próprio e **não entra aqui**.
+Linhas sob a marca: **Quatiá** (educação e infância, a única com camada lúdica). A **Artesania** (marcenaria) tem sistema próprio e **não entra aqui**.
 
 ## Cores
 A **Aroeira** (#734959) é a cor da marca e a única que tem contraste para texto pequeno. As outras servem de apoio, em barras, fundos e detalhes.
@@ -70,7 +70,7 @@ A **Aroeira** (#734959) é a cor da marca e a única que tem contraste para text
 Regras: **no máximo uma cor terrosa por peça**. Positivo com pelo menos duas cores distintas nas barras (Mata mais Rio ou Barro). Fundo em barro, fundo palha e verde que esmaece em positivo: evitar.
 
 ## Tipografia
-- **Fraunces** peso 500 (SOFT 100): nome da marca, títulos. Itálico na Garatuja.
+- **Fraunces** peso 500 (SOFT 100): nome da marca, títulos. Itálico na Quatiá.
 - **DM Sans** 400 e 500: texto corrido, legendas, rótulos em caixa alta espaçada.
 - Sem sans pesada, sem maiúsculas espaçadas "fracas" no logo, sem mistura com outra serifa.
 
@@ -84,7 +84,7 @@ Regras: **no máximo uma cor terrosa por peça**. Positivo com pelo menos duas c
 ## Imagem e ilustração
 - Base **ancestral-terrosa**: argila, fibra, tecido de colcha, pigmento, mãos trabalhando, luz natural suave, textura de papel.
 - Linguagem do **Mutirão**: blocos, tiras e retalhos em composição calma, não em grade de quadrados coloridos.
-- **Garatuja** pode ser mais lúdica: traço de criança, rabisco, papel, cor em manchas. Ainda assim com a paleta da marca.
+- **Quatiá** pode ser mais lúdica: traço de criança, rabisco, papel, cor em manchas. Ainda assim com a paleta da marca.
 - Fotos e ilustrações **sem texto embutido**. O nome e o logo são colocados depois, em arquivo.
 
 ## O que evitar

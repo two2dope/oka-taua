@@ -11,7 +11,10 @@ Contador (CNAEs e nome fantasia) → Google e Instagram renomeados → anúncio.
 - [ ] **[Você]** Contatar o contador. Levar: lista de CNAEs (design, publicidade, consultoria, ensino, marcenaria, brinquedos), pergunta de enquadramento (Anexo III ou V, Fator R), nome fantasia "Oka Tauá Estúdio Criativo", troca de telefone e endereço. Ver `01` seção 6 e `09` seção 3.
 - [ ] **[Você]** Registrar `okataua.com.br`. Depois criar o e-mail do domínio, se quiser.
 - [ ] **[Você]** Conferir @ livres: `@okataua` (e reservas `@okataua.estudio`, `@okatauaestudio`) e `@artesania.tf` (reservas `@artesaniatf`, `@artesania.thomaz`).
-- [ ] **[Você]** Busca de anterioridade no INPI (gratuita) para "Oka Tauá", "Garatuja" e "Artesania". Anotar o que aparecer em classes 35, 41, 42 e 20/28.
+- [ ] **[Você]** Busca de anterioridade no INPI (gratuita) para "Oka Tauá", "Quatiá" (e variações: Coatiá, Koatiá, Quatiara) e "Artesania". Anotar o que aparecer em classes 35, 41, 42 e 20/28.
+- [x] **[Você]** Busca INPI feita em 16/11: Oka Tauá livre, Quatiá sem registro, Garatuja barrada (classe 16, nº 935514805). Guardar os prints com a data.
+- [ ] **[Você]** Conferir `@quatia`, `quatia.com.br` e variações. Conferir a etimologia (*kûatiá*) em dicionário tupi.
+- [ ] **[Eu + Você]** Logo Quatiá v1.1 e mascote quati (desenho humano, nunca IA). Depois regerar `kit/ig-post-04`, `kit/ig-destaque-garatuja`, `aplicacoes/capa-garatuja` e os scripts `tools/build_*`. Post 4 (06/01) depende disso.
 - [x] **[Eu]** Roteiro de perguntas para o contador. **Em `17_roteiro-contador.md`.**
 
 ## Semana 2 · 23/11: catálogo

@@ -12,14 +12,14 @@ Oferta definida em 14/11/2026:
 
 Fora do escopo: consultoria, que é do Oka Tauá. O `design.md` misturava as duas coisas na tagline e no resumo; corrigido em 14/11/2026 (seção 5).
 
-## 2. Relação com Oka Tauá e Garatuja
-Há sobreposição natural: brinquedo pedagógico é infância e educação, território da Garatuja. Regra proposta:
+## 2. Relação com Oka Tauá e Quatiá
+Há sobreposição natural: brinquedo pedagógico é infância e educação, território da Quatiá. Regra proposta:
 
 | Tipo de entrega | Marca |
 |---|---|
 | Objeto físico de madeira feito por Thomáz | **Artesania**, sistema do `design.md` |
-| Material pedagógico impresso ou digital (apostila, jogo, sistema) | **Garatuja**, sistema Oka Tauá |
-| Kit que une os dois | Cada parte leva a sua marca. Texto de ponte: "brinquedo feito na Artesania" na Garatuja, "material pedagógico da Garatuja" na Artesania. Nunca um visual híbrido |
+| Material pedagógico impresso ou digital (apostila, jogo, sistema) | **Quatiá**, sistema Oka Tauá |
+| Kit que une os dois | Cada parte leva a sua marca. Texto de ponte: "brinquedo feito na Artesania" na Quatiá, "material pedagógico da Quatiá" na Artesania. Nunca um visual híbrido |
 
 Decisão em aberto: se os brinquedos forem vendidos a escolas, qual nome sai na nota fiscal e na proposta (Oka Tauá, com a Artesania como linha de produto, ou venda direta). Resolver com o contador quando houver a primeira venda.
 

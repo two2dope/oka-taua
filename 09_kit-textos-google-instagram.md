@@ -33,7 +33,7 @@ Decisão tomada: renomear o perfil @virtualpanoramicas, que mantém 127 seguidor
 1. **Oka**: educação (material pedagógico, oficinas, apostilas).
 2. **Tauá**: imagem e marca (identidade, design, vídeo).
 3. **Mutirão**: cultura e parceria (eventos, festivais, editais).
-4. **Garatuja**: infância e ensino.
+4. **Quatiá**: infância e ensino.
 5. **Contato**: como pedir orçamento, prazo, formas de trabalhar.
 
 ### Primeiros 9 posts (calendário de lançamento)
@@ -44,7 +44,7 @@ Postar 1 a cada 2 dias. Os 4 primeiros já têm arte pronta (`ig-post-01` a `04`
 | 1 | Arte | Apresentação do estúdio | "Antes Virtual Panorâmicas. Agora Oka Tauá. Estúdio criativo em Mogi Guaçu: educação, imagem e cultura, sob medida. Oka, casa. Tauá, argila, pigmento. Um lugar para fazer coisa com as mãos e com a cabeça." |
 | 2 | Arte | Os três caminhos | "Três caminhos. Oka: educação. Tauá: imagem e marca. Mutirão: cultura e parceria. Cada projeto cabe em um deles, ou nos três." |
 | 3 | Arte | A IA com direção humana | "A IA acelera. A direção é humana. A autoria é sua. Usamos IA como ferramenta de produção e dizemos quando usamos. Quem decide, revisa e assina é uma pessoa." |
-| 4 | Arte | Garatuja | "Garatuja é a linha de educação e infância do Oka Tauá. Apostilas, jogos e oficinas feitos sob medida. Primeiro rabisco, depois letra." |
+| 4 | Arte | Quatiá | "Quatiá é a linha de educação e infância do Oka Tauá. Apostilas, jogos e oficinas feitos sob medida. Primeiro rabisco, depois letra." |
 | 5 | Foto | Caso local antigo (com permissão) | "Trabalho com [cliente], [serviço]. Nome, foto e resultado, com autorização por escrito." |
 | 6 | Foto/vídeo | Bastidor: mão no trabalho | "Como nasce um material pedagógico. Do rascunho ao PDF." |
 | 7 | Carrossel | O que cabe no orçamento | "Como pedimos orçamento: 1) conte o que precisa; 2) respondemos com escopo, prazo e preço fechados; 3) você aprova antes de começar." |
@@ -79,7 +79,7 @@ Oka Tauá é um estúdio criativo em Mogi Guaçu. Criamos material pedagógico, 
 
 Usamos inteligência artificial como ferramenta e dizemos quando usamos. A direção, a revisão e a autoria são humanas. Atendemos escolas, professores, produtores culturais, festivais, teatros e pequenos negócios em Mogi Guaçu e região, e remotamente em todo o Brasil.
 
-Também fazemos fotografia, tour virtual 360° e imagens aéreas. Linha Garatuja para educação e infância.
+Também fazemos fotografia, tour virtual 360° e imagens aéreas. Linha Quatiá para educação e infância.
 ```
 
 ### Serviços (cadastrar cada um com descrição curta, sem preço por enquanto)
@@ -98,7 +98,7 @@ Também fazemos fotografia, tour virtual 360° e imagens aéreas. Linha Garatuja
 ### Postagens da ficha (3 primeiras)
 1. **Novidade**: "Antes Virtual Panorâmicas, agora Oka Tauá. Estúdio criativo em Mogi Guaçu." (arte `ig-post-01`)
 2. **Oferta**: "Material pedagógico sob medida: apostila, projeto ou curso, com prazo e preço fechados." Botão "Ligar" ou "Saiba mais".
-3. **Novidade**: "Linha Garatuja: educação e infância." (arte `ig-post-03`)
+3. **Novidade**: "Linha Quatiá: educação e infância." (arte `ig-post-03`)
 
 ### Avaliações
 Sem avaliações visíveis hoje. Antes do relançamento, pedir a **5 a 10 clientes antigos** uma avaliação curta no Google. Mensagem pronta:

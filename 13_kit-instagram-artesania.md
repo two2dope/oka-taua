@@ -47,5 +47,5 @@ Selo para fotos: `artesania/art-selo-branco.png` (sobre foto escura) e `art-selo
 ## 4. Cuidados
 - **Brinquedo:** não afirmar "seguro", "atóxico" ou "certificado" em legenda sem ter a certificação do Inmetro e o laudo da tinta ou verniz. Mostrar processo e peça é ok. Vender ou anunciar para criança exige a checagem do doc 12, seção 6.
 - **Criança na foto:** só com autorização por escrito do responsável.
-- **Conexão com o Oka Tauá:** perfis separados. Citar um no outro só em contexto claro ("brinquedo feito na Artesania" na Garatuja, "material pedagógico da Garatuja" na Artesania). Sem visual híbrido.
+- **Conexão com o Oka Tauá:** perfis separados. Citar um no outro só em contexto claro ("brinquedo feito na Artesania" na Quatiá, "material pedagógico da Quatiá" na Artesania). Sem visual híbrido.
 - **Perfil pessoal de Thomáz:** o monograma assina o trabalho, não precisa mostrar o rosto. Coerente com o que você disse sobre não gostar de aparecer.

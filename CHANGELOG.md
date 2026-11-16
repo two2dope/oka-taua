@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.13] 2026-11-16: Garatuja vira Quatiá
+- INPI: Garatuja tem registro vigente na classe 16. Linha renomeada para **Quatiá**. Texto trocado em `09`, `12`, `13`, `15`, `16`, `18`, `gemini/DESIGN.md`, `gemini/roteiro-de-prompts.md`, `README` e `05`. Revisões 2 em `01` e `02`. Logos, artes e scripts de build seguem com o nome antigo até o logo v1.1.
+
 ## [v1.12] 2026-11-15: logo sobre imagem de IA
 - `tools/compose_ia.py` e duas peças em `kit/` (`ia-post-pigmentos.png`, `ia-quadro-video-colcha.png`). Textos de exemplo.
 

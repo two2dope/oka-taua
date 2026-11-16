@@ -2,6 +2,17 @@
 
 Documento vivo. Origem: sessão de entrevista (grilling) de 13/11/2026. Itens marcados **[hipótese]** ainda não foram validados com clientes reais.
 
+## Revisão 2 (16/11/2026): a linha Garatuja vira **Quatiá**
+
+**Substitui** "Garatuja" como nome da linha de educação e infância em tudo abaixo.
+
+- **Motivo:** busca no INPI (16/11/2026) achou **Garatuja** com registro vigente na classe 16 (nº 935514805, Pingue-Pongue Edições e Brinquedos Pedagógicos LTDA, depositada em 23/07/2024), a mesma do material pedagógico impresso. Risco alto para o pacote A.
+- **Nome novo:** **Quatiá** (tupi *kûatiá*, riscar, pintar, desenhar; origem de *quatiara*, "o que é riscado"). Mantém a ideia do primeiro rabisco. A grafia vence Koatiá por soar natural e por casar com o **quati**, mascote pretendido: dispersor de sementes que ajuda a regenerar a floresta, como o conhecimento plantado nas crianças.
+- **INPI:** Quatiá sem registro em nenhuma classe pesquisada (relato do Thomáz, 16/11/2026). Oka Tauá livre. Registrar o resultado da busca com a data.
+- **[Não verificado]** etimologia: conferir em dicionário tupi (Navarro) antes de citar em material impresso.
+- **Pendências:** logo Quatiá v1.1 (desenho humano, nunca IA) e seu mascote; regerar as artes que usam o logo antigo (`logo/garatuja-*.svg`, `kit/ig-post-04`, `kit/ig-destaque-garatuja`, `aplicacoes/capa-garatuja`); checar `@quatia`, `quatia.com.br` e variações (Coatiá, Koatiá, Quatiara).
+- Arquivos históricos (AR Board, logo e kit antigos, CHANGELOG, `gemini/resultados.md`) ficam com o nome antigo.
+
 ## Revisão 1 (13/11/2026): marca-mãe vira **Oka Tauá**
 
 Mudanças que **substituem** o que está abaixo onde houver conflito:
@@ -192,7 +203,7 @@ Ajuste ao ritmo real. Datas são sugestão.
 ## 10. Perguntas abertas
 
 Resolvidas em 13/11/2026:
-- ~~Qual será o nome?~~ **Oka Tauá** (marca-mãe), linhas Garatuja, Artesania, Rá.
+- ~~Qual será o nome?~~ **Oka Tauá** (marca-mãe), linhas Quatiá (antes Garatuja), Artesania, Rá.
 - ~~Quais referências visuais aprova ou rejeita?~~ Direção Mutirão, conceito 1, logo v1 (ver `05_memory-card-marca.md`).
 
 Em aberto:

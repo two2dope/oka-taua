@@ -134,3 +134,10 @@ Escolha 2 ou 3 finalistas. Então:
 1. Fazer a busca no INPI e no Instagram (manual, no seu computador, ou me guie).
 2. Registrar o domínio de trabalho e reservar o @ assim que o nome sair.
 3. Seguir para moodboards e conceitos de logo.
+
+## Revisão 2 (16/11/2026): Garatuja cai, **Quatiá** entra
+
+- INPI: Garatuja tem registro vigente na classe 16 (935514805, Pingue-Pongue Edições e Brinquedos Pedagógicos LTDA). Conflito direto com apostila e material escolar. Garatuja deixa de ser nome de linha.
+- **Quatiá**: tupi, riscar, pintar, desenhar. Mascote: o quati, dispersor de sementes. Busca INPI sem registros em nenhuma classe (relato, 16/11/2026).
+- Checagens pendentes: etimologia em dicionário tupi **[não verificado]**, `@quatia`, `quatia.com.br`, variações fonéticas (Coatiá, Koatiá, Quatiara, Cuatiá), Google Maps em Mogi Guaçu e Campinas.
+- Plano B: Cartilha (material pedagógico) ou Olaria (oficinas), com a mesma busca por classe.

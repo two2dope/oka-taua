@@ -36,7 +36,7 @@ Duas saídas, para você escolher:
 - **Prazo:** 3 semanas depois da aprovação do escopo e da entrega do conteúdo.
 - **Não inclui:** redação de conteúdo didático além do combinado, impressão, revisão ortográfica profissional, páginas extras.
 - **Horas:** 30 h. **Piso: R$ 2.500.** Página extra: sob consulta.
-- **Marca:** Garatuja (educação e infância).
+- **Marca:** Quatiá (educação e infância).
 
 ### B. Vídeo personalizado
 - **Para quem:** produtores culturais, teatros, festivais, buffets e festas infantis, escolas.
@@ -64,7 +64,7 @@ Duas saídas, para você escolher:
 - **Prazo:** 2 semanas de preparação e 4 de piloto.
 - **Não inclui:** suporte contínuo, integração com sistema da escola, customização depois do piloto.
 - **Horas:** 40 h, **piso R$ 3.300**. Já há material de demonstração, mas ainda não há cliente de referência, então **sugestão: 1 piloto com desconto**, em troca de depoimento e autorização de uso do nome. O abatimento entra na proposta, por escrito, e vira crédito se a escola contratar a versão completa.
-- **Marca:** Garatuja.
+- **Marca:** Quatiá.
 
 ### Entrada discreta: fotografia e tour 360° pontual
 - **Entrega:** ensaio ou tour virtual de **até 3 ambientes**, com tratamento e publicação (Google, site do cliente).
