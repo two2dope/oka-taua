@@ -58,11 +58,11 @@ def semente_on_last(face, info, y, size, fill):
     ch, cx0, a = info[-1]
     bp = BoundsPen(face.gs); face.gs[face.cmap[ord('a')]].draw(bp)
     xh = bp.bounds[3] * size / face.upm
-    cx = cx0 + a * 0.60; by = y - xh - 0.10 * size; h = 0.28 * size
+    cx = cx0 + a * 0.68; by = y - xh - 0.103 * size; h = 0.22 * size  # valores aprovados em 16/11/2026 (logo Quatiá v1.1)
     d = ('M%s %sC%s %s %s %s %s %sC%s %s %s %s %s %sZ' % (fmt(cx + 0.30 * h), fmt(by - 1.02 * h),
          fmt(cx - 0.18 * h), fmt(by - 0.78 * h), fmt(cx - 0.34 * h), fmt(by - 0.34 * h), fmt(cx - 0.05 * h), fmt(by - 0.02 * h),
          fmt(cx + 0.20 * h), fmt(by + 0.14 * h), fmt(cx + 0.62 * h), fmt(by - 0.44 * h), fmt(cx + 0.30 * h), fmt(by - 1.02 * h)))
-    return '<path fill="%s" d="%s"/>' % (fill, d)
+    return '<path fill="%s" d="%s" transform="rotate(9 %s %s)"/>' % (fill, d, fmt(cx), fmt(by))
 
 def wordmark(x, y, size, fill, drop, k=0.075, anchor='start', t='oka taua'):
     s, info, w = txt(FR, t, x, y, size, fill, 0, anchor)
@@ -108,9 +108,13 @@ def cover(word, label, italic=False, dropit=False, seed=False):
         s, info, w = txt(face, word, W / 2, cy, size, C['arg'], 0, 'middle')
         s += drop_on_last(face, info, cy, size, C['palha'], 0.075)
     else:
-        s, _, w = txt(face, word, W / 2, cy, size, C['arg'], 0, 'middle')
-    l, _, _ = txt(DM, label, W / 2, cy + 90, 36, C['palha'], 12, 'middle')
-    ln = band(W, cy + 160, 5, C['palha']) + band(W, cy + 176, 5, C['palha'], 0.6) + band(W, cy + 192, 5, C['palha'], 0.3)
+        s, info, w = txt(face, word, W / 2, cy, size, C['arg'], 0, 'middle')
+    off = 0
+    if seed:
+        s += semente_on_last(face, info, cy, size, C['palha'])
+        off = 70  # o rabo do "q" desce mais que o resto: descer rótulo e linhas para não cruzar
+    l, _, _ = txt(DM, label, W / 2, cy + 90 + off, 36, C['palha'], 12, 'middle')
+    ln = band(W, cy + 160 + off, 5, C['palha']) + band(W, cy + 176 + off, 5, C['palha'], 0.6) + band(W, cy + 192 + off, 5, C['palha'], 0.3)
     return svg(W, H, C['aro'], s + l + ln)
 files['ig-destaque-oka'] = cover('oka', 'EDUCAÇÃO')
 files['ig-destaque-taua'] = cover('taua', 'IMAGEM E MARCA', dropit=True)

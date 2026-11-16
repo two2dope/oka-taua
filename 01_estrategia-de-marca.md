@@ -10,7 +10,8 @@ Documento vivo. Origem: sessão de entrevista (grilling) de 13/11/2026. Itens ma
 - **Nome novo:** **Quatiá** (tupi *kûatiá*, riscar, pintar, desenhar; origem de *quatiara*, "o que é riscado"). Mantém a ideia do primeiro rabisco. A grafia vence Koatiá por soar natural e por casar com o **quati**, mascote pretendido: dispersor de sementes que ajuda a regenerar a floresta, como o conhecimento plantado nas crianças.
 - **INPI:** Quatiá sem registro em nenhuma classe pesquisada (relato do Thomáz, 16/11/2026). Oka Tauá livre. Registrar o resultado da busca com a data.
 - **[Não verificado]** etimologia: conferir em dicionário tupi (Navarro) antes de citar em material impresso.
-- **Pendências:** logo Quatiá v1.1 (desenho humano, nunca IA) e mascote quati (pode usar IA, ver `05`); regerar as artes que usam o logo antigo (`logo/garatuja-*.svg`, `kit/ig-post-04`, `kit/ig-destaque-garatuja`, `aplicacoes/capa-garatuja`); checar `@quatia`, `quatia.com.br` e variações (Coatiá, Koatiá, Quatiara).
+- **Feito em 16/11/2026:** logo Quatiá v1.1 aprovado (semente no lugar do acento, 22% do corpo, 9° à direita) e artes refeitas (`kit/ig-post-03`, `kit/ig-destaque-quatia`, `aplicacoes/capa-quatia`).
+- **Pendências:** mascote quati (pode usar IA, ver `05`) e sua versão final; checar `@quatia`, `quatia.com.br` e variações (Coatiá, Koatiá, Quatiara).
 - Arquivos históricos (AR Board, logo e kit antigos, CHANGELOG, `gemini/resultados.md`) ficam com o nome antigo.
 
 ## Revisão 1 (13/11/2026): marca-mãe vira **Oka Tauá**

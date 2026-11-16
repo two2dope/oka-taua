@@ -2,6 +2,10 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.22] 2026-11-16: logo Quatiá v1.1 aprovado e artes refeitas
+- Thomáz aprovou o logo (semente a 22%, 9° à direita, 0,68 da largura do "a"). `tools/build_kit.py` usa os mesmos valores. Refeitos: `kit/ig-post-03` (post da Quatiá), `kit/ig-destaque-quatia` (rótulo e linhas descidos para não cruzar o rabo do "q") e `aplicacoes/capa-quatia`. Removidos `kit/ig-destaque-garatuja.*` e `aplicacoes/capa-garatuja.*`.
+- Corrigido o `18_calendario-posts.md`: o post da Quatiá usa `ig-post-03` e o post "IA com direção humana" usa `ig-post-04` (estavam trocados).
+
 ## [v1.21] 2026-11-16: semente deslocada para a direita
 - Logo Quatiá: semente movida um pouco para a direita do "a" (posição 0,68 da largura da letra, antes 0,60). Tamanho e inclinação mantidos. **Aguardando aprovação final.**
 

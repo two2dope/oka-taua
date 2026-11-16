@@ -32,7 +32,7 @@ Os valores CMYK abaixo são **conversão matemática simples** a partir do hex. 
 | `cartao-verso` | 90 x 50 mm | Argila Clara, texto em Aroeira, 3 linhas de borda a borda |
 | `papel-timbrado` | A4 | Logo positivo no topo, contato e linhas no rodapé |
 | `capa-proposta` | A4 | Aroeira chapada, campos de título, cliente e data |
-| `capa-garatuja` | A4 | Garatuja positivo sobre Argila Clara, faixas Mata, Barro e Rio |
+| `capa-quatia` | A4 | Quatiá positivo sobre Argila Clara, faixas Mata, Barro e Rio |
 
 Cada peça tem SVG (editável, texto em curvas), PDF (RGB) e PNG (200 dpi, só conferência).
 
