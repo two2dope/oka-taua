@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.20] 2026-11-16: logo Quatiá v1.1 com semente
+- Thomáz escolheu a semente no lugar do acento, menor (0,22 do corpo, antes 0,28) e girada 9 graus à direita. `logo/quatia-positivo.svg` e `logo/quatia-negativo.svg` são a versão oficial. **Aguardando aprovação final.**
+
 ## [v1.19] 2026-11-16: acento do logo vira broto ou semente; primeira rodada do mascote
 - Thomáz aprovou o logo Quatiá com ressalva: acento mais próximo de broto ou semente. `tools/build_logo.py` gera `logo/quatia-broto-*.svg` e `logo/quatia-semente-*.svg` (positivo e negativo; Mata no positivo, Palha no negativo). Os `quatia-positivo/negativo.svg` com acento ficam até a escolha.
 - Mascote: 10 imagens em `quatia/mascote/`; avaliação em `gemini/mascote-quati.md` seção 7. Corpo inteiro serve; cabeça de frente vira urso.

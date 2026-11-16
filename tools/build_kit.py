@@ -51,6 +51,19 @@ def drop_on_last(face, info, y, size, fill, k=0.075):
     cy = top + 0.22 * (face.asc + face.desc) * size / face.upm
     return '<circle cx="%s" cy="%s" r="%s" fill="%s"/>' % (fmt(cx0 + a * 0.52), fmt(cy), fmt(size * k), fill)
 
+from fontTools.pens.boundsPen import BoundsPen
+
+def semente_on_last(face, info, y, size, fill):
+    """Semente (gota inclinada) sobre o último 'a' de quatia, no lugar do acento. Mesma geometria do logo."""
+    ch, cx0, a = info[-1]
+    bp = BoundsPen(face.gs); face.gs[face.cmap[ord('a')]].draw(bp)
+    xh = bp.bounds[3] * size / face.upm
+    cx = cx0 + a * 0.60; by = y - xh - 0.10 * size; h = 0.28 * size
+    d = ('M%s %sC%s %s %s %s %s %sC%s %s %s %s %s %sZ' % (fmt(cx + 0.30 * h), fmt(by - 1.02 * h),
+         fmt(cx - 0.18 * h), fmt(by - 0.78 * h), fmt(cx - 0.34 * h), fmt(by - 0.34 * h), fmt(cx - 0.05 * h), fmt(by - 0.02 * h),
+         fmt(cx + 0.20 * h), fmt(by + 0.14 * h), fmt(cx + 0.62 * h), fmt(by - 0.44 * h), fmt(cx + 0.30 * h), fmt(by - 1.02 * h)))
+    return '<path fill="%s" d="%s"/>' % (fill, d)
+
 def wordmark(x, y, size, fill, drop, k=0.075, anchor='start', t='oka taua'):
     s, info, w = txt(FR, t, x, y, size, fill, 0, anchor)
     return s + drop_on_last(FR, info, y, size, drop, k), w
@@ -86,7 +99,7 @@ body = w1 + d1 + band(W, 500, 7, C['palha']) + band(W, 520, 7, C['palha'], 0.6) 
 files['google-capa'] = svg(W, H, C['aro'], body)
 
 # --- capas de destaque 1080x1920
-def cover(word, label, italic=False, dropit=False):
+def cover(word, label, italic=False, dropit=False, seed=False):
     W, H = 1080, 1920
     face = FI if italic else FR
     size = min(260, 760 / (face.width(word, 1)))
@@ -102,7 +115,7 @@ def cover(word, label, italic=False, dropit=False):
 files['ig-destaque-oka'] = cover('oka', 'EDUCAÇÃO')
 files['ig-destaque-taua'] = cover('taua', 'IMAGEM E MARCA', dropit=True)
 files['ig-destaque-mutirao'] = cover('mutirão', 'CULTURA E PARCERIA')
-files['ig-destaque-garatuja'] = cover('garatuja', 'INFÂNCIA E ENSINO', italic=True)
+files['ig-destaque-quatia'] = cover('quatia', 'INFÂNCIA E ENSINO', italic=True, seed=True)
 files['ig-destaque-contato'] = cover('contato', 'PEÇA UM ORÇAMENTO')
 
 # --- posts 1080x1350
@@ -132,8 +145,9 @@ wl, _ = wordmark(80, 1292, 62, C['aro'], C['ocre'])
 body += wl
 files['ig-post-02'] = svg(W, H, C['arg'], body)
 
-# 03 Garatuja
-t, _, _ = txt(FI, 'garatuja', 80, 520, 250, C['barro'])
+# 03 Quatiá (semente no lugar do acento)
+t, info3, _ = txt(FI, 'quatia', 80, 520, 250, C['barro'])
+t += semente_on_last(FI, info3, 520, 250, C['mata'])
 d1, _, _ = txt(DM, 'MATERIAL PEDAGÓGICO', 86, 676, 34, C['aro'], 11)
 b = bar(86, 716, 130, 16, C['barro']) + bar(226, 716, 200, 16, C['barro'], 0.6) + bar(436, 716, 56, 16, C['barro'], 0.3)
 l1, _, _ = txt(DM4, 'Apostilas, jogos e oficinas', 86, 900, 50, C['aro'])

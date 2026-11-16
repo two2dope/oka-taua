@@ -162,39 +162,15 @@ body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + desc(34, 98, 'MATERIAL PEDA
         line(144, 2.5, C['palha']) + line(153, 2.5, C['palha'], 0.6) + line(162, 2.5, C['palha'], 0.3))
 files['garatuja-negativo.svg'] = svg(360, 170, body, 'Garatuja, por Oka Tauá', 'Linha de educação e infância, versão negativa, com folga para as faixas', bg=C['aro'])
 
-# --- Quatiá (v1.1, 16/11/2026): troca de nome da linha Garatuja, mesma construção e mesmo layout
-d, _ = FIf.path('quatiá', 30, 84, 68)
-body = ('<path fill="%s" d="%s"/>' % (C['barro'], d) + desc(34, 118, 'MATERIAL PEDAGÓGICO', C['aro'], 11) +
-        bar(34, 130, 40, 6, C['barro']) + bar(78, 130, 56, 6, C['barro'], 0.6) + bar(138, 130, 16, 6, C['barro'], 0.3) +
-        '<path fill="%s" d="%s"/>' % (C['aro'], DMf.path('por oka tauá', 34, 158, 12)[0]))
-files['quatia-positivo.svg'] = svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão positiva')
-
-d, _ = FIf.path('quatiá', 30, 66, 68)
-body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + desc(34, 98, 'MATERIAL PEDAGÓGICO', C['palha'], 11) +
-        '<path fill="%s" d="%s"/>' % (C['palha'], DMf.path('por oka tauá', 34, 120, 12)[0]) +
-        line(144, 2.5, C['palha']) + line(153, 2.5, C['palha'], 0.6) + line(162, 2.5, C['palha'], 0.3))
-files['quatia-negativo.svg'] = svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão negativa', bg=C['aro'])
-
-# --- Quatiá com broto e com semente no lugar do acento (v1.1, pedido do Thomáz em 16/11/2026)
-def broto(cx, by, h, fill):
-    """Broto: haste fina curva e duas folhas em amêndoa, a da direita maior. Base em (cx, by), altura h."""
-    w = 0.075 * h
-    sx, sy = cx + 0.10 * h, by - 0.55 * h
-    stem = ('M%s %sQ%s %s %s %sL%s %sQ%s %s %s %sZ' % (fmt(cx - w / 2), fmt(by), fmt(cx - 0.02 * h), fmt(by - 0.3 * h), fmt(sx - w / 2), fmt(sy),
-            fmt(sx + w / 2), fmt(sy), fmt(cx + 0.03 * h), fmt(by - 0.3 * h), fmt(cx + w / 2), fmt(by)))
-    L = ('M%s %sQ%s %s %s %sQ%s %s %s %sZ' % (fmt(sx), fmt(sy), fmt(sx - 0.62 * h), fmt(sy + 0.02 * h), fmt(sx - 0.55 * h), fmt(sy - 0.42 * h),
-         fmt(sx - 0.02 * h), fmt(sy - 0.46 * h), fmt(sx), fmt(sy)))
-    R = ('M%s %sQ%s %s %s %sQ%s %s %s %sZ' % (fmt(sx), fmt(sy), fmt(sx + 0.30 * h), fmt(sy + 0.04 * h), fmt(sx + 0.62 * h), fmt(sy - 0.52 * h),
-         fmt(sx + 0.14 * h), fmt(sy - 0.62 * h), fmt(sx), fmt(sy)))
-    return '<path fill="%s" d="%s%s%s"/>' % (fill, stem, L, R)
-
+# --- Quatiá v1.1 (16/11/2026): troca de nome por anterioridade no INPI; semente no lugar do acento (escolha do Thomáz)
 def semente(cx, by, h, fill):
     """Semente: gota inclinada, no ritmo da gota do logo Oka Tauá. Base em (cx, by), altura h."""
     r = 0.30 * h
     d = ('M%s %sC%s %s %s %s %s %sC%s %s %s %s %s %sZ' % (fmt(cx + 0.30 * h), fmt(by - 1.02 * h),
          fmt(cx - 0.18 * h), fmt(by - 0.78 * h), fmt(cx - 0.34 * h), fmt(by - 0.34 * h), fmt(cx - 0.05 * h), fmt(by - 0.02 * h),
          fmt(cx + 0.20 * h), fmt(by + 0.14 * h), fmt(cx + 0.62 * h), fmt(by - 0.44 * h), fmt(cx + 0.30 * h), fmt(by - 1.02 * h)))
-    return '<path fill="%s" d="%s"/>' % (fill, d)
+    # 16/11/2026: Thomáz pediu a semente menor e um pouco mais inclinada à direita (giro de 9 graus no sentido horário, em torno da base)
+    return '<path fill="%s" d="%s" transform="rotate(9 %s %s)"/>' % (fill, d, fmt(cx), fmt(by))
 
 def quatia(variant, negative):
     size = 68
@@ -204,8 +180,8 @@ def quatia(variant, negative):
     xh = FIf.xheight_top('a', size)
     cx = cx0 + adv * 0.60
     by = y - xh - 7
-    h = 0.32 * size if variant == 'broto' else 0.28 * size
-    mk = broto if variant == 'broto' else semente
+    h = 0.22 * size
+    mk = semente
     if negative:
         body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + mk(cx, by, h, C['palha']) + desc(34, 98, 'MATERIAL PEDAGÓGICO', C['palha'], 11) +
                 '<path fill="%s" d="%s"/>' % (C['palha'], DMf.path('por oka tauá', 34, 120, 12)[0]) +
@@ -216,9 +192,8 @@ def quatia(variant, negative):
             '<path fill="%s" d="%s"/>' % (C['aro'], DMf.path('por oka tauá', 34, 158, 12)[0]))
     return svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão positiva, com %s no lugar do acento' % variant)
 
-for v in ('broto', 'semente'):
-    files['quatia-%s-positivo.svg' % v] = quatia(v, False)
-    files['quatia-%s-negativo.svg' % v] = quatia(v, True)
+files['quatia-positivo.svg'] = quatia('semente', False)
+files['quatia-negativo.svg'] = quatia('semente', True)
 
 for name, content in files.items():
     open(os.path.join(OUT, name), 'w', encoding='utf-8').write(content)
