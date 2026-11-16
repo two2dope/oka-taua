@@ -2,6 +2,11 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.17] 2026-11-16: teste v0.3 do carômetro, regras v0.4 e mascote
+- Stitch v0.3 (projeto "Quatiá · teste carômetro v0.3"): barras com os hex certos, cartão sem nascimento nem responsável, texto de apoio e aviso aplicados. **Falhas:** retratos sintéticos de crianças em 7 de 12 cartões (HTML guardado), selo em 12 px, texto Mata sobre Mata clara (2,8:1), filtro ativo branco sobre Rio (2,8:1), tokens do Material redefinidos. O retry pediu 8 cartões só com iniciais; o HTML guardado ainda mostra 12 com fotos.
+- `carometro/DESIGN.md` v0.4: regras de texto sobre tinta, filtro ativo em Aroeira, proibição de foto de criança (inclusive IA), mínimo de 14 px no selo.
+- Decisão do Thomáz: o **mascote quati** pode ser gerado com IA (Nano Banana no Gemini ou Flow), com revisão e legenda. Logo continua só em arquivo. Registrado em `05`, `01`, `14`, `carometro/DESIGN.md` e na memória.
+
 ## [v1.16] 2026-11-16: reteste do carômetro (v0.2) e v0.3
 - Stitch com a v0.2 (projeto "Quatiá · teste carômetro v0.2"): a tela passou a ter nome em itálico, três barras, sublinhado rabiscado, cartões de resumo em tintas, avatares em rodízio, cartão com canto em arco, pílulas e frase em itálico. A geração leva mais de 5 minutos e o MCP dá timeout; a tela aparece depois.
 - Falhas do teste: texto em Pedra Seca (2,2 a 2,9:1) e em Barro sobre tinta (3,6:1), texto de 12 px, terceira barra em teal escuro no lugar de Rio, e dados pessoais (nascimento, responsável) no cartão.

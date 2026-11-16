@@ -14,7 +14,7 @@ Contador (CNAEs e nome fantasia) → Google e Instagram renomeados → anúncio.
 - [ ] **[Você]** Busca de anterioridade no INPI (gratuita) para "Oka Tauá", "Quatiá" (e variações: Coatiá, Koatiá, Quatiara) e "Artesania". Anotar o que aparecer em classes 35, 41, 42 e 20/28.
 - [x] **[Você]** Busca INPI feita em 16/11: Oka Tauá livre, Quatiá sem registro, Garatuja barrada (classe 16, nº 935514805). Guardar os prints com a data.
 - [ ] **[Você]** Conferir `@quatia`, `quatia.com.br` e variações. Conferir a etimologia (*kûatiá*) em dicionário tupi.
-- [ ] **[Eu + Você]** Logo Quatiá v1.1 e mascote quati (desenho humano, nunca IA). Depois regerar `kit/ig-post-04`, `kit/ig-destaque-garatuja`, `aplicacoes/capa-garatuja` e os scripts `tools/build_*`. Post 4 (06/01) depende disso.
+- [ ] **[Eu + Você]** Logo Quatiá v1.1 (desenho humano, nunca IA) e mascote quati (pode ser feito com IA: Nano Banana, Gemini ou Flow). Depois regerar `kit/ig-post-04`, `kit/ig-destaque-garatuja`, `aplicacoes/capa-garatuja` e os scripts `tools/build_*`. Post 4 (06/01) depende disso.
 - [x] **[Eu]** Roteiro de perguntas para o contador. **Em `17_roteiro-contador.md`.**
 
 ## Semana 2 · 23/11: catálogo

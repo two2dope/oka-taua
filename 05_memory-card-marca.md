@@ -112,4 +112,4 @@ Logo v1 em curvas (pasta `logo/`) e folha `08_sistema-de-marca.html` aprovados p
 
 ## Renomeação da linha (16/11/2026)
 
-Garatuja virou **Quatiá** (conflito no INPI, classe 16). Os cards acima, aprovados com a palavra Garatuja, valem para as decisões de **forma** (itálico, sem traço sob a palavra, barras pequenas, "por oka tauá", negativo com linhas e ar entre texto e faixas). A palavra precisa ser redesenhada em curvas: logo **Quatiá v1.1**, motivo: troca de nome por anterioridade no INPI. Mascote quati: desenho humano, nunca gerado por IA.
+Garatuja virou **Quatiá** (conflito no INPI, classe 16). Os cards acima, aprovados com a palavra Garatuja, valem para as decisões de **forma** (itálico, sem traço sob a palavra, barras pequenas, "por oka tauá", negativo com linhas e ar entre texto e faixas). A palavra precisa ser redesenhada em curvas: logo **Quatiá v1.1**, motivo: troca de nome por anterioridade no INPI. Mascote quati: **pode** ser gerado com IA (Nano Banana, Gemini ou Flow; decisão do Thomáz, 16/11/2026), com revisão humana e legenda "feito com IA". O **logo** continua só em arquivo, nunca gerado.

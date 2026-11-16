@@ -100,6 +100,8 @@ Fundo claro como padrão. Fundo em Aroeira só para cabeçalho, rodapé e telas 
 - **Texto de apoio** `#886472` (Aroeira a 85%): 5,1:1 sobre branco e 4,6:1 sobre Argila Clara. **Só sobre branco e Argila**. Sobre tintas, usar Aroeira cheia.
 - **Texto de aviso** `#7C493D` (Barro escurecido): 5,5:1 a 7,3:1 sobre branco, Argila e todas as tintas. É a cor do texto "Pendente" e de rótulos de alerta. O Barro `#A66151` continua para borda, ícone e fundo.
 - Pedra Seca **nunca** como texto: 2,2:1 a 2,9:1.
+- **Texto sobre tinta:** sempre Aroeira cheia `#734959` (5,6 a 6,0:1), exceto o aviso em `#7C493D` sobre Barro claro. `#886472` **não** passa sobre Rio claro (3,9:1). Mata `#838973` como texto sobre Mata clara dá 2,8:1: proibido. Rótulos e subtítulos dos cartões de resumo são Aroeira cheia.
+- **Botão e filtro ativo:** Aroeira cheia com texto Argila. Branco sobre Rio dá 2,8:1: o filtro ativo **não** usa fundo Rio.
 - **Tamanho mínimo de texto: 14 px.** Nada de `text-xs` (12 px), salvo o rótulo em caixa alta da tabela de cores.
 
 **Tintas** (a cor da paleta misturada com branco, para fundos de cartão e de resumo). Aroeira sobre elas passa em todas, de 5,6:1 a 6,0:1:
@@ -146,7 +148,7 @@ Sem esta camada a tela fica de painel administrativo genérico. **Toda tela prec
 9. **Cantos macios** em tudo: 12 px nos controles, 16 px nos cartões, pílula nos filtros.
 10. **Fundo em dois níveis:** a tela em Argila Clara e uma faixa de cabeçalho em Aroeira com as barras do item 2 no pé.
 
-Limites: rabisco e mascote são **desenho humano, nunca IA**. Microtexto acolhedor só em tela comum, nunca em erro ou dado sensível. O lúdico nunca reduz o contraste nem o tamanho do texto.
+Limites: o **rabisco e o logo** são desenho humano, nunca IA. O **mascote quati** pode ser gerado com IA (Nano Banana no Gemini ou no Flow, decisão do Thomáz em 16/11/2026), com revisão humana e declarado como feito com IA. Microtexto acolhedor só em tela comum, nunca em erro ou dado sensível. O lúdico nunca reduz o contraste nem o tamanho do texto.
 
 ## Privacidade e imagem
 - O produto lida com **fotos e dados de crianças**. A interface mostra o estado da autorização dos responsáveis em cada cartão e nunca exibe foto sem ela.
@@ -156,7 +158,9 @@ Limites: rabisco e mascote são **desenho humano, nunca IA**. Microtexto acolhed
 ## O que evitar
 - Cores primárias de brinquedo, balões, estrelinhas e fonte de desenho animado. O comprador é a escola.
 - Tela "limpa demais": só cartão branco, fio cinza e ícone de sistema. É o que o Stitch entregou no primeiro teste (16/11/2026).
-- Cores fora da paleta e tokens do Material Design.
+- Cores fora da paleta e tokens do Material Design. No código gerado, **não** redefinir `on-surface`, `secondary`, `primary` nem criar `error`: usar só os nomes deste arquivo.
+- **Qualquer foto de criança, inclusive gerada por IA.** O Stitch gerou retratos sintéticos de alunos no teste v0.3. Nada de `<img>` de pessoa na grade: só iniciais (demonstração) ou a foto real autorizada (produção).
+- Texto de 12 px em selo ou legenda. O selo de estado usa 14 px.
 - Letras em blocos coloridos e os quatro quadrados coloridos.
 - Texto de apoio em Pedra Seca, Rio ou Mata sobre fundo claro.
 - Estado indicado só por cor.
