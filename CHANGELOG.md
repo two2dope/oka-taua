@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.27] 2026-11-16: agente do Flow para o monograma Q
+- `gemini/mascote-quati.md` seção 12: registro de como o Thomáz usa o agente "Mascote" no Flow, conflito do texto atual com o Q e agente "Monograma Q" com teste A/B.
+
 ## [v1.26] 2026-11-16: monograma Q com o rabo do quati
 - `gemini/mascote-quati.md` seção 11: ideia do Thomáz (rabo anelado forma o círculo do Q, a ponta vira a cauda da letra, cabeça em perspectiva dentro). Prompt C3, quatro variações, régua e riscos (ler como C, anéis somem em fundo escuro, registro de figura). Coexiste com o quati de corpo inteiro.
 

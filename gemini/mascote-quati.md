@@ -240,3 +240,23 @@ Cores: cabeça em barro #A66151, focinho e bochecha em palha #D9BD8B, olho e nar
 | **Leitura a 32 px** | O Q e a cabeça ainda aparecem |
 | **Paleta** | Só a da marca; barro dominante |
 | **Limpo** | Fundo liso, sem texto ou xadrez, formas chapadas |
+
+## 12. Flow: instruções do agente (nota do Thomáz, 16/11/2026)
+No Google Flow, o Thomáz usa o campo **"Instruções para o agente"** do projeto "Quatiá": um agente chamado **Mascote**, com o texto da seção 1 deste arquivo e a **folha do personagem** como imagem. Ele liga, desliga e adapta conforme o que gera. Relato dele: as versões geradas com o agente desligado **não foram muito melhores nem diferentes**. Leitura: quem segura a consistência é a **imagem de referência**, mais que o texto do agente.
+
+**Cuidado com conflito.** O texto da seção 1 diz "pequeno e simples", "sem texto, sem logo" e "rabo comprido erguido". Para o **monograma Q** (seção 11) isso briga com o pedido: a letra Q é uma forma, e o rabo precisa **curvar e cruzar o círculo**. Por isso, para o Q, trocar o agente por um segundo, mais curto:
+
+### Agente "Monograma Q" (colar em Instruções para o agente)
+```
+Monograma da letra Q formado pelo rabo anelado de um quati. O rabo curva-se e forma o círculo do Q, quase completo, e a ponta cruza o círculo embaixo à direita como a cauda da letra. A cabeça do quati fica dentro do círculo, em perspectiva de três quartos, sem tocar o rabo. Manter o mesmo quati da imagem de referência: focinho longo e pontudo, orelha pequena e redonda, olho pequeno e calmo, sorriso suave. Anéis do rabo alternando aroeira #734959 e barro #A66151. Cabeça em barro #A66151 com focinho em palha #D9BD8B. Estilo chapado de guache ou papel recortado, sem contorno preto, sem gradiente, sem 3D, sem brilho, poucos detalhes, legível em 32 pixels. Fundo liso #F2F2F2, sem textura e sem xadrez. A única letra permitida é a forma do Q feita pelo rabo: nenhum outro texto, logotipo ou marca d'água.
+```
+Imagem do agente: `Simplified_coati_head_design_0d5a840a` (e, se o Flow aceitar mais de uma, a folha).
+
+### Teste A/B sugerido (4 imagens cada)
+| Grupo | Agente | Mede |
+|---|---|---|
+| 1 | **Mascote** ligado (o atual) | Se a consistência ajuda ou atrapalha o Q |
+| 2 | **Monograma Q** ligado | Se o texto específico faz a cauda cruzar |
+| 3 | Desligado, só o prompt C3 | A linha de base |
+
+Use o **mesmo prompt C3** nos três, anote as notas pela régua da seção 11 e fique com o grupo de maior média.
