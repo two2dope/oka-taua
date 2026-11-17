@@ -295,3 +295,20 @@ Feito com a letra **O** da Fraunces (500, SOFT 100) + a **cabeça** e o **rabo**
 2. Montar o Q em SVG: letra Fraunces em curvas (script, como o logo) + cabeça + rabo, com a cabeça ajustada ao vazio.
 3. Versão positiva (letra Aroeira) e negativa (letra Palha).
 4. Testar a 64 e 32 px.
+
+## 14. Q sem a cabeça: letra sólida + rabo em primeiro plano (decisão do Thomáz, 16/11/2026)
+**Decisão:** **não usar a cabeça do quati** no monograma. Fica só a **letra Q** em tipografia sólida e o **rabo do quati em primeiro plano**, fazendo a cauda do Q. A cabeça e o corpo continuam no personagem (poses), não no monograma.
+
+**Protótipo 1 (raster):** rabo recortado de `0d5a840a` e colado na frente. Lê como Q, mas o recorte tem a base reta e os anéis escuros (Aroeira) se misturam com a letra (Aroeira).
+
+**Protótipo 2 (vetor, em `gemini/teste/q_vetorial_*.svg`, local):**
+- **Letra:** O da Fraunces (500, SOFT 100) em curvas, em Aroeira (Palha no fundo escuro).
+- **Rabo:** um traço grosso de pontas arredondadas, **desenhado em vetor**, que nasce dentro do vazio da letra, cruza o traço e termina fora com a ponta enrolada para cima, como o rabo do quati. Corpo em Barro, anéis em Aroeira (Argila no escuro).
+- **Folga:** um contorno na cor do fundo separa o rabo da letra, para ele ficar **em primeiro plano** sem se misturar.
+- **Resultado:** lê como Q de imediato. A 64 px o Q e o rabo anelado ainda aparecem; a 32 px o rabo vira um pontinho colorido e o Q segue legível.
+
+**A ajustar (pedir ao Thomáz):**
+- **Letra:** O oval da Fraunces, "Q" romano. Alternativas: o **q minúsculo itálico do logo** (descendente trocada pelo rabo) ou um círculo mais aberto.
+- **Rabo:** mais grosso e mais longo? Menos anéis, 3 largos? Ponta mais ou menos enrolada?
+- **Cor dos anéis no fundo escuro:** hoje Argila (muito claro). Opção: Palha e Barro.
+- **Onde o rabo nasce:** hoje dentro do vazio, à direita da base. Pode nascer na parte de baixo do traço.

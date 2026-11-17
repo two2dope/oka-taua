@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.29] 2026-11-16: Q sem cabeça, rabo em primeiro plano
+- Decisão do Thomáz: sem a cabeça do quati no monograma; só a letra em tipografia sólida e o rabo em primeiro plano como cauda. Protótipo vetorial (letra Fraunces + rabo em traço com anéis e folga) em `gemini/teste/q_vetorial_*.svg`. Ajustes pendentes em `gemini/mascote-quati.md` seção 14.
+
 ## [v1.28] 2026-11-16: monograma Q em tipografia sólida
 - 6 imagens do Q em `quatia/mascote/` (nota 8: lêem como Q, mas anéis demais e cauda emaranhada). Proposta do Thomáz (rabo recortado como cauda + letra em tipografia): protótipo com a letra O da Fraunces, cabeça e rabo recortados, funciona. Detalhes e correções em `gemini/mascote-quati.md` seção 13.
 
