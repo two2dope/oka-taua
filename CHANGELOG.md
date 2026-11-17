@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.30] 2026-11-16: q do logo com rabo no lugar da descendente
+- O protótipo com O + traço listrado parecia doce de Natal. Thomáz escolheu o q itálico do logo com o rabo de quati no lugar da descendente (anéis irregulares, mesma cor da letra). Protótipo em `gemini/teste/q_logo_rabo_*.svg`. Seção 15 de `gemini/mascote-quati.md`.
+
 ## [v1.29] 2026-11-16: Q sem cabeça, rabo em primeiro plano
 - Decisão do Thomáz: sem a cabeça do quati no monograma; só a letra em tipografia sólida e o rabo em primeiro plano como cauda. Protótipo vetorial (letra Fraunces + rabo em traço com anéis e folga) em `gemini/teste/q_vetorial_*.svg`. Ajustes pendentes em `gemini/mascote-quati.md` seção 14.
 

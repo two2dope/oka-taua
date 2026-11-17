@@ -312,3 +312,19 @@ Feito com a letra **O** da Fraunces (500, SOFT 100) + a **cabeça** e o **rabo**
 - **Rabo:** mais grosso e mais longo? Menos anéis, 3 largos? Ponta mais ou menos enrolada?
 - **Cor dos anéis no fundo escuro:** hoje Argila (muito claro). Opção: Palha e Barro.
 - **Onde o rabo nasce:** hoje dentro do vazio, à direita da base. Pode nascer na parte de baixo do traço.
+
+## 15. Q do logo com o rabo no lugar da descendente (16/11/2026)
+**Feedback do Thomáz:** o protótipo anterior (letra O + rabo em traço com listras regulares) parecia **doce de Natal**; ele preferiu a linha do Q do logo e do mascote. **Escolheu:** usar o **q minúsculo itálico do logo** (Fraunces itálico 500, SOFT 100) e **trocar a descendente por um rabo de quati**.
+
+**Por que o protótipo anterior parecia doce de Natal:** listras regulares, mesma largura e contraste alto, e rabo de largura constante (fita). Em Argila sobre Aroeira, ainda pior.
+
+**Protótipo (em `gemini/teste/q_logo_rabo_*.svg`, local):**
+- A letra é a do logo, em Barro (positivo) ou Argila (negativo). A descendente é cortada na linha de base e o rabo **continua a haste** na mesma largura, curva para baixo e enrola para a direita com a ponta subindo, como o rabo do quati.
+- **Anéis irregulares:** 4 faixas de larguras e intervalos diferentes, só em Aroeira (positivo) ou Barro (negativo), sem branco. O rabo e a letra são **uma peça só**.
+- A 64 px o q e o rabo ainda lêem; a 32 px o rabo vira um traço.
+
+**A ajustar:**
+- Pequeno degrau na junção entre a haste e o rabo (suavizar).
+- Rabo comprido: se o monograma precisar caber em quadrado, encurtar.
+- Número de anéis (hoje 4) e largura de cada um.
+- O rabo é um polígono gerado por script: se aprovar, vira `tools/build_logo.py` com saída em SVG oficial.
