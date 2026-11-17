@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.28] 2026-11-16: monograma Q em tipografia sólida
+- 6 imagens do Q em `quatia/mascote/` (nota 8: lêem como Q, mas anéis demais e cauda emaranhada). Proposta do Thomáz (rabo recortado como cauda + letra em tipografia): protótipo com a letra O da Fraunces, cabeça e rabo recortados, funciona. Detalhes e correções em `gemini/mascote-quati.md` seção 13.
+
 ## [v1.27] 2026-11-16: agente do Flow para o monograma Q
 - `gemini/mascote-quati.md` seção 12: registro de como o Thomáz usa o agente "Mascote" no Flow, conflito do texto atual com o Q e agente "Monograma Q" com teste A/B.
 

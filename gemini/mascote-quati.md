@@ -260,3 +260,38 @@ Imagem do agente: `Simplified_coati_head_design_0d5a840a` (e, se o Flow aceitar 
 | 3 | Desligado, só o prompt C3 | A linha de base |
 
 Use o **mesmo prompt C3** nos três, anote as notas pela régua da seção 11 e fique com o grupo de maior média.
+
+## 13. Monograma Q: rodada de IA e a solução tipográfica (16/11/2026)
+Seis imagens novas em `quatia/mascote/` (`Coati_forming_letter_Q_monogram_*` e `Coati_tail_forming_letter_Q_*`). O Thomáz curou e **não aprovou 100%** a maioria. Notas minhas pela régua da seção 11:
+
+| Aspecto | Resultado |
+|---|---|
+| Lê como Q | Sim, nas seis. O círculo com a cauda cruzando funciona |
+| É um quati | Sim: focinho longo, orelha pequena, cabeça de três quartos |
+| **Anéis** | **Demais**: o círculo inteiro vira uma coroa de 20 a 30 faixas, não um rabo. Fica ruidoso e perde o sentido de "rabo" |
+| **Cauda do Q** | Um **nó confuso**: a ponta do rabo se enrola sobre o anel em vez de sair limpa |
+| Leitura a 32 px | Boa a silhueta, mas as faixas viram textura |
+| Nota geral | 8 de 12 (as seis parecidas) |
+
+### A solução proposta pelo Thomáz
+Usar **só o recorte do rabo** do quati como a **cauda do Q** e **renderizar a letra em tipografia sólida**. Concordo, por quatro razões:
+1. **Resolve os dois defeitos de uma vez:** o círculo deixa de ser um rabo gigante (some o excesso de anéis) e a cauda sai limpa.
+2. **A letra fica nítida e da marca:** Fraunces, a mesma fonte do logo, em Aroeira (ou Palha em fundo escuro). A IA entra só onde ela é boa: o personagem.
+3. **Controle total:** cor, espessura, posição e proporção ficam em arquivo, não na sorte da geração. Regra da marca: o que é letra e logo vai em arquivo.
+4. **Anéis só no rabo**, onde contam a história, e legíveis a 64 px.
+
+### Protótipo (scratchpad, não versionado como arte final)
+Feito com a letra **O** da Fraunces (500, SOFT 100) + a **cabeça** e o **rabo** recortados de `Simplified_coati_head_design_0d5a840a`, o rabo **atrás** da letra para a base cortada ficar escondida sob o traço. Imagem em `gemini/teste/q_prototipo_tipografico.png` (local, fora do git).
+- **Funciona:** lê como Q de imediato, a cabeça cabe no vazio, o rabo sai do canto inferior direito.
+- **A corrigir na versão final:**
+  - **Nariz cortado** pelo traço direito do "O": reduzir e deslocar a cabeça.
+  - **O oval estreito** da Fraunces: preferível um círculo mais aberto, desenhado à mão ou com a largura da letra aumentada.
+  - **Rabo e cabeça são raster** recortados do JPEG: refazer em **vetor** (formas planas, anéis em 3 ou 4 faixas largas).
+  - **Fundo Aroeira:** a letra em Palha lê bem, mas os anéis escuros do rabo se perdem. Na versão escura, anéis em Palha e Mata.
+- **Tamanho pequeno:** a 64 px o Q e o quati ainda lêem; a 32 px a cabeça vira uma mancha. Para favicon, só a cabeça ou só o Q.
+
+### Próximos passos
+1. Vetorizar **cabeça** e **rabo** (poucas formas, cores exatas da marca) a partir de `0d5a840a`.
+2. Montar o Q em SVG: letra Fraunces em curvas (script, como o logo) + cabeça + rabo, com a cabeça ajustada ao vazio.
+3. Versão positiva (letra Aroeira) e negativa (letra Palha).
+4. Testar a 64 e 32 px.
