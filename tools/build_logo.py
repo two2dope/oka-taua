@@ -195,6 +195,22 @@ def quatia(variant, negative):
 files['quatia-positivo.svg'] = quatia('semente', False)
 files['quatia-negativo.svg'] = quatia('semente', True)
 
+def quatia_mono(c):
+    """Quatiá em uma cor só (carimbo, gravação, impressão em preto, fundo de foto). Mesma geometria do positivo."""
+    size = 68
+    y = 84
+    d, info = FIf.path('quatia', 30, y, size)
+    ch, cx0, adv = info[-1]
+    xh = FIf.xheight_top('a', size)
+    cx = cx0 + adv * 0.68
+    by = y - xh - 7
+    return ('<path fill="%s" d="%s"/>' % (c, d) + semente(cx, by, 0.22 * size, c) + desc(34, 118, 'MATERIAL PEDAGÓGICO', c, 11) +
+            bar(34, 130, 40, 6, c) + bar(78, 130, 56, 6, c, 0.6) + bar(138, 130, 16, 6, c, 0.3) +
+            '<path fill="%s" d="%s"/>' % (c, DMf.path('por oka tauá', 34, 158, 12)[0]))
+
+files['quatia-mono-aroeira.svg'] = svg(360, 170, quatia_mono(C['aro']), 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão monocromática em aroeira')
+files['quatia-mono-branco.svg'] = svg(360, 170, quatia_mono(C['branco']), 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão monocromática branca, para fundos escuros ou fotos')
+
 for name, content in files.items():
     open(os.path.join(OUT, name), 'w', encoding='utf-8').write(content)
 

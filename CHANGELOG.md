@@ -2,6 +2,9 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v1.31] 2026-11-17: logo Quatiá em uma cor e tamanho mínimo
+- `tools/build_logo.py` gera `logo/quatia-mono-aroeira.svg` e `logo/quatia-mono-branco.svg`. Teste em 360, 180, 120, 90 e 60 px de largura: legível com descritor até 120 px (32 mm), só a palavra até 60 px (16 mm). Regras em `05`.
+
 ## [v1.30] 2026-11-16: q do logo com rabo no lugar da descendente
 - O protótipo com O + traço listrado parecia doce de Natal. Thomáz escolheu o q itálico do logo com o rabo de quati no lugar da descendente (anéis irregulares, mesma cor da letra). Protótipo em `gemini/teste/q_logo_rabo_*.svg`. Seção 15 de `gemini/mascote-quati.md`.
 
