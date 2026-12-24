@@ -1,64 +1,64 @@
-# Roteiro de perguntas para o contador
+# Roteiro para o contador
 
-Versão 0.1, 15/11/2026. Uma página para levar ou mandar por WhatsApp. **Não sou contador:** os CNAEs e as alíquotas abaixo vêm de fontes secundárias e entram aqui só como ponto de partida. Quem decide é o contador.
+Versão 1.0, 23/12/2026. Substitui as 19 perguntas de 15/11, que partiam do Simples Nacional fora do MEI. O contador já apontou limitações do MEI. **Decisão até 15/01/2027.** Este documento não é orientação fiscal: quem decide é o contador.
 
-## O que levar
-- **Quem sou:** Empresário Individual, porte ME, Mogi Guaçu. CNAE principal hoje 82.30-0-01. Muitos CNAEs secundários antigos (cantina, lanchonete, agência de viagens, vestuário).
-- **O que vou vender a partir de 04/01/2027:** material pedagógico (apostila), vídeo personalizado, identidade de marca, piloto de jogo ou sistema escolar, foto e tour 360°. Mais, em paralelo, brinquedos e peças de madeira (Artesania) e, a definir, um **infoproduto**.
-- **Meta:** R$ 3.500 **líquidos** por mês. Faturamento estimado de R$ 3.720 a R$ 4.150, conforme o imposto.
-- **Clientes:** escolas, produtores culturais, pequenos negócios. Pessoa jurídica e, às vezes, pessoa física.
-- **Dados a mudar:** nome fantasia, telefone (19) 99607-0150, e-mail okatauaestudio@gmail.com, endereço.
+## Contexto para levar
+- **O que vou vender:** objetos e displays em madeira e impressão 3D, dispositivos para oficinas, identidade de marca, artes visuais, foto e tour 360°, vídeo e campanhas por projeto.
+- **O que saiu:** material pedagógico, piloto escolar e infoproduto.
+- **Como:** projetos com preço fechado, 50% na aprovação e 50% na entrega. Muitos juntam produto e serviço.
+- **Clientes:** comércios, hotéis e oficinas, quase todos com CNPJ.
+- **Meta:** R$ 3.500 líquidos por mês a partir de março de 2027.
 
-## Perguntas, por ordem de urgência
+## O que já se sabe
+- O cartão CNPJ mostra "Empresário Individual, ME". Isso não descarta o MEI. Conferir a situação no Portal do Empreendedor.
+- **Teto do MEI:** segundo a imprensa, R$ 81 mil até 31/12/2026 e R$ 110 mil em 2027 ([página do Ministério](https://www.gov.br/memp/pt-br/teto-do-mei), [SBT News](https://sbtnews.sbt.com.br/noticia/economia/camara-aprova-teto-de-r-140-mil-para-mei-ate-2028)). O texto da lei não foi lido. Confirmar.
+- **Ocupações do MEI:** seguem uma lista oficial fechada, que não foi possível consultar.
 
-### A. Travam o lançamento (responder até 30/11)
-1. **Nome fantasia.** Posso registrar "Oka Tauá Estúdio Criativo"? Quanto custa e quanto demora? Se só "Oka Tauá" for aceito, trocar o nome da ficha do Google para igual.
-2. **CNAEs.** Esta lista serve? Algum tem restrição para EI ou para a prefeitura de Mogi Guaçu?
-   - 74.10-2-99 design
-   - 73.11-4-00 ou 73.19-0-04 publicidade
-   - 70.20-4-00 consultoria em gestão
-   - 85.99-6-xx cursos e treinamento
-   - já úteis: 74.20-0-01 e 74.20-0-02 fotografia, 59.12-0-99 pós-produção, 85.92-9-99 ensino de arte e cultura
-   - **qual deve ser o principal**, já que o atual (82.30-0-01) não representa o negócio?
-3. **Quais CNAEs tirar.** Posso limpar cantina, lanchonete, agência de viagens e vestuário? Alguma pendência ou taxa por isso?
-4. **Telefone e endereço.** Como atualizo no CNPJ e em quanto tempo? O endereço do CNPJ é residencial: tem restrição para atender cliente, ter placa ou fazer marcenaria em casa (zoneamento, alvará)?
+## A. Decidir o enquadramento (até 15/01)
+1. Sou MEI hoje? Há declaração ou guia em atraso?
+2. Quais destas atividades o MEI permite, e com qual ocupação e CNAE?
 
-### B. Mudam o preço (responder até 07/12)
-5. **Enquadramento.** Para estas atividades, o Simples cai no **Anexo III (cerca de 6%)** ou **Anexo V (cerca de 15,5%)**? Vale a diferença para o meu preço: o piso de R$ 83 por hora foi calculado sobre o pior caso.
-6. **Fator R.** EI tem como contar pró-labore na folha para chegar a 28% e migrar para o Anexo III? Vale a pena com o meu faturamento, considerando o INSS do pró-labore?
-7. **Mistura de atividades.** Se eu vender foto (Anexo III) e design (Anexo V) no mesmo mês, como o imposto é calculado?
-8. **Imposto real.** Dado o meu caso, qual percentual total, com ISS, devo usar para calcular o preço? Qual o limite de faturamento do Simples para o meu porte?
-9. **Pagamento e reserva.** Quanto devo separar de cada recebimento para impostos? Quando vence o DAS?
+| Atividade | Permitida? | Ocupação e CNAE |
+|---|---|---|
+| Marcenaria e objetos de madeira sob encomenda | | |
+| Impressão 3D e peças de plástico sob encomenda | | |
+| Design e identidade de marca | | |
+| Ilustração e artes visuais | | |
+| Fotografia e tour 360° | | |
+| Produção e edição de vídeo | | |
+| Marketing e campanhas | | |
 
-### C. Nota fiscal e operação (responder até 20/12)
-10. **Nota de serviço.** Como emito nota fiscal de serviço em Mogi Guaçu (NFS-e)? Com certificado digital? Quanto custa emitir? Preciso emitir em cada parcela de 50%?
-11. **Cliente fora da cidade ou do estado.** Muda alguma coisa (ISS, retenção)? Escola pública e prefeitura exigem algo especial para pagar (certidões, licitação, dispensa)?
-12. **Pessoa física.** Posso vender para quem não tem CNPJ? Emito nota do mesmo jeito?
-13. **Despesas.** O que posso deduzir ou lançar como custo: ferramentas de IA, software, domínio, gráfica, equipamento? Preciso de conta bancária PJ separada?
+3. O que acontece se eu faturar uma atividade fora da lista?
+4. Se parte não couber, qual a saída: vender só o permitido, ou sair do MEI?
+5. Saindo do MEI, qual o imposto real, o custo mensal com o escritório e o prazo? A partir de qual faturamento compensa?
+6. Se a mudança for agora, vale já para janeiro de 2027?
 
-### D. Produtos e infoproduto (responder antes da primeira venda desses itens)
-14. **Artesania.** Venda de brinquedo e peça de madeira exige CNAE industrial (32.40-0 brinquedos, 16.2x artefatos de madeira)? Qual nota emito (produto, não serviço) e há ICMS no Simples? Posso vender no mesmo CNPJ do estúdio, ou convém separar?
-15. **Brinquedo para escola.** Se eu vender a escolas, o nome na nota é Oka Tauá ou outro? Isso muda o enquadramento?
-16. **Infoproduto (carômetro).** Que CNAE e que tributação valem para vender software ou produto digital, por licença ou assinatura? Muda se a venda for pela internet, por plataforma?
-17. **Contrato.** Quem revisa o modelo de proposta e contrato de prestação de serviço? Você indica alguém?
+## B. Nota fiscal
+7. Um projeto que junta display, marca e foto sai em uma nota ou separa produto e serviço?
+8. Como emito nota de produto e de serviço em Mogi Guaçu? Emito em cada parcela de 50%?
+9. Cliente com CNPJ retém algum imposto?
 
-### E. Situação pessoal (não é pergunta de marca, mas pesa na decisão)
-18. Como estou desempregado: **ter CNPJ ativo e faturando afeta algum benefício** (seguro-desemprego, outro) ou a contribuição ao INSS? Preciso de um aviso formal antes de começar a faturar?
-19. Qual o custo mensal de manter o CNPJ com você (honorário, taxas)? Já está no meu cálculo de R$ 3.500?
+## C. Cadastro e local
+10. Posso registrar "Oka Tauá Estúdio Criativo" como nome fantasia?
+11. Quais CNAEs antigos saem (cantina, lanchonete, agência de viagens, vestuário)?
+12. Marcenaria e impressão 3D no endereço residencial, sem público: preciso de alvará ou licença?
+13. Como atualizo telefone e endereço?
 
-## O que preciso sair da conversa sabendo
+## D. Custos e contrato
+14. Quanto separo de cada recebimento?
+15. Quem revisa o modelo de proposta (`16`)?
+
+## Respostas
 | Decisão | Resposta | Data |
 |---|---|---|
-| Nome fantasia aceito | | |
-| CNAE principal e secundários | | |
-| Anexo e alíquota efetiva (para o preço) | | |
-| Fator R vale a pena? | | |
-| Como emitir nota (serviço e produto) | | |
-| Artesania e infoproduto: mesmo CNPJ? | | |
-| Efeito do CNPJ ativo em benefício | | |
-| Custo mensal do contador | | |
+| Enquadramento em 2027 | | |
+| Atividades liberadas para faturar | | |
+| Custo mensal fixo | | |
+| Percentual a separar | | |
+| Nota de projeto misto | | |
+| Nome fantasia | | |
 
 ## Depois da resposta
-- Se o imposto for diferente de 6% a 15,5%: refazer a conta em `15_catalogo-de-pacotes.md` seção 1b.
-- Se o nome fantasia mudar: regerar as peças (`tools/build_apps.py`) e atualizar `09_kit-textos-google-instagram.md`.
-- Se Artesania ou infoproduto exigirem outro CNPJ ou CNAE: atualizar `12_identidade-artesania.md` e o item de infoproduto do catálogo.
+- Refazer a conta de `15` seção 2.
+- Tirar de `09` e `16` o que não puder ser vendido.
+- Regerar as peças se o nome fantasia mudar (`tools/build_apps.py`).

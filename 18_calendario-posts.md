@@ -1,153 +1,129 @@
-# Calendário dos 9 primeiros posts do Oka Tauá
+# Calendário dos 9 primeiros posts
 
-Versão 0.1, 15/11/2026. Base: `09_kit-textos-google-instagram.md` seção 1. Datas seguem `14_checklist-lancamento.md`: 2 posts de aquecimento na semana 7 e o anúncio fixado em **04/01/2027**, quando o relógio da meta começa. Tom: claro, direto, sem exclamação, sem emoji, IA declarada.
+Versão 1.0, 23/12/2026. Substitui o calendário de 28/12 a 18/01, que vendia educação. **Os posts de 28/12 e 04/01 foram cancelados.** O anúncio sai na segunda, **01/02/2027**. O calendário pula o Carnaval (8 a 10/02).
 
-## Mudanças em relação ao rascunho de `09`
-- **Ordem:** o checklist pede aquecimento antes do anúncio, então os posts 2 e 3 saem primeiro e o 1 (anúncio) é fixado em 04/01.
-- **Post 8 trocado.** Era "equipamento e 360°". Como as vendas iniciais são A, B e D (`15`), vira um post sobre o **vídeo personalizado** (pacote B). O 360° vira reserva.
-- **Post 5 (caso antigo)** só sai com autorização por escrito do cliente. Sem ela, entra a reserva R1.
+A história é uma só: a peça de vitrine, do rascunho à foto final. Um projeto alimenta cinco posts e mostra as linguagens trabalhando juntas.
 
 ## Calendário
+| # | Data | Post | Material |
+|---|---|---|---|
+| 1 | seg 01/02 | **Anúncio, fixado** | `kit/ig-post-01.png` |
+| 2 | qua 03/02 | Oka, Tauá, Mutirão | `kit/ig-post-02.png` |
+| 3 | sex 05/02 | Vitrine: o rascunho | Foto do desenho |
+| 4 | qui 11/02 | Vitrine: a madeira | Foto ou vídeo da bancada |
+| 5 | seg 15/02 | Vitrine: a peça impressa | Vídeo da impressora |
+| 6 | qua 17/02 | Vitrine: pronta | Foto e vídeo finais |
+| 7 | sex 19/02 | Como funciona | `kit/ig-post-07-1.png` a `ig-post-07-4.png` |
+| 8 | seg 22/02 | Peças de madeira | Curadoria de peças prontas |
+| 9 | qua 24/02 | Pergunta ao comércio | `kit/ig-post-09.png` |
 
-| # | Data | Dia | Post | Arte | Pronto? |
-|---|---|---|---|---|---|
-| 2 | 28/12/2026 | seg | Os três caminhos | `ig-post-02` ou `ig-post-extra-mutirao` | Arte pronta |
-| 3 | 30/12/2026 | qua | IA com direção humana | `ig-post-04` ou `ig-post-extra-taua` | Arte pronta |
-| 1 | 04/01/2027 | seg | **Anúncio, fixado** | `ig-post-01` | Arte pronta |
-| 4 | 06/01/2027 | qua | Quatiá | `ig-post-03` | Arte pronta (logo v1.1, com semente) |
-| 5 | 08/01/2027 | sex | Caso local | foto real | Falta autorização e foto |
-| 6 | 11/01/2027 | seg | Bastidor do material pedagógico (A) | foto ou vídeo curto | Falta produzir |
-| 7 | 13/01/2027 | qua | Como pedir orçamento | carrossel de 4 telas | Falta arte |
-| 8 | 15/01/2027 | sex | Vídeo personalizado (B) | vídeo de 15 a 30 s | Falta produzir |
-| 9 | 18/01/2027 | seg | Pergunta ao público | arte de texto | Falta arte |
+Peça real pede foto real. Sem imagem de IA nos posts 3 a 6 e 8.
 
-Frequência: um post a cada 2 dias nos dois primeiros, depois 2 a 3 por semana. Ritmo que você consiga manter por 2 meses vale mais que um começo forte e abandonado. Horário: testar manhã e fim de tarde e anotar o alcance. Não afirmo um horário ideal.
+## Legendas
 
-## Legendas finais
-
-### 28/12 · Post 2 · Os três caminhos
-```
-Três caminhos.
-
-Oka: educação.
-Tauá: imagem e marca.
-Mutirão: cultura e parceria.
-
-Cada projeto cabe em um deles, ou nos três.
-
-#MogiGuaçu #EstúdioCriativo
-```
-Texto alternativo da imagem: "Três colunas com os nomes Oka, Tauá e Mutirão, cada uma com uma palavra: educação, imagem e cultura."  *(ajustar ao que a arte mostra de fato)*
-
-### 30/12 · Post 3 · IA com direção humana
-```
-A IA acelera. A direção é humana. A autoria é sua.
-
-Usamos inteligência artificial como ferramenta de produção e dizemos quando usamos. Quem decide, revisa e assina é uma pessoa.
-
-#EstúdioCriativo #IAComDireçãoHumana
-```
-Se usar o extra Tauá, acrescentar: "Imagem de fundo feita com IA."
-
-### 04/01 · Post 1 · Anúncio (fixar)
+### 1 · Anúncio
 ```
 Antes Virtual Panorâmicas. Agora Oka Tauá.
 
-Estúdio criativo em Mogi Guaçu: educação, imagem e cultura, sob medida.
+Uma ideia, várias linguagens, um projeto só seu.
 
-Oka, casa. Tauá, argila, pigmento. Um lugar para fazer coisa com as mãos e com a cabeça.
+Madeira, impressão 3D, marca, artes visuais, foto e vídeo no mesmo estúdio, em Mogi Guaçu. Por Thomáz Firmo.
 
-Orçamento: link na bio.
+Conversa sem custo: link na bio.
 
-#MogiGuaçu #EstúdioCriativo #MaterialPedagógico
-```
-Depois de postar: **fixar**, e mandar a mensagem de lançamento para a lista de contatos (checklist semana 8).
-
-### 06/01 · Post 4 · Quatiá
-```
-Quatiá é a linha de educação e infância do Oka Tauá.
-
-Apostilas, jogos e oficinas feitos sob medida. Primeiro rabisco, depois letra.
-
-#MaterialPedagógico #EducaçãoInfantil #MogiGuaçu
+#MogiGuaçu #EstúdioCriativo #SobMedida
 ```
 
-### 08/01 · Post 5 · Caso local (só com autorização por escrito)
+### 2 · Oka, Tauá, Mutirão
 ```
-Trabalho com [cliente]: [o que foi feito, em uma frase].
+Oka, casa. É o que a gente constrói: madeira, impressão 3D, objeto.
 
-[Resultado concreto: o que mudou para o cliente.]
+Tauá, argila e pigmento. É o que se vê: marca, arte, foto, vídeo.
 
-Compartilhado com autorização de [cliente].
+Mutirão, trabalho feito junto. É como cada projeto acontece, com você dentro.
 
-#MogiGuaçu #EstúdioCriativo
+#EstúdioCriativo #MogiGuaçu
 ```
-Se for o antigo 360°: foto do tour, nome do local, mês. Sem número que você não possa provar. Se a autorização não vier até 04/01, trocar pela **reserva R1**.
 
-### 11/01 · Post 6 · Bastidor do material pedagógico
+### 3 · O rascunho
 ```
-Como nasce um material pedagógico.
+Todo projeto começa assim.
 
-Do rascunho ao PDF: conversa com a escola, estrutura, ilustração, diagramação, duas rodadas de revisão. Aqui, a página 3 de uma apostila em andamento.
+Um display de balcão, do papel à peça pronta. Nos próximos posts, cada etapa.
 
-#MaterialPedagógico #Diagramação #MogiGuaçu
+#ProcessoCriativo #SobMedida
 ```
-Foto da tela ou do papel com rascunho. **Não mostrar material de cliente sem autorização.** Se usar ilustração gerada por IA, dizer na legenda.
 
-### 13/01 · Post 7 · Como pedir orçamento (carrossel, 4 telas)
+### 4 · A madeira
 ```
-Como pedimos orçamento.
+[Espécie da madeira], cortada e lixada para o display.
 
-1. Você conta o que precisa.
-2. Respondemos com escopo, prazo e preço fechados.
-3. Você aprova antes de começar.
+Lixar é a parte que ninguém vê. É a que mais pesa.
 
-Sem surpresa no meio do caminho. Link na bio.
+#Marcenaria #MogiGuaçu
 ```
-Telas: 1 título, 2 "Conte o que precisa", 3 "Escopo, prazo e preço fechados", 4 "Aprove antes de começar" e contato. Coerente com a regra de `15` seção 4 e com a proposta (`16`).
 
-### 15/01 · Post 8 · Vídeo personalizado (pacote B)
+### 5 · A peça impressa
 ```
-Um vídeo de 1 a 2 minutos, com roteiro, edição, trilha e legenda, feito para o seu evento, escola ou negócio.
+O que a madeira não faz, a impressão 3D resolve.
 
-Você aprova o roteiro, ajusta duas vezes e recebe em 16:9 e vertical.
+Aqui, [a parte impressa], desenhada para encaixar na peça de madeira. [Tempo] de impressão.
 
-Imagens feitas com IA são sempre avisadas.
-
-Orçamento: link na bio.
-
-#VídeoPersonalizado #MogiGuaçu #EstúdioCriativo
+#Impressão3D #Marcenaria
 ```
-O vídeo é uma amostra de 15 a 30 s. Não publicar preço no post (preço é hipótese até a semana de 23/11).
 
-### 18/01 · Post 9 · Pergunta ao público
+### 6 · Pronta
 ```
-O que falta no material que a sua escola, produtora ou negócio usa hoje?
+Do rascunho ao balcão.
 
-Conta nos comentários. A gente lê todas.
+Desenho, madeira, impressão 3D, marca, foto e vídeo. Tudo feito no mesmo estúdio.
 
-#MogiGuaçu #EstúdioCriativo
+O próximo pode ser para o seu espaço. Link na bio.
+
+#SobMedida #MogiGuaçu #EstúdioCriativo
 ```
-Responder cada comentário no mesmo dia. Vale como pesquisa de demanda: anotar as respostas no registro do funil (`15` seção 3).
 
-## Reservas (se um post falhar)
-- **R1 · Mutirão ou Tauá** com foto (`ig-post-extra-mutirao`, `ig-post-extra-taua`), legendas de `09`.
-- **R2 · Piloto escolar (D):** "Uma turma, um conteúdo, quatro semanas. Testamos com a sua escola antes de ampliar." Só quando houver o material de demonstração arrumado.
-- **R3 · Foto e tour 360°:** "Fotografia e tour 360° continuam. Agora dentro do estúdio."
-- **R4 · Artesania:** não publicar no perfil do Oka Tauá. Tem perfil próprio (`13`).
+### 7 · Como funciona
+```
+1. Uma conversa de 30 minutos, sem custo.
+2. Escopo, prazo e preço fechados.
+3. Você aprova o protótipo.
+4. A gente entrega.
 
-## O que falta produzir
-| Item | Quem | Para quando |
+#EstúdioCriativo #SobMedida
+```
+
+### 8 · Peças de madeira
+```
+Peças que já saíram desta bancada.
+
+[Nome da peça], [madeira], [ano].
+
+#Marcenaria #FeitoÀMão #MogiGuaçu
+```
+
+### 9 · Pergunta
+```
+O que falta no balcão do seu comércio?
+
+Conta nos comentários.
+
+#ComércioLocal #MogiGuaçu
+```
+Responder no mesmo dia e anotar no registro de `19`.
+
+## Reservas
+- **R1 · Foto e tour 360°:** "Foto e tour 360° continuam. Agora dentro do Oka Tauá."
+- **R2 · Jig de tupia:** o gabarito em uso na bancada, depois de testado.
+- **R3 · Caso de cliente:** só com autorização por escrito.
+- **R4 · Com arte pronta:** `kit/ig-post-extra-taua.png`, `ig-post-extra-mutirao.png` e `ig-post-extra-ia.png`. As duas primeiras usam imagem feita com IA: avisar na legenda.
+
+## O que produzir
+| Item | Quem | Até |
 |---|---|---|
-| Autorização escrita do cliente do post 5 | [Você] | 30/12 |
-| Foto do caso (post 5) | [Você] | 30/12 |
-| Foto ou captura do bastidor (post 6) | [Você] | 07/01 |
-| Arte do carrossel (post 7), 4 telas | [Eu] | 04/01 |
-| Vídeo de amostra, 15 a 30 s (post 8) | [Você] | 12/01 |
-| Arte de texto (post 9) | [Eu] | 11/01 |
+| Registro de cada etapa do display, em foto e vídeo | Thomáz | durante a produção, 04 a 24/01 |
+| Curadoria de 5 a 8 peças de madeira e fotos | Thomáz | 17/01 |
+| Artes dos posts 1, 2, 7 e 9 | Claude | Prontas em 23/12, aguardam aprovação |
+| Perfil renomeado, bio, link e destaques | Thomáz | 29/01 |
 
-## Antes de postar o primeiro
-- Perfil renomeado, avatar, bio, link e destaques prontos (semana 5).
-- Link do WhatsApp com mensagem pronta testado em outro celular.
-- Verificar disponibilidade de `@okataua` (ainda não verifiquei).
-- Nome fantasia confirmado pelo contador, para o nome do perfil e da ficha do Google ficarem iguais.
+**Regra:** filmar a etapa na hora em que ela acontece. Depois de pronta, não dá para refazer os posts 3 a 5.

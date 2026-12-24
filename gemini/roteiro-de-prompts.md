@@ -19,7 +19,6 @@ Se o Gemini aceitar importar um `DESIGN.md` inteiro, usar `gemini/DESIGN.md`. **
 2. `aplicacoes/capa-proposta.png`: a aroeira com o logo e as linhas de borda.
 3. `kit/google-capa.png`: composição horizontal.
 4. `Gemini_Generated_Image_77d6hd77d6hd77d6.jpeg` e `Gemini_Generated_Image_aljulvaljulvalju.jpeg`: imagens de origem já usadas e aprovadas.
-5. `aplicacoes/capa-quatia.png`: só para testar a linha Quatiá.
 
 **Não enviar** `logo/*.svg` como referência de estilo: o modelo tende a tentar redesenhar o logo. O logo entra depois, em arquivo (seção 5).
 
@@ -31,6 +30,8 @@ Se o Gemini aceitar importar um `DESIGN.md` inteiro, usar `gemini/DESIGN.md`. **
 - Imagem gerada com IA fica **declarada** (legenda e proposta), como manda a marca.
 
 ## 3. Prompts de teste
+> Escopo de 15/11/2026, guardado como registro do teste. P3, P4 e P5 são de educação e não valem para a marca desde 23/12/2026.
+
 Sempre começar com este prefixo, que reforça o estilo e tira o texto:
 
 > Use o estilo "Estilo personalizado" salvo. Sem nenhum texto, letra ou logotipo na imagem. Deixe espaço livre.

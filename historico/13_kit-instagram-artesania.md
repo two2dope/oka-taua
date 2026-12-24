@@ -1,3 +1,5 @@
+> **Histórico.** A Artesania foi absorvida pelo Oka Tauá em 23/12/2026. Não usar como referência vigente. Ver `../docs/adr/0001-marca-unica-absorve-artesania.md`.
+
 # Kit Instagram da Artesania
 
 Aprovado em 14/11/2026 (textos e peças). @ ainda não verificado. Conta **separada** do Oka Tauá, com o sistema do `..\monograma\design.md`. Tom: curto, declarativo, ponto final, sem exclamação, sem emoji (ver design.md). Limites de caracteres conferidos na escrita; confirmar no app.

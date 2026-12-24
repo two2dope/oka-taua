@@ -1,9 +1,9 @@
 """Aplicações impressas do Oka Tauá (mm, com sangria de 3 mm), texto em curvas.
 Uso: python tools/build_apps.py <fonts_dir> <out_dir>
-Saída: SVG + PNG (200 dpi) + PDF (RGB) de cartão, papel timbrado, capa de proposta e capa Quatiá.
+Saída: SVG + PNG (200 dpi) + PDF (RGB) de cartão, papel timbrado, e capa de proposta.
 Contatos reais em CONTATO (site ainda é placeholder até registrar o domínio).
 """
-import os, re, sys
+import os, sys
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -73,12 +73,6 @@ def logo(x, y, w, neg=False, lines=True):
         b += R(34, 128, 40, 6, g if neg else bars[0], None, 3) + R(78, 128, 70, 6, g if neg else bars[1], 0.6 if neg else 0.7, 3) + R(152, 128, 24, 6, g if neg else bars[2], 0.3 if neg else 0.55, 3)
     return '<g transform="translate(%s %s) scale(%s)">%s</g>' % (fmt(x - 30 * s), fmt(y), fmt(s), b)
 
-def quatia(x, y, w):
-    src = open(os.path.join(PRJ, 'logo', 'quatia-positivo.svg'), encoding='utf-8').read()
-    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', src.strip())
-    inner = re.sub(r'<title.*?</title>|<desc.*?</desc>', '', inner)
-    return '<g transform="translate(%s %s) scale(%s)">%s</g>' % (fmt(x - 26 * w / 360.0), fmt(y), fmt(w / 360.0), inner)
-
 def page(W, H, body):  # W,H = tamanho final; sangria adicionada
     tw, th = W + 2 * BL, H + 2 * BL
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %s %s" width="%smm" height="%smm">'
@@ -119,15 +113,6 @@ s += T(DM4, 'Mogi Guaçu, mês de 2027', 18, 193, 4.4, C['arg'])
 s += R(-BL, 262, W + 2 * BL, 1.2, C['palha']) + R(-BL, 265, W + 2 * BL, 1.2, C['palha'], 0.6) + R(-BL, 268, W + 2 * BL, 1.2, C['palha'], 0.3)
 s += T(DM4, '%s  ·  %s' % (c['site'], c['cidade']), 18, 282, 3.2, C['palha'])
 out['capa-proposta'] = page(W, H, s)
-
-# 4. Capa apostila Quatiá A4 (positivo sobre argila clara; uma cor terrosa por peça: barro nas faixas via logo)
-g = bg(W, H, C['arg']) + quatia(18, 22, 110)
-g += T(DM5, 'APOSTILA', 18, 140, 3.6, C['aro'], 1.6)
-g += T(FR, 'Título da apostila', 18, 162, 14, C['aro'])
-g += T(DM4, 'Série · volume · ano', 18, 176, 4.4, C['aro'])
-g += R(-BL, 262, W + 2 * BL, 1.2, C['mata']) + R(-BL, 265, W + 2 * BL, 1.2, C['barro'], 0.7) + R(-BL, 268, W + 2 * BL, 1.2, C['rio'], 0.55)
-g += T(DM4, 'Quatiá, por Oka Tauá  ·  %s' % c['site'], 18, 282, 3.2, C['aro'])
-out['capa-quatia'] = page(W, H, g)
 
 for k, v in out.items():
     sp = os.path.join(OUT, k + '.svg'); open(sp, 'w', encoding='utf-8').write(v)

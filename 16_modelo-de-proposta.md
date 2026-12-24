@@ -1,93 +1,92 @@
-# Modelo de proposta comercial do Oka Tauá
+# Modelo de proposta do Oka Tauá
 
-Versão 0.1, 15/11/2026. **Rascunho.** Valores, prazos e regras vêm de `15_catalogo-de-pacotes.md` (v0.3). Cláusulas de direitos e pagamento são ponto de partida: **revisar com quem entenda de contrato** antes do primeiro envio.
+Versão 1.0, 23/12/2026. **Rascunho.** Regras e horas vêm de `15`. Cláusulas de direitos, garantia e pagamento são ponto de partida: **revisar com quem entenda de contrato** antes do primeiro envio.
 
 ## Como usar
-1. Copiar este arquivo para `propostas/AAAA-MM-DD_cliente_pacote.md` (fora do git se tiver dado do cliente).
-2. Preencher tudo que está entre `[colchetes]`. Apagar os blocos de pacote que não se aplicam.
-3. Exportar em PDF com a capa `aplicacoes/capa-proposta` (título, cliente, mês) na primeira página e o `papel-timbrado` nas seguintes.
-4. Enviar o PDF por WhatsApp ou e-mail com 3 linhas de texto, não só o anexo.
-5. Anotar no funil (`15` seção 3): enviada em, resposta em.
+1. Copiar para `propostas/AAAA-MM-DD_cliente_projeto.md` (pasta fora do git).
+2. Preencher o que está entre `[colchetes]` e apagar os blocos que não se aplicam.
+3. Exportar em PDF com `aplicacoes/capa-proposta` na frente e `papel-timbrado` nas demais.
+4. Enviar com 3 linhas de texto, não só o anexo.
+5. Anotar no funil (`15` seção 7).
 
-Uma proposta cabe em **2 páginas** depois da capa. Se passar disso, o escopo está confuso.
+Cabe em **2 páginas** depois da capa. Se passar disso, o escopo está confuso.
 
 ---
 
 ## Capa
 - Título: `[Nome do projeto]`
-- Para: `[Nome do cliente ou da escola]`
-- Cidade e mês: `Mogi Guaçu, [mês] de 2027`
+- Para: `[Nome do cliente]`
+- `Mogi Guaçu, [mês] de 2027`
 
 ## 1. O que entendi
-Duas a quatro frases com as palavras do cliente. Mostra que ouvi antes de vender.
+> `[Cliente]` precisa de `[necessidade]`, para `[quem vai usar ou ver]`, até `[data]`. Hoje `[situação atual]`. O resultado esperado é `[resultado em uma frase]`.
 
-> `[Cliente]` precisa de `[necessidade]`, para `[quem vai usar]`, até `[data ou evento]`. Hoje `[situação atual]`. O resultado esperado é `[resultado em uma frase]`.
+## 2. A solução
+Uma frase que junta tudo: `[o que será criado e por que resolve]`.
 
-## 2. O que será entregue
-Bloco do pacote escolhido (copiar um e apagar os outros).
+Escolher os blocos necessários. Cada bloco é uma parte do mesmo projeto.
 
-### Pacote A. Material pedagógico sob medida (Quatiá)
-- Apostila ou caderno de atividades, **até 24 páginas**, com projeto gráfico, ilustrações e diagramação.
-- Briefing, estrutura, 1 proposta de capa e miolo, **2 rodadas de revisão**.
-- PDF para impressão e para tela, e arquivo editável.
-- **Conteúdo didático:** `[vem da escola | co-criado, conforme combinado abaixo]`.
-- **Não inclui:** redação de conteúdo além do combinado, impressão, revisão ortográfica profissional, páginas extras (sob consulta).
+### Objeto (marcenaria, impressão 3D ou os dois)
+- `[Peça]`, em `[madeira, material impresso, acabamento]`, medidas `[L × A × P]`, quantidade `[n]`.
+- Medição no local, desenho e **protótipo ou prévia para aprovação**.
+- `[Instalação inclusa | retirada no estúdio combinada | entrega]`.
+- Acompanha ficha de uso: `[peso máximo, limpeza, sol, umidade]`.
+- **Não inclui:** `[parte elétrica, obra, fixação em fachada]`.
 
-### Pacote B. Vídeo personalizado
-- Vídeo de **1 a 2 minutos**, com roteiro, imagens `[fornecidas pelo cliente | geradas com IA, declaradas]`, edição, trilha licenciada e legenda.
-- **2 rodadas de revisão**, arquivo final em 16:9 e vertical.
-- **Não inclui:** captação externa, locução profissional, direitos de música comercial, versões extras.
+### Dispositivo para oficina
+- `[Gabarito, calibre, berço]` para `[operação]`, em `[material]`, com `[bucha, inserto, parafuso]`.
+- Medição e **teste na bancada do cliente**, com ajuste.
+- Tolerância combinada: `[valor]`. Acompanha ficha de limites.
+- **Não serve para:** função estrutural, de segurança, pressão, calor alto ou parte energizada.
 
-### Pacote D. Piloto de jogo ou sistema escolar (Quatiá)
-- Demonstração funcional com **escopo reduzido e fechado**: `[uma turma, um conteúdo]`.
-- Instalação ou acesso, treinamento de 1 hora para a equipe, relatório curto de uso.
-- Piloto de **4 semanas**, depois de 2 de preparação.
-- **Não inclui:** suporte contínuo, integração com sistema da escola, customização depois do piloto.
-- `[Se houver desconto de piloto]` Desconto de R$ `[valor]` em troca de depoimento e autorização de uso do nome da escola. Se a escola contratar a versão completa, o desconto vira crédito.
-
-### Pacote C. Marca e identidade (se vendido)
-- Versão `[Essencial | Completa]`. Itens conforme `15` seção 2C.
-- **2 direções**, **2 rodadas** na direção escolhida, arquivos em SVG, PDF e PNG.
+### Marca e artes visuais
+- `[Nome, logo, paleta, tipografia, ilustração, papelaria]`.
+- **2 direções** e ajustes na escolhida. Arquivos em SVG, PDF e PNG.
 - Orientação sobre registro no INPI. **Não protocolo nem faço busca jurídica.** Taxas do INPI são do cliente.
 
-### Foto e tour 360° (se vendido)
-- Até 3 ambientes, com tratamento e publicação (Google, site do cliente).
+### Foto e vídeo
+- `[n]` fotos tratadas, ou vídeo de `[1 a 2 minutos]` com roteiro, edição, trilha licenciada e legenda.
+- Formatos: `[16:9, vertical, quadrado]`.
+- **Não inclui:** locução profissional e direitos de música comercial.
+
+### Campanha
+- Peças e textos para `[lançamento, data, evento]`, com calendário de publicação.
+- **Não inclui:** publicação diária, resposta a mensagens e verba de anúncio.
 
 ## 3. Prazo
 | Etapa | Quando |
 |---|---|
-| Aprovação da proposta e pagamento inicial | `[data]` |
-| `[Primeira entrega ou apresentação]` | `[data]` |
-| `[Entrega final]` | `[data]` |
+| Aprovação e pagamento inicial | `[data]` |
+| Protótipo ou prévia | `[data]` |
+| Aprovação do cliente | `[data]` |
+| Entrega final | `[data]` |
 
-O prazo conta **a partir da aprovação e da entrega do material combinado** (conteúdo, fotos, textos). Atraso do material desloca as datas na mesma medida.
-
-Prazos de referência: A, 3 semanas. B, 10 dias úteis depois do roteiro aprovado. C Essencial, 3 semanas; Completa, 5. D, 2 de preparação mais 4 de piloto.
+O prazo conta a partir da aprovação e do recebimento do material combinado. Atraso de um lado desloca as datas na mesma medida.
 
 ## 4. Investimento
 | Item | Valor |
 |---|---|
-| `[Pacote]` | R$ `[valor]` |
-| `[Desconto, se houver]` | − R$ `[valor]` |
+| Projeto completo, conforme a seção 2 | R$ `[valor]` |
 | **Total** | **R$ `[valor]`** |
 
-- Preço **fechado** para o escopo acima. Mudança de escopo vira aditivo, combinado antes de fazer.
-- **Pagamento:** 50% na aprovação, 50% na entrega. Em projeto longo, 3 parcelas: `[datas]`. Forma: `[Pix | transferência | boleto]`.
+- Preço **fechado** para este escopo. Mudança vira aditivo, combinado antes de fazer.
+- **Pagamento:** 50% na aprovação, 50% na entrega. Forma: `[Pix | transferência | boleto]`.
+- **2 rodadas de ajuste** inclusas. Extras a R$ `[valor]` por hora.
 - Nota fiscal em cada recebimento.
-- Revisão além das 2 do pacote: R$ `[valor da hora]` por hora, cobrada à parte.
-- Validade desta proposta: **15 dias**, até `[data]`.
+- Validade: **15 dias**, até `[data]`.
 
 ## 5. Como trabalho
-- **Uso de IA:** uso inteligência artificial como ferramenta (`[imagens | roteiro | texto | outro]`). Direção, seleção e revisão são humanas. Qualquer imagem gerada é identificada como tal quando o cliente pedir.
-- **Direitos:** depois do pagamento final, a obra entregue é do cliente para o uso combinado. Posso mostrar o trabalho no meu portfólio, salvo se você pedir sigilo por escrito aqui: `[ ] sigilo`.
-- **Arquivos finais:** entregues depois do pagamento final. Antes disso, só prévias com marca d'água.
-- **Fotos de crianças:** só com autorização escrita do responsável, que o cliente providencia. Sem ela, não uso a imagem.
-- **Materiais de terceiros:** o cliente garante ter direito de uso do que fornecer (textos, fotos, marcas).
+- **Exclusividade:** o projeto é criado para você. `[Não reproduzo a mesma peça para outro cliente | condição combinada]`.
+- **IA:** uso como ferramenta em `[etapa]` e aviso aqui. Direção, seleção e revisão são humanas.
+- **Direitos:** depois do pagamento final, a obra é sua para o uso combinado. O arquivo de fabricação 3D `[fica com o estúdio | está incluso]`.
+- **Portfólio:** posso mostrar o trabalho, salvo pedido de sigilo: `[ ] sigilo`.
+- **Garantia:** `[prazo]` contra defeito de fabricação. Não cobre uso fora da ficha.
+- **Materiais de terceiros:** você garante ter direito de uso do que fornecer.
 
 ## 6. Próximo passo
-Para aprovar, responda esta mensagem com **"Aprovado"** e o pagamento inicial de R$ `[valor]`. Começo em `[data]`.
+Para aprovar, responda com **"Aprovado"** e faça o pagamento inicial de R$ `[valor]`. Começo em `[data]`.
 
-Dúvidas: Thomáz Firmo · (19) 99607-0150 · okatauaestudio@gmail.com
+Thomáz Firmo · Oka Tauá Estúdio Criativo · (19) 99607-0150 · okatauaestudio@gmail.com
 
 **Aprovação do cliente**
 Nome: ______________________ Data: ____/____/2027
@@ -95,8 +94,8 @@ Nome: ______________________ Data: ____/____/2027
 ---
 
 ## Notas para mim (apagar antes de enviar)
-- Preço abaixo do piso do catálogo só com motivo anotado (piloto, depoimento). Piso = horas × R$ 83.
-- Conferir se o prazo cabe nas 50 horas do mês, somando os projetos em andamento.
-- Aprovar por mensagem **não** substitui contrato em projeto acima de `[R$ ____]`. Decidir o limite com quem revisar o contrato.
-- Depois de fechar: pedir depoimento na entrega, não semanas depois.
-- Carômetro (infoproduto) não usa este modelo: tem preço e canal próprios, a definir.
+- O contador confirmou que posso faturar cada atividade deste projeto? Se não, não enviar.
+- O valor respeita o mínimo de R$ 650 e a conta de `15` seção 2?
+- O prazo cabe nas 50 horas do mês e na fila de uma impressora só?
+- Peça impressa com função já passou por cupom ou protótipo?
+- Pedir depoimento e autorização de foto no dia da entrega.

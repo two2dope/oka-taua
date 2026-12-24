@@ -1,122 +1,99 @@
-# Kit de textos: Google Meu Negócio e Instagram
+# Kit de textos: Google e Instagram
 
-Rascunho para aprovação. Tom de voz: claro, direto, processo à mostra. Sem promessa de milagre, sem exclamação, sem emoji. IA citada com transparência. Limites de caracteres conferidos na hora da escrita; confirmar no painel de cada plataforma, que muda sem aviso.
+Versão 2.0, 23/12/2026. Rascunho para aprovação. Tom: claro, direto, processo à mostra. Sem promessa de milagre, sem exclamação, sem emoji. IA citada com transparência. Confirmar limites de caracteres no painel de cada plataforma.
 
-**Antes de publicar, resolver:** o WhatsApp está decidido ((19) 99607-0150), falta atualizar o CNPJ; resolver o nome fantasia no CNPJ e o endereço (ver seção 3).
-
----
+**Nada vai ao ar antes de 01/02/2027.** Resolver antes: nome fantasia e atividades com o contador, dados da seção 3.
 
 ## 1. Instagram
 
 ### Perfil
 | Campo | Texto | Observação |
 |---|---|---|
-| Nome (campo pesquisável) | `Oka Tauá | Estúdio criativo` | 27 caracteres. Limite 30 |
-| Usuário | Primeira opção `@okataua`. Reservas: `@okataua.estudio`, `@okatauaestudio` | Não verifiquei disponibilidade. Ver em instagram.com/<usuário> |
-| Categoria | Estúdio de design (ou "Serviços criativos", conforme a lista) | Escolher a que o app oferecer |
-| Foto de perfil | `ig-avatar.png` | Círculo aroeira, "oka" e gota |
-| Link | WhatsApp Business com mensagem pronta: `wa.me/55DDDNUMERO?text=Oi%2C%20quero%20um%20or%C3%A7amento` | Trocar pelo número definido |
-| Contato | E-mail do estúdio e botão de WhatsApp | |
+| Nome | `Oka Tauá \| Estúdio criativo` | 27 caracteres. Limite 30 |
+| Usuário | `@okataua`. Reservas: `@okataua.estudio`, `@okatauaestudio` | Disponibilidade não verificada |
+| Categoria | Estúdio de design, ou a mais próxima que o app oferecer | |
+| Foto | `kit/ig-avatar.png` | Símbolo sobre preto |
+| Link | WhatsApp com mensagem pronta | Testar em outro celular |
 
-### Bio (limite 150, o texto abaixo tem cerca de 125)
+### Bio (limite 150)
 ```
-Estúdio criativo em Mogi Guaçu
-Educação, imagem e cultura, sob medida
-Feito com IA e direção humana
-Orçamento no link
+Uma ideia, várias linguagens, um projeto só seu.
+Madeira, 3D, marca, foto e vídeo.
+Por Thomáz Firmo, em Mogi Guaçu.
 ```
 
-### Renomear o perfil antigo
-Decisão tomada: renomear o perfil @virtualpanoramicas, que mantém 127 seguidores e histórico, em vez de criar outro. Passos: trocar nome, usuário, foto, bio, link. Fixar um post de explicação ("Antes Virtual Panorâmicas. Agora Oka Tauá."). Arquivar (não apagar) os 10 posts antigos de 360°, que viram prova de capacidade, ou deixar só os melhores.
+### Um perfil só
+Renomear `@virtualpanoramicas`, que mantém seguidores e histórico. Arquivar os posts antigos, sem apagar. **Não criar perfil da Artesania nem da Quatiá.**
 
-### Destaques (5, capas em `ig-destaque-*.png`)
-1. **Oka**: educação (material pedagógico, oficinas, apostilas).
-2. **Tauá**: imagem e marca (identidade, design, vídeo).
-3. **Mutirão**: cultura e parceria (eventos, festivais, editais).
-4. **Quatiá**: infância e ensino.
-5. **Contato**: como pedir orçamento, prazo, formas de trabalhar.
+### Destaques (5)
+1. **Oka**: o que se constrói. Madeira, 3D, objeto, display.
+2. **Tauá**: o que se vê. Marca, artes, foto, vídeo.
+3. **Mutirão**: como trabalhamos, da conversa à entrega.
+4. **Projetos**: casos prontos.
+5. **Contato**: como pedir proposta.
 
-### Primeiros 9 posts (calendário de lançamento)
-Postar 1 a cada 2 dias. Os 4 primeiros já têm arte pronta (`ig-post-01` a `04`).
+Capas em `kit/ig-destaque-*.png`: em cada uma acende uma parte do símbolo. A de "Projetos" substitui a da Quatiá. Publicar o destaque só quando houver um projeto para mostrar.
 
-| # | Tipo | Conteúdo | Legenda (rascunho) |
-|---|---|---|---|
-| 1 | Arte | Apresentação do estúdio | "Antes Virtual Panorâmicas. Agora Oka Tauá. Estúdio criativo em Mogi Guaçu: educação, imagem e cultura, sob medida. Oka, casa. Tauá, argila, pigmento. Um lugar para fazer coisa com as mãos e com a cabeça." |
-| 2 | Arte | Os três caminhos | "Três caminhos. Oka: educação. Tauá: imagem e marca. Mutirão: cultura e parceria. Cada projeto cabe em um deles, ou nos três." |
-| 3 | Arte | A IA com direção humana | "A IA acelera. A direção é humana. A autoria é sua. Usamos IA como ferramenta de produção e dizemos quando usamos. Quem decide, revisa e assina é uma pessoa." |
-| 4 | Arte | Quatiá | "Quatiá é a linha de educação e infância do Oka Tauá. Apostilas, jogos e oficinas feitos sob medida. Primeiro rabisco, depois letra." |
-| 5 | Foto | Caso local antigo (com permissão) | "Trabalho com [cliente], [serviço]. Nome, foto e resultado, com autorização por escrito." |
-| 6 | Foto/vídeo | Bastidor: mão no trabalho | "Como nasce um material pedagógico. Do rascunho ao PDF." |
-| 7 | Carrossel | O que cabe no orçamento | "Como pedimos orçamento: 1) conte o que precisa; 2) respondemos com escopo, prazo e preço fechados; 3) você aprova antes de começar." |
-| 8 | Foto | Equipamento e processo (drone, 360°, câmera) | "Fotografia e tour 360° continuam. Agora dentro do estúdio." |
-| 9 | Texto | Pergunta ao público | "O que falta no material que a sua escola, produtora ou negócio usa hoje?" |
+### Hashtags
+No máximo 3 a 5, no fim: `#MogiGuaçu #EstúdioCriativo #SobMedida`.
 
-**Extras com foto (arte pronta):** `ig-post-extra-mutirao` e `ig-post-extra-taua`, para substituir ou somar aos posts 2 e 3 da semana 2. Legenda sugerida para o do Mutirão: "Mutirão vem do tupi: trabalho feito junto. É assim que fazemos cultura e parceria: cada um com a sua mão, uma obra só." Para o Tauá: "Tauá vem do tupi: argila, pigmento. É o que marca e dá cor. Aqui, imagem e marca." As fotos de fundo foram geradas com IA. Dizer isso na legenda ("imagem feita com IA") é coerente com a marca.
+Posts e legendas em `18_calendario-posts.md`.
 
-Hashtags: no máximo 3 a 5 por post, no fim: `#MogiGuaçu #EstúdioCriativo #MaterialPedagógico`. Evitar blocos de 30.
-
----
-
-## 2. Google Meu Negócio
+## 2. Google
 
 ### Ficha
 | Campo | Texto | Observação |
 |---|---|---|
-| Nome | `Oka Tauá Estúdio Criativo` | **Só vale se for o nome fantasia no CNPJ.** O Google exige o nome real usado no mundo. Se o fantasia for só "Oka Tauá", usar `Oka Tauá` |
-| Categoria principal | Serviço de design (ou "Designer gráfico", conforme a lista) | Hoje está "Agência de Marketing", errada |
-| Categorias secundárias | Produtor de vídeo; Serviço de fotografia; Serviço de ensino (se aparecer) | Até 9. Usar só as que o painel oferecer |
-| Endereço | **Ocultar** | Atendimento no local não existe. Marcar "Atendo clientes no local deles" e remover a exibição do endereço |
-| Área de atendimento | Mogi Guaçu, Mogi Mirim, Campinas, Vinhedo, Valinhos, Jundiaí, Itapira, Limeira, Piracicaba, São João da Boa Vista. Mais "online, todo o Brasil" | Cidades já listadas nas páginas antigas |
-| Horário | Segunda a sexta, 9h às 18h (ajustar à sua rotina real) | |
-| Telefone | WhatsApp Business definido | Hoje o CNPJ, Facebook e Google têm números diferentes |
-| Site | Por enquanto link do Instagram ou página de links. Site vem depois da primeira venda | |
-| Logo | `google-logo.png` | 720 x 720 |
-| Foto de capa | `google-capa.png` | 1080 x 608 |
+| Nome | `Oka Tauá Estúdio Criativo` | Só se for o nome fantasia registrado. Senão, usar o que estiver no CNPJ |
+| Categoria principal | Serviço de design, ou a mais próxima | Hoje está "Agência de Marketing" |
+| Secundárias | Produtor de vídeo, serviço de fotografia, marceneiro | Só as que o painel oferecer e o contador confirmar |
+| Endereço | **Ocultar** | Sem atendimento no local |
+| Área | Mogi Guaçu, Mogi Mirim, Itapira, Campinas e região | |
+| Horário | Segunda a sexta, 9h às 18h | Ajustar à rotina |
+| Telefone | (19) 99607-0150 | |
+| Logo e capa | `kit/google-logo.png`, `kit/google-capa.png` | Com o símbolo, 24/12/2026 |
 
-### Descrição (limite 750, o texto abaixo tem cerca de 560)
+### Descrição (limite 750)
 ```
-Oka Tauá é um estúdio criativo em Mogi Guaçu. Criamos material pedagógico, vídeos personalizados, identidade visual e marca, e protótipos de jogos e sistemas para escolas, sob medida, com preço e prazo fechados.
+Uma ideia, várias linguagens, um projeto só seu. Oka Tauá é o estúdio criativo de Thomáz Firmo, em Mogi Guaçu.
 
-Usamos inteligência artificial como ferramenta e dizemos quando usamos. A direção, a revisão e a autoria são humanas. Atendemos escolas, professores, produtores culturais, festivais, teatros e pequenos negócios em Mogi Guaçu e região, e remotamente em todo o Brasil.
+Criamos soluções sob medida que juntam objeto e imagem: display e peças em madeira e impressão 3D, identidade de marca, artes visuais, foto, tour 360°, vídeo e campanhas de lançamento. Cada projeto é exclusivo, com escopo, prazo e preço fechados antes de começar.
 
-Também fazemos fotografia, tour virtual 360° e imagens aéreas. Linha Quatiá para educação e infância.
+Atendemos comércios, restaurantes, hotéis e oficinas de Mogi Guaçu e região, no espaço do cliente. Usamos inteligência artificial como ferramenta e avisamos quando usamos. Direção, revisão e autoria são humanas.
 ```
 
-### Serviços (cadastrar cada um com descrição curta, sem preço por enquanto)
-1. **Material pedagógico sob medida**: apostilas, projetos e cursos com design e conteúdo.
-2. **Vídeo personalizado**: vídeos para festas, teatros e festivais.
-3. **Identidade visual e marca**: naming, identidade e orientação de propriedade intelectual.
-4. **Jogos e sistemas para escolas (piloto)**: demonstração funcional para uma escola.
-5. **Fotografia e tour 360°**: ensaio, tour virtual e imagens aéreas.
+### Serviços
+1. **Objetos e displays sob medida**: peças em madeira, impressão 3D ou os dois, para expor, sinalizar e compor o espaço.
+2. **Identidade de marca e artes visuais**: nome, logo, ilustração e aplicações.
+3. **Foto e tour 360°**: espaço, produto e ambiente.
+4. **Vídeo**: apresentação, lançamento e redes.
+5. **Campanhas de lançamento**: peças, textos e calendário, por projeto.
+6. **Dispositivos para oficinas**: gabaritos e peças de bancada, testados no local.
 
-### Perguntas e respostas (cadastrar 4)
-- **Atendem fora de Mogi Guaçu?** Sim. Região e remotamente, em todo o Brasil.
-- **Como funciona o orçamento?** Você conta o que precisa. Respondemos com escopo, prazo e preço fechados, antes de começar.
-- **Vocês usam inteligência artificial?** Usamos como ferramenta de produção e avisamos. Direção, revisão e autoria são humanas.
-- **Quem fica com os direitos do material?** Definido em contrato, por projeto. Você sabe o que é seu, o que é licença e o que pode reaproveitar.
+### Perguntas e respostas
+- **Como funciona?** Uma conversa gratuita de 30 minutos. Depois você recebe escopo, prazo e preço fechados, antes de começar.
+- **Dá para pedir só uma parte?** Sim. Pode ser só a peça, só a foto ou o projeto inteiro.
+- **Vocês fazem móveis planejados?** Não. Fazemos peças autorais, displays e mobiliário pontual.
+- **Imprimem um arquivo que eu já tenho?** Não trabalhamos com impressão avulsa. Criamos a peça para o seu uso.
+- **Usam inteligência artificial?** Como ferramenta, e avisamos. Direção, revisão e autoria são humanas.
 
-### Postagens da ficha (3 primeiras)
-1. **Novidade**: "Antes Virtual Panorâmicas, agora Oka Tauá. Estúdio criativo em Mogi Guaçu." (arte `ig-post-01`)
-2. **Oferta**: "Material pedagógico sob medida: apostila, projeto ou curso, com prazo e preço fechados." Botão "Ligar" ou "Saiba mais".
-3. **Novidade**: "Linha Quatiá: educação e infância." (arte `ig-post-03`)
+### Postagens da ficha
+1. "Antes Virtual Panorâmicas, agora Oka Tauá. Uma ideia, várias linguagens, um projeto só seu."
+2. "Display de balcão em madeira e impressão 3D, feito para o seu produto." Com foto da vitrine.
 
 ### Avaliações
-Sem avaliações visíveis hoje. Antes do relançamento, pedir a **5 a 10 clientes antigos** uma avaliação curta no Google. Mensagem pronta:
-> Oi, [nome]. O meu estúdio mudou de nome e está sendo relançado como Oka Tauá. Se o trabalho que fizemos juntos foi bom pra você, uma avaliação de duas linhas no Google me ajuda muito. Posso te mandar o link?
+Pedir a 5 a 10 clientes antigos **antes** de renomear a ficha:
+> Oi, [nome]. Meu estúdio está mudando de nome e vai se chamar Oka Tauá. Se o trabalho que fizemos juntos foi bom para você, uma avaliação de duas linhas no Google me ajuda muito. Posso te mandar o link?
 
-### Atenção: selo Street View Trusted
-Confirmar, antes de trocar o nome, se a mudança afeta o perfil de fotógrafo Street View Trusted. Manter esse perfil pode exigir o nome antigo. Testar com cuidado e guardar o link atual.
+### Selo Street View Trusted
+Confirmar, antes de trocar o nome, se a mudança afeta o selo. Guardar o link atual.
 
----
-
-## 3. Dados cadastrais a unificar (CNPJ, Google, Instagram, Facebook)
-
+## 3. Dados a unificar
 | Dado | Hoje | Decisão |
 |---|---|---|
-| Nome | Virtual Panorâmicas | Oka Tauá (estúdio criativo) |
-| Endereço | CNPJ nº 57 x Google nº 53, Sl 02 | Endereço residencial atual, informado na sessão. Ocultar na ficha Google |
-| Telefone | CNPJ (19) 3861-3573, FB/Google (19) 99607-0150 | **Decidido: (19) 99607-0150** como WhatsApp único (14/11/2026). Atualizar o CNPJ |
-| E-mail | contato@virtualpanoramicas.com.br | **Decidido: okatauaestudio@gmail.com** por ora. E-mail do domínio `okataua.com.br` depois de registrar |
-| Categoria | FB "Fotógrafo", Google "Agência de Marketing" | Serviço de design |
+| Nome | Virtual Panorâmicas | Oka Tauá Estúdio Criativo, se o contador confirmar |
+| Endereço | Diferente entre CNPJ e Google | Residencial atual, oculto na ficha |
+| Telefone | Diferente entre CNPJ e redes | (19) 99607-0150 |
+| E-mail | contato@virtualpanoramicas.com.br | okatauaestudio@gmail.com, até ter o domínio |
 
-Ordem sugerida: 1) contador atualiza CNAEs e nome fantasia; 2) reservar domínio e e-mail; 3) Google; 4) Instagram; 5) Facebook (arquivar com aviso).
+Ordem: contador, domínio, avaliações, Google, Instagram, Facebook (arquivar com aviso).

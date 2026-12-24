@@ -32,13 +32,12 @@ Os valores CMYK abaixo são **conversão matemática simples** a partir do hex. 
 | `cartao-verso` | 90 x 50 mm | Argila Clara, texto em Aroeira, 3 linhas de borda a borda |
 | `papel-timbrado` | A4 | Logo positivo no topo, contato e linhas no rodapé |
 | `capa-proposta` | A4 | Aroeira chapada, campos de título, cliente e data |
-| `capa-quatia` | A4 | Quatiá positivo sobre Argila Clara, faixas Mata, Barro e Rio |
 
 Cada peça tem SVG (editável, texto em curvas), PDF (RGB) e PNG (200 dpi, só conferência).
 
 ## Pendente antes de imprimir
 - Contatos definidos em 14/11/2026: WhatsApp (19) 99607-0150 e e-mail okatauaestudio@gmail.com (confirmado em 14/11/2026, Gmail é `.com`). O **site `okataua.com.br` segue como placeholder** até o domínio ser registrado. Para mudar, editar `CONTATO` em `tools/build_apps.py` e gerar de novo.
 - Cargo no cartão ("Direção criativa") é sugestão. Confirmar.
-- Texto da capa de proposta e da apostila é de exemplo. Para uso real, editar no Affinity/Inkscape/Illustrator a partir do SVG, ou parametrizar o script.
+- Texto da capa de proposta é de exemplo. Para uso real, editar no Affinity/Inkscape/Illustrator a partir do SVG, ou parametrizar o script.
 - Tamanho de texto do cartão: contato em 2,9 mm de corpo (cerca de 8 pt). Não reduzir.
 - Prova impressa e escolha de papel.

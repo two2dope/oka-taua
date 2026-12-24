@@ -2,6 +2,18 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v2.0-rascunho] 2026-12-23: marca única do maker criativo
+- Novo escopo decidido com o Thomáz: marcenaria, 3D, design, artes, foto, vídeo e marketing em uma marca só. Educação fora, Artesania absorvida. Frase: "Uma ideia, várias linguagens, um projeto só seu."
+- Novos: `CONTEXT.md` (glossário) e `docs/adr/0001-marca-unica-absorve-artesania.md`. Revisão 3 em `01`.
+- Reescritos: `09`, `14`, `15`, `16`, `17`, `18`, `19`. Atualizados: `05` e `README`.
+- `12` e `13` foram para `historico/`.
+- Anúncio passa de 04/01 para 01/02/2027. Meta cheia em março.
+- Corrigido: as notas diziam que o CNPJ não é MEI. O contador trata como MEI.
+- Artes refeitas: posts 1 e 2, destaques, extras e quadro de vídeo. Novas: destaque "Projetos", carrossel `ig-post-07-1` a `4` e `ig-post-09`. Logo e impressos não mudaram.
+- **24/12:** símbolo construído (O, K e A no círculo) e palavra "oka" aprovados, em `logo/oka-simbolo-*` e `logo/oka-palavra-*`. Kit refeito em preto, com avatar, capa do Google, destaques, posts 1, 2, 7 e 9 e extras. O logo escrito v1 não mudou. O kit em aroeira ficou em `historico/kit-aroeira/`. Papelaria ainda não mudou.
+- Artes da Quatiá foram para `quatia/artes/`. O antigo `ig-post-04` virou `ig-post-extra-ia`.
+- `tools/build_previa.py` gera a prévia `10`. `gemini/DESIGN.md` e `diretrizes.txt` no novo escopo.
+
 ## [v1.31] 2026-11-17: logo Quatiá em uma cor e tamanho mínimo
 - `tools/build_logo.py` gera `logo/quatia-mono-aroeira.svg` e `logo/quatia-mono-branco.svg`. Teste em 360, 180, 120, 90 e 60 px de largura: legível com descritor até 120 px (32 mm), só a palavra até 60 px (16 mm). Regras em `05`.
 

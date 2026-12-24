@@ -1,146 +1,93 @@
 # Roteiro de abordagem
 
-Versão 0.1, 15/11/2026. Para a prospecção ativa que começa em 04/01/2027. Tom: curto, direto, sem promessa de milagre, sem exclamação, sem emoji (`09`). Oferta inicial: pacotes **A** (material pedagógico), **B** (vídeo) e **D** (piloto escolar), conforme `15`. Estas mensagens são textos de partida: **testar com 5 pessoas e ajustar** antes de mandar 30.
+Versão 1.0, 23/12/2026. Contatos a partir de 11/01/2027, antes do anúncio público. Tom: curto, direto, sem promessa, sem exclamação, sem emoji.
 
 ## Princípios
-1. **Pergunta antes de oferta.** A primeira mensagem abre conversa, não vende pacote.
-2. **Um pedido por mensagem.** Pedir só "posso te mandar um exemplo?" ou "10 minutos esta semana?".
-3. **Específico vale mais que genérico.** Citar o nome da escola, o evento ou o trabalho do contato. Mensagem igual para 30 pessoas sai igual a spam.
-4. **Prova antes de preço.** Mandar exemplo (apostila, vídeo, antes e depois). O preço vem na proposta (`16`), não na primeira conversa.
-5. **Registrar tudo.** Cada contato entra na planilha da seção 7. Sem registro não há funil.
-6. **Não insistir.** Máximo de 3 toques por contato. Quem não responde ou diz não, sai da lista.
+1. **Problema antes de oferta.** A conversa começa pelo espaço ou pela bancada do cliente, nunca pela lista do que o estúdio faz.
+2. **Um pedido por mensagem.** Pedir só 30 minutos ou só licença para mandar um exemplo.
+3. **Específico.** Citar o lugar, o trabalho antigo ou algo visto no balcão.
+4. **Amostra na mão.** Vale mais que portfólio na tela.
+5. **Perguntar pelo passado.** "O que aconteceu da última vez?" vale mais que "você compraria?".
+6. **Máximo de 3 toques.** Quem não responde ou diz não, sai da lista.
 
-## Quem abordar primeiro (20 a 30 contatos)
-| Prioridade | Segmento | Pacote | Por quê |
+## Quem abordar em janeiro
+| Ordem | Grupo | Quantos | Amostra |
 |---|---|---|---|
-| 1 | **Antigos clientes** do 360° e da fotografia | B, A | Já te conhecem. A conversa é a mais fácil |
-| 2 | **Escolas** particulares e de idiomas, cursos livres, professores autônomos | A, D | Público principal de `01` |
-| 3 | **Produtores culturais**, teatros, festivais | B | Vídeo e material de divulgação |
-| 4 | **Buffets, festas infantis** | B, A | Vídeo e material para as crianças |
-| 5 | Pequenas indústrias e lojistas | C, foto/360° | Só se sobrar tempo: sem portfólio de marca (`15`) |
+| 1 | Antigos clientes do 360°: bares, restaurantes, hotéis | 10 | Display de balcão |
+| 2 | Oficinas de prioridade A | 8 | Jig de tupia, depois de impresso e testado |
 
-Fonte da lista: clientes antigos, indicações, Instagram local, Google Maps, Sebrae e prefeitura (editais, feiras).
+São 18 conversas em 4 semanas, em 2 meios períodos por semana, ou 2 a 3 visitas por saída.
 
-## Cuidados antes de mandar
-- **Só para quem tem relação ou contato comercial público.** Mandar mensagem em massa, com lista comprada ou números colhidos sem contexto, pode ser tratado como spam e levar ao bloqueio da conta de WhatsApp. Escrever uma a uma.
-- **Nunca envie material de cliente** sem autorização escrita.
-- **Escola é decisão de direção ou coordenação.** Pedir o contato certo é uma abordagem válida.
-- **Dado do contato:** guardar só o necessário (nome, cargo, canal, data). Se pedirem para apagar, apagar. Confirmar com quem revisar o contrato como tratar isso formalmente.
+Oficinas de prioridade A: Casa Nova, Ferri, Novo Estilo, JS Ambientes, MR2, ACarlos, Mascote e Mil Maq. Endereços, hipóteses e primeira pergunta de cada uma em `..\oka-estudio\alvos-25-e-roteiro-entrevista.md`. Confirmar se já voltaram do recesso.
 
-## 1. WhatsApp (canal principal)
+## Cuidados
+- Mensagem só para quem tem relação ou número comercial público. Uma a uma, nunca em massa.
+- Não fotografar espaço, processo ou peça sem permissão.
+- Não mostrar trabalho de cliente sem autorização escrita.
+- Guardar só nome, cargo, canal e data. Se pedirem para apagar, apagar.
 
-### 1a. Antigo cliente
+## 1. Antigo cliente (WhatsApp)
 ```
-Oi [nome], tudo bem? Aqui é o Thomáz, da Virtual Panorâmicas. Fiz o [tour 360° | trabalho] do [local] em [ano].
+Oi [nome], tudo bem? Aqui é o Thomáz, que fez o tour 360° do [local] em [ano].
 
-Mudei o estúdio e agora chamo Oka Tauá. Passei a fazer material pedagógico e vídeo, além do que já fazia.
+Meu estúdio agora se chama Oka Tauá. Além de foto e vídeo, faço objeto e display sob medida, em madeira e impressão 3D.
 
-Se tiver alguma coisa em vista este ano, posso te mandar um exemplo de como ficaria?
+Posso passar aí 30 minutos esta semana? Quero te mostrar uma peça e entender o que o espaço está precisando.
 ```
 
-### 1b. Escola ou professor
+## 2. Comércio novo (visita ou indicação)
 ```
-Oi [nome], tudo bem? Sou o Thomáz, do Oka Tauá, estúdio criativo aqui de Mogi Guaçu. Vi que a [escola] trabalha com [turma ou projeto].
+Oi [nome], sou o Thomáz, do Oka Tauá, estúdio criativo aqui de Mogi Guaçu. [Quem indicou | o que vi no espaço].
 
-Eu faço apostilas e cadernos de atividade sob medida, com projeto gráfico e ilustração, e jogos pedagógicos para teste. Posso te mandar um exemplo de uma apostila minha e conversar 10 minutos sobre o que vocês usam hoje?
-```
-
-### 1c. Produtor cultural, teatro, festival
-```
-Oi [nome], tudo bem? Sou o Thomáz, do Oka Tauá, estúdio criativo de Mogi Guaçu. Conheci o [evento/espaço] por [onde viu].
-
-Eu faço vídeo curto de 1 a 2 minutos, com roteiro e edição, para divulgação e para edital. Posso te mandar um exemplo e entender o que vocês precisam para [próximo evento]?
+Crio peças e imagens sob medida para comércio: display, objeto, marca, foto e vídeo, cada projeto exclusivo. Posso te mostrar um exemplo de 10 minutos?
 ```
 
-### 1d. Buffet e festa infantil
-```
-Oi [nome], tudo bem? Sou o Thomáz, do Oka Tauá, aqui de Mogi Guaçu. Vi o trabalho do [buffet] no Instagram.
+## 3. Oficina
+**Presencial, 30 segundos:**
+> "Sou o Thomáz, do Oka Tauá, aqui de Mogi Guaçu. Projeto e faço gabarito e dispositivo de bancada sob medida, e testo na oficina do cliente. Não vim vender hoje: quero entender onde vocês perdem tempo com gabarito improvisado. Posso te fazer 5 perguntas rápidas?"
 
-Faço vídeo personalizado para apresentar o espaço e material impresso para as crianças. Posso te mandar um exemplo?
+**WhatsApp, só para número comercial público:**
 ```
-
-### Se a pessoa responder "pode"
-```
-Segue o exemplo: [link ou arquivo]. É um [apostila de 24 páginas | vídeo de 1 minuto] que fiz. Para te dar um número de verdade, preciso entender [duas perguntas: o que, para quem, para quando].
-
-Posso te ligar [dia] às [hora]? Se preferir, respondo por aqui.
+Olá, sou o Thomáz, do Oka Tauá, de Mogi Guaçu. Faço gabaritos e dispositivos de bancada sob medida, testados na oficina do cliente. Posso passar aí 10 minutos esta semana para entender onde vocês perdem tempo com gabarito improvisado? Sem compromisso.
 ```
 
-## 2. E-mail (escolas, produtoras, quem exige canal formal)
-**Assunto:** `Material pedagógico sob medida para a [escola]` ou `Vídeo para o [evento]`
-```
-Olá [nome],
+As perguntas de descoberta, a ficha e a nota do contato (0 a 10) estão no roteiro de `..\oka-estudio`. Dois ajustes nele:
+- Apresentar-se como **Oka Tauá**.
+- Trocar a faixa de R$ 500 a 1.500 por **R$ 650 a 1.500**, por causa do mínimo.
 
-Sou Thomáz Firmo, do Oka Tauá, estúdio criativo de Mogi Guaçu. Escrevo porque [motivo específico: vi X, indicação de Y, trabalho com Z].
+**Dizer em voz alta o que não faz:** peça estrutural, de segurança, sob pressão, calor alto, energizada, de contato com alimento ou uso médico.
 
-Faço [pacote em uma frase]. Anexo um exemplo, em PDF.
+## 4. A conversa de 30 minutos no comércio
+1. O que neste espaço você já quis mudar e não mudou?
+2. Da última vez que precisou de [display, placa, foto], como resolveu? O que não ficou bom?
+3. O que você mais quer que o cliente veja ou compre?
+4. Tem data ou evento chegando?
+5. Quem decide, e existe um valor separado para isso?
 
-Se fizer sentido, posso conversar 10 minutos esta semana para entender [necessidade], sem compromisso.
+Fechar sempre com data: "Mando a proposta até [dia]. Te ligo na [dia] para ver o que achou."
 
-Obrigado,
-Thomáz Firmo
-(19) 99607-0150 · okatauaestudio@gmail.com
-```
-Anexo: 1 PDF de até 2 MB. Sem imagens pesadas no corpo.
-
-## 3. Visita
-Só para quem já respondeu ou conhece. Levar:
-- **Cartão** (`aplicacoes/cartao-frente` e `verso`).
-- **Um exemplar impresso** de apostila ou capa.
-- **Uma página** de portfólio (A, B, D, 360°).
-- **Proposta em branco** no celular ou impressa (`16`).
-
-Roteiro de 15 minutos: 3 de apresentação, 8 de perguntas (o que usam, o que falta, prazo, quem decide, orçamento aproximado), 4 de próximo passo (data para a proposta).
-
-## 4. Primeira conversa: 5 perguntas
-1. O que vocês usam hoje, e o que está faltando?
-2. Para quem é, quantos e quando precisa estar pronto?
-3. Quem aprova? Mais alguém precisa ver?
-4. Já tem conteúdo (texto, fotos, marca) ou parte do zero?
-5. Existe um valor reservado para isso?
-
-Depois da conversa: mandar a proposta em até **2 dias úteis**, com escopo, prazo e preço fechados.
-
-## 5. Acompanhamento (máximo 3 toques)
+## 5. Acompanhamento
 | Toque | Quando | Mensagem |
 |---|---|---|
-| 1 | 3 a 4 dias depois, sem resposta | "Oi [nome], só conferindo se viu minha mensagem. Se não for o momento, sem problema." |
-| 2 | 7 dias depois do toque 1 | Algo útil: um exemplo novo, ou uma pergunta sobre o projeto que ele citou |
-| 3 | 14 dias depois | "Vou parar de te incomodar. Se mudar o cenário, estou por aqui. Obrigado pela atenção." |
-| Pós-proposta | 3 dias depois de enviar | "Conseguiu ver a proposta? Posso esclarecer algum ponto?" |
+| 1 | 3 a 4 dias | "Oi [nome], conferindo se viu minha mensagem. Se não for o momento, sem problema." |
+| 2 | 7 dias depois | Algo útil: um esboço ou uma pergunta sobre o que ele contou |
+| 3 | 14 dias depois | "Vou parar por aqui. Se o cenário mudar, estou à disposição. Obrigado pela atenção." |
+| Pós-proposta | 3 dias | "Conseguiu ver a proposta? Posso esclarecer algum ponto?" |
 
-Depois do toque 3: **parar.** Marcar "sem retorno" e tentar de novo só daqui a 3 meses, com novidade real.
-
-## 6. Objeções comuns
-| Objeção | Resposta de partida |
+## 6. Objeções
+| Objeção | Resposta |
 |---|---|
-| "Está caro" | Perguntar o que ficou fora do orçamento dele. Se couber, reduzir escopo (menos páginas, só versão vertical), nunca baixar a hora sem tirar item. Ver `15` seção 1 |
-| "Já tenho quem faça" | "Entendo. Posso guardar seu contato para quando precisar de uma segunda opinião ou de um projeto extra?" |
-| "Vocês usam IA?" | "Uso como ferramenta, e aviso na proposta. Direção, revisão e entrega são minhas. Posso te mostrar o que foi feito com IA no exemplo." |
-| "Vou pensar" | "Combinado. Quer que eu te chame na sexta, ou prefere me avisar?" |
-| "Preciso de licitação" | Perguntar o valor limite da dispensa e o processo. Isso é assunto de contador (`17`, pergunta 11) |
-| "Qual o preço?" | "Depende do escopo. Costuma ficar entre [faixa do catálogo]. Com 10 minutos eu fecho um número certo." (confirmar a faixa depois dos orçamentos locais) |
+| "Você faz de tudo?" | "Faço o projeto inteiro. No seu caso, eu começaria por [um problema visto no local]." |
+| "Está caro" | "Comparado a quê?" Se precisar, reduzir o escopo. Nunca baixar a hora sem tirar item |
+| "Impressão 3D é frágil" | "Para estrutura, é mesmo, e não vendo para isso. Para este uso, você testa a amostra e me diz." |
+| "Já tenho quem faça" | "Ótimo. O que ele não resolve para você hoje?" |
+| "Qual o preço?" | "Os projetos começam em R$ 650. Com 30 minutos de conversa eu fecho um número." |
+| "Faz cozinha planejada?" | "Não faço planejado. Posso indicar uma marcenaria daqui." |
+| "Usa IA?" | "Como ferramenta, e aviso na proposta. Direção e revisão são minhas." |
 
 ## 7. Registro
-Uma linha por contato. Planilha simples (Google Sheets ou arquivo local, sem dado sensível no git).
+Oficinas em `..\oka-estudio\tracker-25-alvos.csv`. Antigos clientes em planilha local, fora do git, com: data, nome, local, problema, próximo passo, data do próximo passo.
 
-| Data | Nome | Organização | Segmento | Canal | Pacote | Estágio | Próximo passo | Data próx. | Obs. |
-|---|---|---|---|---|---|---|---|---|---|
-| | | | | | | abordado, conversa, proposta, fechado, perdido | | | |
+**Revisão toda sexta:** contatos, conversas, propostas, fechamentos. Ajustar a mensagem que menos rendeu.
 
-Medir por semana (`15` seção 3): contatos abordados, conversas abertas, propostas enviadas, fechamentos. Depois de 4 semanas, preencher as taxas reais e **ajustar mensagem ou lista**, não o desânimo.
-
-## 8. Primeiros 5 dias
-| Dia | Ação |
-|---|---|
-| Seg 04/01 | Anúncio fixado. Mensagem de lançamento para antigos clientes (1a). 5 contatos |
-| Ter 05/01 | 5 escolas ou professores (1b) |
-| Qua 06/01 | 5 produtores culturais (1c) |
-| Qui 07/01 | Primeiros acompanhamentos. 5 buffets ou festas (1d) |
-| Sex 08/01 | Revisar respostas, ajustar a mensagem que menos rendeu, mandar propostas pendentes |
-
-## O que falta resolver
-- Exemplar de apostila, vídeo e página de portfólio prontos para anexar: [Você], até 28/12.
-- Faixa de preço para a objeção "qual o preço": só depois dos orçamentos locais da semana 23/11.
-- Link do WhatsApp com mensagem pronta testado.
-- Lista de 20 a 30 contatos (checklist semana 7).
+**Decisão sobre oficinas:** depois das 8 visitas e, no limite, em 28/02/2027. Critério em `01`, Revisão 3.

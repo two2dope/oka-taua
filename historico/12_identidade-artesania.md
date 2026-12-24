@@ -1,3 +1,5 @@
+> **Histórico.** A Artesania foi absorvida pelo Oka Tauá em 23/12/2026. Não usar como referência vigente. Ver `../docs/adr/0001-marca-unica-absorve-artesania.md`.
+
 # Artesania: linha de marcenaria de Thomáz Firmo
 
 Versão 0.3, 14/11/2026. Tagline e vetorização aprovadas. A Artesania usa o sistema **independente** `..\monograma\design.md` (brutalismo orgânico). Não mistura com o sistema do Oka Tauá (ver `05_memory-card-marca.md`).

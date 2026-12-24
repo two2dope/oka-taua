@@ -9,12 +9,17 @@ Fonte reproduzível dos arquivos de marca. Texto sempre convertido em curvas (fo
 ## Ordem
 ```bash
 python tools/build_logo.py  fonts_dl  logo        # 9 SVGs do logo
-python tools/build_kit.py   fonts_dl  kit         # peças do kit sem foto (SVG)
-python tools/build_kit2.py  fonts_dl  ov          # overlays de texto para as peças com foto
+python tools/build_kit.py   fonts_dl  kit         # peças do kit sem foto (SVG e PNG)
+python tools/simbolo/svgs.py logo                 # símbolo e palavra construída, 15 SVGs
+python tools/build_kit2.py  fonts_dl  ov          # painéis dos dois posts extras com foto
 python tools/compose.py     ov        .           # compõe as fotos Gemini + overlays em kit/
-python tools/build_apps.py  fonts_dl  aplicacoes  # cartão, timbrado, capas (editar CONTATO no script)
+python tools/build_apps.py  fonts_dl  aplicacoes  # cartão, timbrado, capa de proposta (editar CONTATO no script)
+python tools/build_previa.py                      # 10_kit-previa.html, com as miniaturas do kit
 ```
 Os argumentos podem variar por script; ler o cabeçalho de cada um. Para PNG dos SVGs, `build_kit.py` usa PyMuPDF.
+
+## Símbolo construído
+As formas aprovadas estão em `tools/simbolo/formas_mono.json` e `formas_palavra.json`; `build_kit.py` e `build_kit2.py` leem dali. Só para **redesenhar** a geometria: dentro de `tools/simbolo/`, rodar `glifos.py` e depois `vetor.py mono` e `vetor.py palavra` (este pede `build123d`).
 
 ## Imagens de IA com logo
 ```bash

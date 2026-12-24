@@ -17,7 +17,7 @@ PRJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(OUT, exist_ok=True)
 ARO, MATA, BARRO, RIO = '#734959', '#838973', '#A66151', '#7BA1A6'
 POST_TITULO = ['Imagem e marca,', 'sob medida.']
-VIDEO_LINHA = 'Educação, imagem e cultura, sob medida.'
+VIDEO_LINHA = 'Uma ideia, várias linguagens, um projeto só seu.'
 
 
 def fmt(v):
