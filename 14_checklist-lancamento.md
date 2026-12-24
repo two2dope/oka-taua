@@ -16,6 +16,9 @@ Contador define o que pode ser faturado → projeto pago. Vitrine pronta → vis
 - [x] **[T]** Aprovar ou corrigir os textos.
 - [x] **[C]** Artes que citam educação ou Quatiá, feitas em 23/12.
 - [x] **[C]** Símbolo aprovado em 24/12 e aplicado no kit.
+- [x] **[C]** Papelaria refeita com o símbolo.
+- [x] **[T]** Papelaria aprovada em 24/12.
+- [ ] **[T]** Pedir prova à gráfica antes de imprimir o cartão.
 - [ ] **[T]** Pesquisar marca parecida no INPI antes de gravar o símbolo em peça.
 - [ ] **[T]** Imprimir um cupom do símbolo em 3D, com 30 mm, e conferir os vãos.
 - [x] **[T]** Artes aprovadas em 24/12, ver `10_kit-previa.html`.

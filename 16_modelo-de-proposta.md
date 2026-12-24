@@ -5,7 +5,11 @@ Versão 1.0, 23/12/2026. **Rascunho.** Regras e horas vêm de `15`. Cláusulas d
 ## Como usar
 1. Copiar para `propostas/AAAA-MM-DD_cliente_projeto.md` (pasta fora do git).
 2. Preencher o que está entre `[colchetes]` e apagar os blocos que não se aplicam.
-3. Exportar em PDF com `aplicacoes/capa-proposta` na frente e `papel-timbrado` nas demais.
+3. Gerar a capa preenchida e o timbrado, em A4 sem sangria:
+   ```bash
+   .venv/Scripts/python tools/build_apps.py fonts_dl propostas/nome-do-cliente "Título do projeto" "Nome do cliente" "janeiro de 2027"
+   ```
+   O título cabe em até 3 linhas. Capa na frente, `papel-timbrado` nas demais.
 4. Enviar com 3 linhas de texto, não só o anexo.
 5. Anotar no funil (`15` seção 7).
 
@@ -15,7 +19,7 @@ Cabe em **2 páginas** depois da capa. Se passar disso, o escopo está confuso.
 
 ## Capa
 - Título: `[Nome do projeto]`
-- Para: `[Nome do cliente]`
+- `Para [Nome do cliente]`
 - `Mogi Guaçu, [mês] de 2027`
 
 ## 1. O que entendi

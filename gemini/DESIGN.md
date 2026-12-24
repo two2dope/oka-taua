@@ -55,12 +55,12 @@ Estúdio criativo de Mogi Guaçu, em três pilares: **Oka** (o que se constrói:
 Marca única, sem linhas. Frase: "Uma ideia, várias linguagens, um projeto só seu." O monograma TF é a assinatura das peças físicas e **não entra nas imagens**.
 
 ## Cores
-O **Preto** (#1E1F22) é o fundo principal e a cor de texto no claro. Palha, Rio e Barro têm papel fixo no símbolo. A **Aroeira** é coadjuvante: logo escrito no papel e detalhe, nunca fundo cheio ao lado do preto.
+O **Preto** (#1E1F22) é o fundo principal e a cor de texto no claro. Palha, Rio e Barro têm papel fixo no símbolo. A **Aroeira** é coadjuvante: detalhe e logo escrito v1 em positivo, nunca fundo cheio ao lado do preto.
 
 | Nome | Hex | Uso |
 |---|---|---|
 | Preto | #1E1F22 | Fundo principal, texto no claro |
-| Aroeira | #734959 | Logo escrito no papel, detalhe |
+| Aroeira | #734959 | Detalhe, logo escrito v1 em positivo |
 | Rio | #7BA1A6 | Célula do símbolo |
 | Palha | #D9BD8B | Rasgo do símbolo e rótulo sobre preto |
 | Ocre | #BF8E63 | A gota sobre o "a" |

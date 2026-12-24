@@ -13,7 +13,7 @@ python tools/build_kit.py   fonts_dl  kit         # peças do kit sem foto (SVG 
 python tools/simbolo/svgs.py logo                 # símbolo e palavra construída, 15 SVGs
 python tools/build_kit2.py  fonts_dl  ov          # painéis dos dois posts extras com foto
 python tools/compose.py     ov        .           # compõe as fotos Gemini + overlays em kit/
-python tools/build_apps.py  fonts_dl  aplicacoes  # cartão, timbrado, capa de proposta (editar CONTATO no script)
+python tools/build_apps.py  fonts_dl  aplicacoes  # cartão, timbrado, capa de proposta (editar CONTATO no script; preencher por cliente: ver 16)
 python tools/build_previa.py                      # 10_kit-previa.html, com as miniaturas do kit
 ```
 Os argumentos podem variar por script; ler o cabeçalho de cada um. Para PNG dos SVGs, `build_kit.py` usa PyMuPDF.

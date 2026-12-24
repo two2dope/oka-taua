@@ -8,6 +8,7 @@ Os valores CMYK abaixo são **conversão matemática simples** a partir do hex. 
 
 | Cor | Hex | CMYK (%) | RGB |
 |---|---|---|---|
+| Preto | `#1E1F22` | 60 / 50 / 45 / 90 (fundo chapado, ver abaixo) | 30, 31, 34 |
 | Aroeira | `#734959` | 0 / 37 / 23 / 55 | 115, 73, 89 |
 | Rio | `#7BA1A6` | 26 / 3 / 0 / 35 | 123, 161, 166 |
 | Palha | `#D9BD8B` | 0 / 13 / 36 / 15 | 217, 189, 139 |
@@ -21,23 +22,23 @@ Os valores CMYK abaixo são **conversão matemática simples** a partir do hex. 
 
 ## Como pedir na gráfica
 1. Enviar o PDF de `aplicacoes/` com sangria de 3 mm (já embutida). Os PDFs estão em RGB: pedir que a gráfica converta, ou converter no Acrobat/Affinity com o perfil que ela indicar (comum: FOGRA39 para papel couchê).
-2. **Pedir prova impressa** (ou um cartão de teste) antes da tiragem. Conferir a Aroeira, que é a cor dominante: no CMYK tende a ficar mais fria ou mais escura que na tela.
-3. Fundo chapado em Aroeira cobre grande área: pedir laminação fosca ou verniz, e conferir se não marca dedo.
+2. **Pedir prova impressa** (ou um cartão de teste) antes da tiragem. Conferir o Preto do fundo e as quatro cores do símbolo, sobretudo o Rio, que tende a mudar no CMYK.
+3. Fundo preto chapado cobre grande área: pedir **preto calçado** (as quatro tintas; a receita da tabela é só partida, vale a da gráfica), laminação fosca, e conferir se não marca dedo nem descasca no corte. **Texto pequeno preto** do verso e do timbrado: só tinta preta, K 100, sem as outras.
 4. Papel sugerido: couchê fosco 300 g (cartão), offset 90 g (timbrado), ou papel off-white sem brilho para reforçar o tom artesanal. Papel texturizado muda a cor: provar.
 
 ## Peças em `aplicacoes/`
 | Peça | Tamanho final | Observação |
 |---|---|---|
-| `cartao-frente` | 90 x 50 mm | Aroeira chapada, logo negativo com barras |
-| `cartao-verso` | 90 x 50 mm | Argila Clara, texto em Aroeira, 3 linhas de borda a borda |
-| `papel-timbrado` | A4 | Logo positivo no topo, contato e linhas no rodapé |
-| `capa-proposta` | A4 | Aroeira chapada, campos de título, cliente e data |
+| `cartao-frente` | 90 x 50 mm | Preto chapado, símbolo com 30 mm e logo escrito |
+| `cartao-verso` | 90 x 50 mm | Papel sem tinta de fundo, texto preto, rasgos do símbolo saindo pela borda direita |
+| `papel-timbrado` | A4 | Símbolo e logo no topo, contato e 3 linhas no rodapé |
+| `capa-proposta` | A4 | Preto chapado, símbolo grande, título, cliente e data. Uso normal é em PDF, preenchida pelo script (ver `16`) |
 
 Cada peça tem SVG (editável, texto em curvas), PDF (RGB) e PNG (200 dpi, só conferência).
 
 ## Pendente antes de imprimir
-- Contatos definidos em 14/11/2026: WhatsApp (19) 99607-0150 e e-mail okatauaestudio@gmail.com (confirmado em 14/11/2026, Gmail é `.com`). O **site `okataua.com.br` segue como placeholder** até o domínio ser registrado. Para mudar, editar `CONTATO` em `tools/build_apps.py` e gerar de novo.
-- Cargo no cartão ("Direção criativa") é sugestão. Confirmar.
-- Texto da capa de proposta é de exemplo. Para uso real, editar no Affinity/Inkscape/Illustrator a partir do SVG, ou parametrizar o script.
+- Contatos definidos em 14/11/2026: WhatsApp (19) 99607-0150 e e-mail okatauaestudio@gmail.com (confirmado em 14/11/2026, Gmail é `.com`). O **site ficou fora das peças** até `okataua.com.br` ser registrado. Para incluir, preencher `site` em `CONTATO`, no `tools/build_apps.py`, e gerar de novo.
+- Cargo no cartão: "Direção criativa", aprovado em 24/12/2026.
+- Texto da capa em `aplicacoes/` é de exemplo. Para uso real, gerar pelo script, como explica `16`.
 - Tamanho de texto do cartão: contato em 2,9 mm de corpo (cerca de 8 pt). Não reduzir.
 - Prova impressa e escolha de papel.

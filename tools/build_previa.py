@@ -12,6 +12,8 @@ PECAS = [
                         ('ig-post-07-1', 'Post 7 · Como funciona, tela 1, 19/02'), ('ig-post-07-2', 'Post 7 · tela 2'),
                         ('ig-post-07-3', 'Post 7 · tela 3'), ('ig-post-07-4', 'Post 7 · tela 4'),
                         ('ig-post-09', 'Post 9 · Pergunta, 24/02')]),
+    ('Papelaria', [('../aplicacoes/cartao-frente', 'Cartão, frente'), ('../aplicacoes/cartao-verso', 'Cartão, verso'),
+                   ('../aplicacoes/papel-timbrado', 'Papel timbrado'), ('../aplicacoes/capa-proposta', 'Capa de proposta')]),
     ('Reservas', [('ig-post-extra-taua', 'Tauá'), ('ig-post-extra-mutirao', 'Mutirão'), ('ig-post-extra-ia', 'IA com direção humana'),
                   ('ia-post-pigmentos', 'Pigmentos (imagem feita com IA)'), ('ia-quadro-video-colcha', 'Quadro de vídeo (imagem feita com IA)')]),
 ]
@@ -27,11 +29,11 @@ for sec, itens in PECAS:
     for n, leg in itens:
         im = Image.open(os.path.join(PRJ, 'kit', n + '.png')).convert('RGB'); w, hh = im.size
         im.thumbnail((640, 640), Image.LANCZOS); b = io.BytesIO(); im.save(b, 'JPEG', quality=86)
-        h += ('<figure><div class="im"><img alt="%s" src="data:image/jpeg;base64,%s"></div><figcaption><b>%s</b><code>kit/%s.png · %d x %d</code></figcaption></figure>'
-              % (leg, base64.b64encode(b.getvalue()).decode(), leg, n, w, hh))
+        h += ('<figure><div class="im"><img alt="%s" src="data:image/jpeg;base64,%s"></div><figcaption><b>%s</b><code>%s.png · %d x %d</code></figcaption></figure>'
+              % (leg, base64.b64encode(b.getvalue()).decode(), leg, ('kit/' + n).replace('kit/../', ''), w, hh))
     h += '</div>'
 open(os.path.join(PRJ, '10_kit-previa.html'), 'w', encoding='utf-8').write(
     '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-    '<title>Oka Tauá: kit Google e Instagram</title><style>%s</style></head><body><main><h1>Kit Google e Instagram</h1>'
-    '<p>Miniaturas. Os arquivos em tamanho cheio estão em <b>kit/</b>. Os posts 3 a 6 e 8 usam foto real e não têm arte.</p>%s</main></body></html>' % (CSS, h))
+    '<title>Oka Tauá: kit e papelaria</title><style>%s</style></head><body><main><h1>Kit e papelaria</h1>'
+    '<p>Miniaturas. Os arquivos em tamanho cheio estão em <b>kit/</b>. Os posts 3 a 6 e 8 usam foto real e não têm arte. A papelaria aparece com a sangria de 3 mm.</p>%s</main></body></html>' % (CSS, h))
 print('previa', sum(len(i) for _, i in PECAS))
