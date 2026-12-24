@@ -1,6 +1,6 @@
 # Cores impressas e aplicações
 
-Versão 1, 14/11/2026. Complementa `08_sistema-de-marca.html`.
+Versão 1, 14/11/2026. Complementa `gemini/DESIGN.md`.
 
 ## Cores: RGB, hex e CMYK de partida
 

@@ -4,11 +4,11 @@ Estúdio criativo de Thomáz Firmo, em Mogi Guaçu-SP. Marca única para tudo o 
 
 > Uma ideia, várias linguagens, um projeto só seu.
 
-**Estado em 23/12/2026:** novo escopo decidido e textos aprovados. Logo v1 aprovado. Artes refeitas, à espera de aprovação. Nada publicado nem impresso. Anúncio em **01/02/2027**, meta de R$ 3.500 líquidos cheia em **março**.
+**Estado em 24/12/2026:** escopo, textos, marca, kit e papelaria aprovados. Nada publicado nem impresso. Anúncio em **01/02/2027**, meta de R$ 3.500 líquidos cheia em **março**.
 
 ## Comece por aqui
 1. `CONTEXT.md`: o que cada termo quer dizer.
-2. `01_estrategia-de-marca.md`, Revisão 3: todas as decisões vigentes.
+2. `01_estrategia-de-marca.md`: todas as decisões vigentes.
 3. `14_checklist-lancamento.md`: o que fazer agora.
 
 ## Marca em uma tela
@@ -24,28 +24,27 @@ Estúdio criativo de Thomáz Firmo, em Mogi Guaçu-SP. Marca única para tudo o 
 |---|---|---|
 | `CONTEXT.md` | Glossário | Vigente |
 | `docs/adr/` | Decisões estruturais | Vigente |
-| `01_estrategia-de-marca.md` | Estratégia. Vale a Revisão 3, o resto é histórico | Vigente |
+| `01_estrategia-de-marca.md` | Estratégia. Decisões vigentes | Vigente |
 | `05_memory-card-marca.md` | Critérios visuais. **Ler antes de qualquer peça nova** | Vigente |
-| `08_sistema-de-marca.html` | Folha do sistema v1 | Vigente |
-| `09_kit-textos-google-instagram.md` | Bio, ficha do Google, dados a unificar | Rascunho novo |
+| `09_kit-textos-google-instagram.md` | Bio, ficha do Google, dados a unificar | Aprovado |
 | `11_cores-impressas.md` | CMYK de partida e orientação para gráfica | Vigente |
-| `14_checklist-lancamento.md` | Plano até março de 2027 | Rascunho novo |
-| `15_catalogo-de-pacotes.md` | Guia de projetos: processo, preço, portas de entrada | Rascunho novo |
-| `16_modelo-de-proposta.md` | Proposta por projeto | Rascunho novo |
-| `17_roteiro-contador.md` | Perguntas sobre MEI e enquadramento | Rascunho novo |
-| `18_calendario-posts.md` | 9 posts a partir de 01/02/2027 | Rascunho novo |
-| `19_roteiro-abordagem.md` | Contato com antigos clientes, comércio e oficinas | Rascunho novo |
-| `logo/` | Logo escrito (`oka-taua-*`), nome construído para uso grande (`oka-taua-construido-*`), símbolo (`oka-simbolo-*`) e palavra (`oka-palavra-*`, fora de uso desde 24/12) em SVG. Os `quatia-*` e `garatuja-*` não são do estúdio | Vigente |
-| `kit/`, `aplicacoes/` | Artes de redes e papelaria | Com o símbolo desde 24/12/2026, prévia em `10` |
-| `artesania/` | Só o monograma TF continua em uso | Parcial |
-| `02`, `03`, `04`, `06`, `07`, `10` | Naming, moodboard, AR Board, prévia do kit | Histórico |
-| `historico/` | Documentos da antiga Artesania e kit anterior, em aroeira | Histórico |
-| `carometro/`, `quatia/`, `gemini/` | Projeto pessoal de educação e testes de imagem | Fora do estúdio |
+| `14_checklist-lancamento.md` | Plano até março de 2027 | Aprovado |
+| `15_catalogo-de-pacotes.md` | Guia de projetos: processo, preço, portas de entrada | Aprovado |
+| `16_modelo-de-proposta.md` | Proposta por projeto | Aprovado |
+| `17_roteiro-contador.md` | Perguntas sobre MEI e enquadramento | Aprovado |
+| `18_calendario-posts.md` | 9 posts a partir de 01/02/2027 | Aprovado |
+| `19_roteiro-abordagem.md` | Contato com antigos clientes, comércio e oficinas | Aprovado |
+| `10_kit-previa.html` | Prévia de todas as artes | Vigente |
+| `logo/` | Logo escrito (`oka-taua-*`), nome construído para uso grande (`oka-taua-construido-*`), símbolo (`oka-simbolo-*`) e monograma TF | Vigente |
+| `kit/`, `aplicacoes/` | Artes de redes e papelaria, aprovadas em 24/12/2026 | Vigente |
+| `gemini/` | Guia de estilo para gerar imagem (`DESIGN.md`, `diretrizes.txt`) | Vigente |
+| `docs/busca-inpi-2026-12-24.md` | Busca inicial de marca | Vigente |
+| `mercado-local/` | Relatório de nichos, 25 alvos e registro de contatos. **Só local** | Vigente |
 | `tools/` | Scripts que geram `logo/`, `kit/` e `aplicacoes/` | Vigente |
 
-Pesquisa do mercado local e os 25 alvos: `..\oka-estudio`.
+Arquivo da fase anterior (Virtual, Garatuja, Quatiá, Artesania, estudos): `..\virtual`. Não trabalhar lá.
 
-`CNPJ Virtual.pdf` e `propostas/` ficam só na máquina local.
+`CNPJ Virtual.pdf`, `propostas/` e `mercado-local/` ficam só na máquina local.
 
 ## Regras de uso
 - Mudança no logo vira v1.1 e exige motivo registrado em `05`.

@@ -9,7 +9,7 @@ Até 22/12/2026 a marca era uma casa com linhas separadas: Quatiá (educação) 
 
 ## Consequências
 
-- O kit da Artesania (`artesania/`, documentos `12` e `13`, hoje em `historico/`) deixa de valer como sistema visual. O monograma TF continua em uso.
+- O kit da Artesania (em `..\virtual\artesania`, com os documentos `12` e `13`) deixa de valer como sistema visual. O monograma TF continua em uso.
 - Os pacotes A e D saem do catálogo. O pilar Oka, definido como educação, passou a significar o que o estúdio constrói.
 - O estúdio não faz móveis planejados: marcenarias são clientes e parceiras.
-- Os textos comerciais foram reescritos em 23/12/2026. As artes em `kit/` e `aplicacoes/` que citam educação ainda não devem ser usadas.
+- Os textos comerciais foram reescritos em 23/12/2026. As artes em `kit/` e `aplicacoes/` foram refeitas em 24/12/2026.

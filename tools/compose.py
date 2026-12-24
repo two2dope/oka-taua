@@ -4,8 +4,8 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageEnhance
 ov, prj = sys.argv[1], sys.argv[2]
 kit = os.path.join(prj, 'kit')
-img_blocks = Image.open(os.path.join(prj, 'Gemini_Generated_Image_77d6hd77d6hd77d6.jpeg')).convert('RGB')
-img_taipa  = Image.open(os.path.join(prj, 'Gemini_Generated_Image_aljulvaljulvalju.jpeg')).convert('RGB')
+img_blocks = Image.open(os.path.join(kit, 'fonte', 'ia-blocos-argila.jpeg')).convert('RGB')
+img_taipa  = Image.open(os.path.join(kit, 'fonte', 'ia-taipa.jpeg')).convert('RGB')
 PRETO = (30, 31, 34)
 
 def overlay(name):

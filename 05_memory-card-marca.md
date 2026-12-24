@@ -4,12 +4,12 @@ Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: ma
 
 ## Fatos fixos (não repetir pergunta)
 - **Escopo de 23/12/2026 (vale sobre o resto):** Oka Tauá é a marca única, por Thomáz Firmo. Pilares: Oka (o que se constrói: madeira, 3D, objeto), Tauá (o que se vê: marca, artes, foto, vídeo), Mutirão (o jeito de trabalhar junto). Frase: "Uma ideia, várias linguagens, um projeto só seu." Ver `CONTEXT.md`.
-- **Logo escrito e tipografia não mudam.** Desde 24/12/2026 entram o símbolo construído e o Preto #1E1F22, fundo principal das redes. A marcenaria usa este sistema. Regras da Quatiá abaixo valem só para o projeto pessoal, em stand-by.
+- **Logo escrito e tipografia não mudam.** Desde 24/12/2026 entram o símbolo construído e o Preto #1E1F22, fundo principal das redes. A marcenaria usa este sistema.
 - Paleta oficial (hex no manifesto): Aroeira #734959, Rio #7BA1A6, Palha #D9BD8B, Ocre #BF8E63, Barro #A66151, Argila Clara #F2F2F2, Pedra Seca #A1978E, Mata #838973. Só a Aroeira tem contraste para texto pequeno.
 - **Mutirão mantido (13/11/2026)** como nome do 3º pilar. Origem tupi (*motyrõ*, trabalho em comum). Alternativas consideradas e descartadas: "collab" (anglicismo, contra o manifesto), "coletivo" (perde a ideia de ajuda mútua), variantes tupi regionais "ajuri" e "puxirão" (pouco conhecidas em Mogi Guaçu). Risco assumido: conotação de trabalho voluntário. Mitigação (atualizada em 23/12/2026): apresentar sempre como o jeito de trabalhar, "trabalho feito junto", e citar a origem ("do tupi, trabalho feito junto") em texto de marca.
 - Direção visual: **Mutirão** (blocos, tiras, colcha), base ancestral-terrosa, camada lúdica só na linha infantil.
 - Tipografia em teste: Fraunces (SOFT 100) para marca, DM Sans para apoio.
-- **Artesania absorvida (23/12/2026):** sem visual, perfil ou etiqueta próprios. O monograma TF continua como assinatura gravada nas peças (`artesania/monograma-tf-1cor-*.svg`), sem redesenho. Na mesma peça, o TF assina e o logo Oka Tauá identifica: nunca fundir os dois. O sistema antigo (preto duro, Archivo Black, sombra rígida) não se usa mais no estúdio.
+- **Artesania absorvida (23/12/2026):** sem visual, perfil ou etiqueta próprios. O monograma TF continua como assinatura gravada nas peças (`logo/monograma-tf-1cor-*.svg`), sem redesenho. Na mesma peça, o TF assina e o logo Oka Tauá identifica: nunca fundir os dois. O sistema antigo (preto duro, Archivo Black, sombra rígida) não se usa mais no estúdio.
 - Conceitos de logo descartados: arco das camadas (conceito 2) e impressão digital (conceito 3), por leitura visual indesejada.
 
 ## Critérios aprendidos
@@ -21,7 +21,6 @@ Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: ma
 - **Barras horizontais** de tamanhos diferentes como complemento ao lado/abaixo do nome (card 2).
 - **Descritor** em linha de apoio com barras pequenas (card 11, favorito).
 - Fundo escuro em aroeira com o wordmark claro tem potencial (card 9).
-- Linha Garatuja: boa para o pedagógico, **sem o traço em linha** sob a palavra (card 12).
 
 **Rejeitar quando:**
 - Parece infantil demais na marca-mãe (letras em blocos coloridos).
@@ -45,11 +44,10 @@ Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: ma
 - Layout: **alinhado à esquerda**. Centralizado com barras não funciona (cards 1, 2, 8 sem pegada).
 - Barras: **finas e curtas** (card 3: 6 px). Barras grossas ou muitas "destacam demais" (fita de retalhos, card 5, standby).
 - Negativo em aroeira com fita (card 9) gostou. Pedido do Thomáz: **fundir 3 + 9**.
-- Garatuja: itálico, sem traço, com barras pequenas e "por oka tauá" (card 11). Fonte reta **não** (card 12).
 - Gota: pequena em ocre sobre o "a" (card 3) serve. Maior em barro (6) e ponto final (7) são **fracos**.
 
 **Rejeitar:**
-- Barras centralizadas, "espaço criativo", gota grande, ponto final em ocre, garatuja em fonte reta.
+- Barras centralizadas, "espaço criativo", gota grande, ponto final em ocre.
 - Fundo em barro: "parece que fala algo", Thomáz não quis detalhar. Evitar até entender a leitura.
 
 **Falta:** "efeito UAU". Barras na largura do nome (card 4) gosto, mas sem impacto. Explorar escala, peso da tipografia, régua do descritor, banda cheia no pé e novo fundo.
@@ -61,7 +59,6 @@ Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: ma
 - **Primeira barra em verde (Mata)**: gostou na versão positiva.
 - **Nuance de tons nas barras** (card 3, translúcidas) gostou. Barras não devem competir com o nome.
 - **Linhas horizontais** (card 7, standby): adotar como **elemento do sistema visual**, não necessariamente no logo.
-- **Garatuja**: versão negativa aprovada (12), talvez com linhas do 7. Positiva (11) "fofinho", standby.
 - Tom da marca: **elegante, não chique**. Peso 400 (card 9) gostou, mas peso 500 ganha.
 
 **Rejeitar:**
@@ -77,7 +74,6 @@ Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: ma
 - **Negativo principal = card 5**: aroeira com **três linhas finas de borda a borda** em palha que esmaece. Card 4 (negativo com barras de palha) ficou standby, "gosto": pode ser a versão compacta.
 - **Positivo com linhas de borda a borda (card 6)**: "adorei". As linhas entram como sistema, também no positivo.
 - **Avatar = "oka"** (card 9). Pedido: **faltou o pingo (gota) no "a"**. Incluir a gota.
-- **Garatuja**: positiva com barras tonais (12) "simpático, gosto"; negativa com faixas (11) "gosto, mas sem o texto sendo sobreposto": **dar mais ar entre o texto e as faixas**.
 
 **Rejeitar:**
 - Verde que esmaece em positivo (card 1): "no roxo eu tinha gostado mais". Nuance de tom funciona no negativo em aroeira, não no positivo.
@@ -90,7 +86,7 @@ Documento curto e vivo. Cada rodada de AR Board atualiza este arquivo. Regra: ma
 - Texto nunca encosta nas faixas de borda: respeitar folga de pelo menos uma altura de descritor.
 
 ### v1 APROVADA (13/11/2026)
-Logo v1 em curvas (pasta `logo/`) e folha `08_sistema-de-marca.html` aprovados pelo Thomáz. Mudanças daqui em diante entram como v1.1 e precisam de motivo registrado.
+Logo v1 em curvas (pasta `logo/`) aprovado pelo Thomáz. Mudanças daqui em diante entram como v1.1 e precisam de motivo registrado.
 
 ### Símbolo construído, lote 1 (23/12/2026): 7 aprovados, 5 rejeitados, 5 standby
 Elemento novo ao lado do logo v1, que não muda. Conceito: rasgo reto (industrial) contra célula Voronoi (orgânico), com preto #1E1F22.
@@ -133,15 +129,9 @@ Elemento novo ao lado do logo v1, que não muda. Conceito: rasgo reto (industria
 3. Testar a versão sobre preto ao lado da versão clara.
 4. Todo card novo traz o "por quê" da variação, para facilitar o comentário.
 
-### Geração de imagem com IA (teste de 15/11/2026, ver `gemini/resultados.md`)
+### Geração de imagem com IA (teste de 15/11/2026)
 - Gemini com estilo salvo rendeu melhor que o Stitch. Referências com logo e texto pioraram o Stitch.
 - **Logo, título e contatos entram sempre em arquivo, por cima.** O modelo refaz o logo centralizado e com barras erradas.
 - Foto com tecido ou kraft traz 3 terrosas juntas: aceitável em foto, não em peça gráfica.
 - Texto de marca gerado em HTML vem com afirmação inventada ("edição limitada"): revisar tudo.
 - Imagens do Stitch saem pequenas (até 1376 px): só rascunho, não impressão.
-
-## Renomeação da linha (16/11/2026)
-
-Garatuja virou **Quatiá** (conflito no INPI, classe 16). Os cards acima, aprovados com a palavra Garatuja, valem para as decisões de **forma** (itálico, sem traço sob a palavra, barras pequenas, "por oka tauá", negativo com linhas e ar entre texto e faixas). A palavra foi redesenhada em curvas: logo **Quatiá v1.1**, aprovado em 16/11/2026 (motivo: troca de nome por anterioridade no INPI). O acento do "á" virou uma **semente** (gota inclinada 9° à direita, 22% do corpo da letra, deslocada 0,68 da largura do "a"), alusão ao quati que dispersa sementes. Mata no positivo, Palha no negativo. Arquivos: `logo/quatia-positivo.svg` e `logo/quatia-negativo.svg`. Mascote quati: **pode** ser gerado com IA (Nano Banana, Gemini ou Flow; decisão do Thomáz, 16/11/2026), com revisão humana e legenda "feito com IA". O **logo** continua só em arquivo, nunca gerado.
-
-Versões e tamanho mínimo do logo Quatiá: `quatia/logo-versoes-e-tamanho-minimo.md`.

@@ -20,7 +20,6 @@ def load(name, axes):
     return instancer.instantiateVariableFont(f, axes, inplace=False)
 
 FR = load('Fraunces-roman.ttf', {'wght': 500, 'opsz': 144, 'SOFT': 100, 'WONK': 0})
-FI = load('Fraunces-italic.ttf', {'wght': 500, 'opsz': 144, 'SOFT': 100, 'WONK': 0})
 DM = load('DMSans-roman.ttf', {'wght': 500, 'opsz': 14})
 
 def fmt(v):
@@ -70,7 +69,7 @@ class Face:
         self.gs[self.gname(ch)].draw(bp)
         return bp.bounds[3] * size / self.upm
 
-FRf, FIf, DMf = Face(FR), Face(FI), Face(DM)
+FRf, DMf = Face(FR), Face(DM)
 
 def wordmark(x, y, size, fill, drop, k=0.075, text='oka taua'):
     d, info = FRf.path(text, x, y, size)
@@ -135,81 +134,6 @@ w, _ = wordmark(30, 88, 72, C['branco'], C['branco'])
 body = (w + desc(34, 114, 'ESTÚDIO CRIATIVO', C['branco'], 12) +
         bar(34, 128, 40, 6, C['branco']) + bar(78, 128, 70, 6, C['branco'], 0.6) + bar(152, 128, 24, 6, C['branco'], 0.3))
 files['oka-taua-mono-branco.svg'] = svg(360, 170, body, 'Oka Tauá, estúdio criativo', 'Versão monocromática branca, para fundos escuros ou fotos')
-
-# --- avatar "oka" com gota
-size = 52
-wd = FRf.width('oka', size)
-x0 = 50 - wd / 2
-d, info = FRf.path('oka', x0, 66, size)
-ch, cx0, adv = info[-1]
-top = 66 - FRf.asc * size / FRf.upm
-cy = top + 0.22 * (FRf.asc + FRf.desc) * size / FRf.upm
-body = ('<circle cx="50" cy="50" r="50" fill="%s"/><path fill="%s" d="%s"/><circle cx="%s" cy="%s" r="%s" fill="%s"/>'
-        % (C['aro'], C['arg'], d, fmt(cx0 + adv * 0.52), fmt(cy), fmt(size * 0.085), C['palha']))
-files['oka-taua-avatar.svg'] = svg(100, 100, body, 'Oka Tauá, avatar', 'Avatar circular com "oka" e a gota de pigmento')
-
-# --- Garatuja positiva (lote 4, card 12)
-d, _ = FIf.path('garatuja', 30, 84, 68)
-body = ('<path fill="%s" d="%s"/>' % (C['barro'], d) + desc(34, 118, 'MATERIAL PEDAGÓGICO', C['aro'], 11) +
-        bar(34, 130, 40, 6, C['barro']) + bar(78, 130, 56, 6, C['barro'], 0.6) + bar(138, 130, 16, 6, C['barro'], 0.3) +
-        '<path fill="%s" d="%s"/>' % (C['aro'], DMf.path('por oka tauá', 34, 158, 12)[0]))
-files['garatuja-positivo.svg'] = svg(360, 170, body, 'Garatuja, por Oka Tauá', 'Linha de educação e infância, versão positiva')
-
-# --- Garatuja negativa, com mais ar entre texto e faixas
-d, _ = FIf.path('garatuja', 30, 66, 68)
-body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + desc(34, 98, 'MATERIAL PEDAGÓGICO', C['palha'], 11) +
-        '<path fill="%s" d="%s"/>' % (C['palha'], DMf.path('por oka tauá', 34, 120, 12)[0]) +
-        line(144, 2.5, C['palha']) + line(153, 2.5, C['palha'], 0.6) + line(162, 2.5, C['palha'], 0.3))
-files['garatuja-negativo.svg'] = svg(360, 170, body, 'Garatuja, por Oka Tauá', 'Linha de educação e infância, versão negativa, com folga para as faixas', bg=C['aro'])
-
-# --- Quatiá v1.1 (16/11/2026): troca de nome por anterioridade no INPI; semente no lugar do acento (escolha do Thomáz)
-def semente(cx, by, h, fill):
-    """Semente: gota inclinada, no ritmo da gota do logo Oka Tauá. Base em (cx, by), altura h."""
-    r = 0.30 * h
-    d = ('M%s %sC%s %s %s %s %s %sC%s %s %s %s %s %sZ' % (fmt(cx + 0.30 * h), fmt(by - 1.02 * h),
-         fmt(cx - 0.18 * h), fmt(by - 0.78 * h), fmt(cx - 0.34 * h), fmt(by - 0.34 * h), fmt(cx - 0.05 * h), fmt(by - 0.02 * h),
-         fmt(cx + 0.20 * h), fmt(by + 0.14 * h), fmt(cx + 0.62 * h), fmt(by - 0.44 * h), fmt(cx + 0.30 * h), fmt(by - 1.02 * h)))
-    # 16/11/2026: Thomáz pediu a semente menor e um pouco mais inclinada à direita (giro de 9 graus no sentido horário, em torno da base)
-    return '<path fill="%s" d="%s" transform="rotate(9 %s %s)"/>' % (fill, d, fmt(cx), fmt(by))
-
-def quatia(variant, negative):
-    size = 68
-    y = 66 if negative else 84
-    d, info = FIf.path('quatia', 30, y, size)
-    ch, cx0, adv = info[-1]
-    xh = FIf.xheight_top('a', size)
-    cx = cx0 + adv * 0.68  # 16/11/2026: semente um pouco mais à direita do "a" (antes 0.60)
-    by = y - xh - 7
-    h = 0.22 * size
-    mk = semente
-    if negative:
-        body = ('<path fill="%s" d="%s"/>' % (C['arg'], d) + mk(cx, by, h, C['palha']) + desc(34, 98, 'MATERIAL PEDAGÓGICO', C['palha'], 11) +
-                '<path fill="%s" d="%s"/>' % (C['palha'], DMf.path('por oka tauá', 34, 120, 12)[0]) +
-                line(144, 2.5, C['palha']) + line(153, 2.5, C['palha'], 0.6) + line(162, 2.5, C['palha'], 0.3))
-        return svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão negativa, com %s no lugar do acento' % variant, bg=C['aro'])
-    body = ('<path fill="%s" d="%s"/>' % (C['barro'], d) + mk(cx, by, h, C['mata']) + desc(34, 118, 'MATERIAL PEDAGÓGICO', C['aro'], 11) +
-            bar(34, 130, 40, 6, C['barro']) + bar(78, 130, 56, 6, C['barro'], 0.6) + bar(138, 130, 16, 6, C['barro'], 0.3) +
-            '<path fill="%s" d="%s"/>' % (C['aro'], DMf.path('por oka tauá', 34, 158, 12)[0]))
-    return svg(360, 170, body, 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão positiva, com %s no lugar do acento' % variant)
-
-files['quatia-positivo.svg'] = quatia('semente', False)
-files['quatia-negativo.svg'] = quatia('semente', True)
-
-def quatia_mono(c):
-    """Quatiá em uma cor só (carimbo, gravação, impressão em preto, fundo de foto). Mesma geometria do positivo."""
-    size = 68
-    y = 84
-    d, info = FIf.path('quatia', 30, y, size)
-    ch, cx0, adv = info[-1]
-    xh = FIf.xheight_top('a', size)
-    cx = cx0 + adv * 0.68
-    by = y - xh - 7
-    return ('<path fill="%s" d="%s"/>' % (c, d) + semente(cx, by, 0.22 * size, c) + desc(34, 118, 'MATERIAL PEDAGÓGICO', c, 11) +
-            bar(34, 130, 40, 6, c) + bar(78, 130, 56, 6, c, 0.6) + bar(138, 130, 16, 6, c, 0.3) +
-            '<path fill="%s" d="%s"/>' % (c, DMf.path('por oka tauá', 34, 158, 12)[0]))
-
-files['quatia-mono-aroeira.svg'] = svg(360, 170, quatia_mono(C['aro']), 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão monocromática em aroeira')
-files['quatia-mono-branco.svg'] = svg(360, 170, quatia_mono(C['branco']), 'Quatiá, por Oka Tauá', 'Linha de educação e infância, versão monocromática branca, para fundos escuros ou fotos')
 
 for name, content in files.items():
     open(os.path.join(OUT, name), 'w', encoding='utf-8').write(content)

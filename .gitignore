@@ -11,6 +11,8 @@ __pycache__/
 Thumbs.db
 .DS_Store
 
-# Imagens de teste do Gemini/Stitch (46 MB), só locais
-gemini/teste/*
-!gemini/teste/.gitkeep
+# Dados de cliente: nunca no git (regra comercial)
+propostas/
+
+# Pesquisa com empresas reais e registro de contatos: só local
+mercado-local/

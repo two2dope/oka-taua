@@ -18,7 +18,7 @@ Versão 1.0, 23/12/2026. Contatos a partir de 11/01/2027, antes do anúncio púb
 
 São 18 conversas em 4 semanas, em 2 meios períodos por semana, ou 2 a 3 visitas por saída.
 
-Oficinas de prioridade A: Casa Nova, Ferri, Novo Estilo, JS Ambientes, MR2, ACarlos, Mascote e Mil Maq. Endereços, hipóteses e primeira pergunta de cada uma em `..\oka-estudio\alvos-25-e-roteiro-entrevista.md`. Confirmar se já voltaram do recesso.
+Oficinas de prioridade A: Casa Nova, Ferri, Novo Estilo, JS Ambientes, MR2, ACarlos, Mascote e Mil Maq. Endereços, hipóteses e primeira pergunta de cada uma em `mercado-local/alvos-25-e-roteiro-entrevista.md`. Confirmar se já voltaram do recesso.
 
 ## Cuidados
 - Mensagem só para quem tem relação ou número comercial público. Uma a uma, nunca em massa.
@@ -51,7 +51,7 @@ Crio peças e imagens sob medida para comércio: display, objeto, marca, foto e 
 Olá, sou o Thomáz, do Oka Tauá, de Mogi Guaçu. Faço gabaritos e dispositivos de bancada sob medida, testados na oficina do cliente. Posso passar aí 10 minutos esta semana para entender onde vocês perdem tempo com gabarito improvisado? Sem compromisso.
 ```
 
-As perguntas de descoberta, a ficha e a nota do contato (0 a 10) estão no roteiro de `..\oka-estudio`. Dois ajustes nele:
+As perguntas de descoberta, a ficha e a nota do contato (0 a 10) estão em `mercado-local/alvos-25-e-roteiro-entrevista.md`. Dois ajustes nele:
 - Apresentar-se como **Oka Tauá**.
 - Trocar a faixa de R$ 500 a 1.500 por **R$ 650 a 1.500**, por causa do mínimo.
 
@@ -86,7 +86,7 @@ Fechar sempre com data: "Mando a proposta até [dia]. Te ligo na [dia] para ver 
 | "Usa IA?" | "Como ferramenta, e aviso na proposta. Direção e revisão são minhas." |
 
 ## 7. Registro
-Oficinas em `..\oka-estudio\tracker-25-alvos.csv`. Antigos clientes em planilha local, fora do git, com: data, nome, local, problema, próximo passo, data do próximo passo.
+Oficinas em `mercado-local/tracker-25-alvos.csv`. Antigos clientes em planilha local, fora do git, com: data, nome, local, problema, próximo passo, data do próximo passo.
 
 **Revisão toda sexta:** contatos, conversas, propostas, fechamentos. Ajustar a mensagem que menos rendeu.
 
