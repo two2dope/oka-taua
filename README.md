@@ -35,7 +35,7 @@ Estúdio criativo de Thomáz Firmo, em Mogi Guaçu-SP. Marca única para tudo o 
 | `17_roteiro-contador.md` | Perguntas sobre MEI e enquadramento | Rascunho novo |
 | `18_calendario-posts.md` | 9 posts a partir de 01/02/2027 | Rascunho novo |
 | `19_roteiro-abordagem.md` | Contato com antigos clientes, comércio e oficinas | Rascunho novo |
-| `logo/` | Logo escrito (`oka-taua-*`), símbolo (`oka-simbolo-*`) e palavra (`oka-palavra-*`) em SVG. Os `quatia-*` e `garatuja-*` não são do estúdio | Vigente |
+| `logo/` | Logo escrito (`oka-taua-*`), nome construído para uso grande (`oka-taua-construido-*`), símbolo (`oka-simbolo-*`) e palavra (`oka-palavra-*`, fora de uso desde 24/12) em SVG. Os `quatia-*` e `garatuja-*` não são do estúdio | Vigente |
 | `kit/`, `aplicacoes/` | Artes de redes e papelaria | Com o símbolo desde 24/12/2026, prévia em `10` |
 | `artesania/` | Só o monograma TF continua em uso | Parcial |
 | `02`, `03`, `04`, `06`, `07`, `10` | Naming, moodboard, AR Board, prévia do kit | Histórico |

@@ -62,7 +62,7 @@ def svg(W, H, bg, body):
 # --- símbolo construído (formas em tools/simbolo/, aprovado em 24/12/2026)
 SB = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'simbolo')
 MONO = json.load(open(os.path.join(SB, 'formas_mono.json')))
-PAL = json.load(open(os.path.join(SB, 'formas_palavra.json')))
+NOME = json.load(open(os.path.join(SB, 'formas_nome.json')))
 # papéis: rasgo, cheio, célula, ponto
 K1 = dict(fundo=C['preto'], esq=C['palha'], k=C['arg'], cel=C['rio'], gota=C['barro'], apagado='#33363B')
 K9 = dict(fundo=C['arg'], esq=C['barro'], k=C['preto'], cel=C['rio'], gota=C['palha'], apagado='#DEDBD6')
@@ -79,12 +79,12 @@ def simbolo(cx, cy, diam, cor=K1, acesas=PARTES, vazada=None):
             g += '<path d="%s" fill="%s"/>' % (d, cor[n] if n in acesas else cor['apagado'])
     return '<g fill-rule="evenodd" transform="translate(%s %s) scale(%.5f) translate(-500.5 -500)">%s</g>' % (fmt(cx), fmt(cy), s, g)
 
-def palavra(x, base, larg, cor=K1):
-    """Palavra "oka" com o "o" dividido; x é a borda esquerda e base é a linha de base."""
-    s = larg / 926.0
-    g = ''.join('<path d="%s" fill="%s"/>' % (''.join(PAL[n]), cor[p]) for n, p in
-                (('o_esq', 'esq'), ('o_dir', 'cel'), ('k_sol', 'k'), ('a_sol', 'k'), ('gota', 'gota')))
-    return '<g fill-rule="evenodd" transform="translate(%s %s) scale(%.5f) translate(-46 -640)">%s</g>' % (fmt(x), fmt(base), s, g)
+def nome(x, base, larg, cor=K1):
+    """Nome construído "oka tauá": "o" em rasgo, último "a" em célula. x é a borda esquerda; base, a linha de base."""
+    s = larg / 2183.9
+    g = ''.join('<path d="%s" fill="%s"/>' % (''.join(NOME[n]), cor[p]) for n, p in
+                (('o_lou', 'esq'), ('k_sol', 'k'), ('a_sol', 'k'), ('t_sol', 'k'), ('a1_sol', 'k'), ('u_sol', 'k'), ('a_vor', 'cel'), ('gota', 'gota')))
+    return '<g fill-rule="evenodd" transform="translate(%s %s) scale(%.5f) translate(-45.6 -640)">%s</g>' % (fmt(x), fmt(base), s, g)
 
 def assina(x, y, size, cor=K1, anchor='start'):
     return wordmark(x, y, size, cor['k'], C['palha'] if cor is K1 else C['barro'], anchor=anchor)[0]
@@ -117,11 +117,11 @@ files['ig-destaque-contato'] = cover('contato', 'PEÇA UMA PROPOSTA', ('gota',))
 # --- posts 1080x1350
 W, H = 1080, 1350
 # 01 apresentação
-p1, _, _ = txt(DM4, 'Uma ideia, várias linguagens,', 84, 800, 62, C['arg'])
-p2, _, _ = txt(DM4, 'um projeto só seu.', 84, 882, 62, C['arg'])
+p1, _, _ = txt(DM4, 'Uma ideia, várias linguagens,', 82, 706, 68, C['arg'])
+p2, _, _ = txt(DM4, 'um projeto só seu.', 82, 796, 68, C['arg'])
 sig, _, _ = txt(DM, 'POR THOMÁZ FIRMO · MOGI GUAÇU', 84, 1254, 26, C['palha'], 7)
 est, _, _ = txt(DM, 'ESTÚDIO CRIATIVO', 84, 1206, 26, C['palha'], 7)
-files['ig-post-01'] = svg(W, H, K1['fundo'], palavra(80, 590, 920) + p1 + p2 + assina(80, 1150, 92) + est + sig)
+files['ig-post-01'] = svg(W, H, K1['fundo'], nome(80, 540, 920) + p1 + p2 + est + sig)
 
 # 02 os três nomes
 body, _, _ = txt(DM, 'TRÊS NOMES, UM ESTÚDIO', 84, 130, 28, C['preto'], 9)

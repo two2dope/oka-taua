@@ -41,7 +41,7 @@ Documento vivo. Origem: sessão de entrevista (grilling) de 13/11/2026. Itens ma
 
 - **Motivo:** busca no INPI (16/11/2026) achou **Garatuja** com registro vigente na classe 16 (nº 935514805, Pingue-Pongue Edições e Brinquedos Pedagógicos LTDA, depositada em 23/07/2024), a mesma do material pedagógico impresso. Risco alto para o pacote A.
 - **Nome novo:** **Quatiá** (tupi *kûatiá*, riscar, pintar, desenhar; origem de *quatiara*, "o que é riscado"). Mantém a ideia do primeiro rabisco. A grafia vence Koatiá por soar natural e por casar com o **quati**, mascote pretendido: dispersor de sementes que ajuda a regenerar a floresta, como o conhecimento plantado nas crianças.
-- **INPI:** Quatiá sem registro em nenhuma classe pesquisada (relato do Thomáz, 16/11/2026). Oka Tauá livre. Registrar o resultado da busca com a data.
+- **INPI:** Quatiá sem registro em nenhuma classe pesquisada (relato do Thomáz, 16/11/2026). Oka Tauá sem processo encontrado na busca de 24/12/2026, mas "Oka" e "Tauá" separados têm registros de terceiros: ver `docs/busca-inpi-2026-12-24.md`.
 - **[Não verificado]** etimologia: conferir em dicionário tupi (Navarro) antes de citar em material impresso.
 - **Feito em 16/11/2026:** logo Quatiá v1.1 aprovado (semente no lugar do acento, 22% do corpo, 9° à direita) e artes refeitas (`kit/ig-post-03`, `kit/ig-destaque-quatia`, `aplicacoes/capa-quatia`).
 - **Pendências:** mascote quati (pode usar IA, ver `05`) e sua versão final; checar `@quatia`, `quatia.com.br` e variações (Coatiá, Koatiá, Quatiara).
@@ -245,7 +245,7 @@ Em aberto:
 - O contador aceita a lista de CNAEs? Qual o impacto em imposto?
 - Os sistemas escolares têm demo pronta para mostrar?
 - Nome fantasia no CNPJ vai ser "Oka Tauá Estúdio Criativo"?
-- @okataua está livre no Instagram? Busca de anterioridade no INPI (gratuita) ainda não feita.
+- @okataua está livre no Instagram? Busca inicial no INPI feita em 24/12/2026 (`docs/busca-inpi-2026-12-24.md`); falta avaliação profissional.
 - Renomear a ficha Google afeta o selo Street View Trusted?
 - Cores impressas (CMYK/Pantone) e aplicações (cartão, papel timbrado, proposta, capa de apostila Garatuja): próxima etapa.
 - Identidade da linha Artesania (marcenaria): revisar a tagline em `..\monograma\design.md`.

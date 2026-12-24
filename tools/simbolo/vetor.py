@@ -1,5 +1,5 @@
-"""Marca Oka em curvas. Gera formas.json: {nome: [caminho SVG por parte]}. Uso: vetor.py mono|palavra"""
-import sys, json, math
+"""Marca Oka em curvas. Gera formas.json: {nome: [caminho SVG por parte]}. Uso: vetor.py mono|palavra|nome (nome depende de formas_palavra.json)"""
+import sys, json, math, re
 from build123d import Face, Edge, Wire, Vector, Vertex
 from OCP.BRepAdaptor import BRepAdaptor_Curve
 from OCP.gp import gp_Pnt, gp_Vec
@@ -104,6 +104,13 @@ def voronoi(fs, S, gap):
 def faixa(x1, y1, x2, y2, h, L=900):
     d = math.dist((x1, y1), (x2, y2)); ux, uy = (x2-x1)/d, (y2-y1)/d; a, b = (x1, y1), (x1+ux*L, y1+uy*L)
     return poli([(a[0]-uy*h, a[1]+ux*h), (b[0]-uy*h, b[1]+ux*h), (b[0]+uy*h, b[1]-ux*h), (a[0]+uy*h, a[1]-ux*h)])
+def move(ds, dx):
+    """Desloca na horizontal caminhos que só usam M, L, C e Z absolutos."""
+    def um(d):
+        i = [0]
+        def n(m): v = float(m.group())+(0 if i[0] % 2 else dx); i[0] += 1; return '%.2f' % v
+        return re.sub(r'-?\d+\.?\d*', n, d)
+    return [um(d) for d in ds]
 if __name__ == '__main__' and sys.argv[1] == 'mono':
     s = 1560/U; w = contorno('o', 0, 0, s)[0]; b = w.bounding_box(); disco = Face(contorno('o', 500-(b.min.X+b.max.X)/2, 500-(b.min.Y+b.max.Y)/2, s)[0])
     b = disco.bounding_box(); y0, y1, G, c = b.min.Y, b.max.Y, 11, 500; e = c-G; xs = c+G+46
@@ -115,6 +122,16 @@ if __name__ == '__main__' and sys.argv[1] == 'mono':
     vz = corta(cruza(disco, ret(xs, 0, 1000, 1000)), *K(22)); vz.sort(key=lambda f: f.center().Y); print('vaos', len(vz), [round(f.area) for f in vz])
     J = json.load(open('sem2.json')); cel = macia(voronoi(vz[:-1], J['cel'], 18), 9); gota = macia(vz[-1:], 9)
     F = dict(esq=esq, k=k, cel=cel, gota=gota)
+elif sys.argv[1] == 'nome':
+    # "oka tauá": o em rasgo, último a em célula. Reusa a palavra aprovada; só t e u vêm da fonte.
+    s = 590/U; W = json.load(open('formas_palavra.json')); XS = json.load(open('sem.json'))['XS']
+    def lados(ch, x): b = [f.bounding_box() for f in glifo(ch, x, 640, s)]; return min(q.min.X for q in b), max(q.max.X for q in b)
+    folga = lados('a', XS[2])[0]-lados('k', XS[1])[1]; fim = lados('a', XS[2])[1]; X = []
+    for ch, g in (('t', 118), ('a', folga+4), ('u', folga+6), ('a', folga+6)):
+        X.append(fim+g-lados(ch, 0)[0]); fim = lados(ch, X[-1])[1]
+    d1_, d2_ = X[1]-XS[2], X[3]-XS[2]; print('x de', round(lados('o', XS[0])[0], 1), 'a', round(fim, 1))
+    F = dict(o_lou=W['o_lou'], k_sol=W['k_sol'], a_sol=W['a_sol'], t_sol=glifo('t', X[0], 640, s), a1_sol=move(W['a_sol'], d1_),
+             u_sol=glifo('u', X[2], 640, s), a_vor=move(W['a_vor'], d2_), gota=move(W['gota'], d2_))
 else:
     s = 590/U; J = json.load(open('sem.json')); X = J['XS']; o, k, a = [glifo(ch, x, 640, s) for ch, x in zip('oka', X)]
     b = o[0].bounding_box(); c = (b.min.X+b.max.X)/2; y0, y1 = b.min.Y, b.max.Y
@@ -122,5 +139,5 @@ else:
     SA = [(722, 458), (772, 392), (882, 396), (874, 456), (884, 512), (882, 606), (768, 516), (694, 552), (708, 636), (766, 640)]
     F = dict(o_lou=macia(ripas(o, 7, .68, y0, y1), 5), o_esq=macia(ripas(cruza(o, ret(0, 0, c-5, 1000)), 7, .68, y0, y1), 5),
              o_dir=macia(voronoi(cruza(o, ret(c+5, 0, 1000, 1000)), J['o'], 10), 5), k_sol=k, a_sol=a, a_vor=macia(voronoi(a, SA, 14), 4), gota=[elipse(J['gx'], 640-590*.655, 38, 38)])
-F = {n: [caminho(f) for f in v] for n, v in F.items()}
+F = {n: [f if isinstance(f, str) else caminho(f) for f in v] for n, v in F.items()}
 json.dump(F, open('formas_%s.json' % sys.argv[1], 'w')); print({n: len(v) for n, v in F.items()})

@@ -116,6 +116,11 @@ Elemento novo ao lado do logo v1, que não muda. Conceito: rasgo reto (industria
 - Aroeira funciona como coadjuvante, não como fundo cheio.
 - As ripas lembram camada de filamento: leitura bem-vinda.
 
+### Nome inteiro construído (24/12/2026): N2 aprovada
+- "oka tauá" em uma linha, com o "o" em rasgo e o último "a" em célula. Oka é rasgo, Tauá é célula. O ponto do símbolo vira o acento do "á".
+- **Substitui a palavra "oka" sozinha** no uso grande, por causa da busca no INPI (`docs/busca-inpi-2026-12-24.md`). Arquivos: `logo/oka-taua-construido-*`.
+- Uso pequeno (abaixo de 150 px de largura): logo escrito v1, sem trama. O símbolo fica no perfil e nos destaques, com o nome por perto.
+
 ### No kit (24/12/2026)
 - Cada parte do símbolo tem sentido: rasgo = Oka, célula = Tauá, inteiro = Mutirão. Nas capas, a parte do assunto acende e o resto apaga. No carrossel, o símbolo se completa. Na pergunta, falta uma parte.
 - **Imagem precisa dos dois mundos.** Ressalva do Thomáz em 24/12: só textura orgânica (terra, tecido, pigmento) não basta. Incluir bancada (madeira usada, metal, paquímetro) e laboratório (malha, caminho de impressão, fatiador). Usar foto e arquivo reais antes de IA.

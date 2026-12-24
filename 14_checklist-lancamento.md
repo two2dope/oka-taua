@@ -19,7 +19,8 @@ Contador define o que pode ser faturado → projeto pago. Vitrine pronta → vis
 - [x] **[C]** Papelaria refeita com o símbolo.
 - [x] **[T]** Papelaria aprovada em 24/12.
 - [ ] **[T]** Pedir prova à gráfica antes de imprimir o cartão.
-- [ ] **[T]** Pesquisar marca parecida no INPI antes de gravar o símbolo em peça.
+- [x] Busca inicial por nome no INPI (24/12), em `docs/busca-inpi-2026-12-24.md`.
+- [ ] **[T]** Levar a busca a um profissional de marcas antes de gravar o símbolo em peça ou pagar gráfica. Até lá, "oka" e o símbolo só aparecem junto de "oka tauá".
 - [ ] **[T]** Imprimir um cupom do símbolo em 3D, com 30 mm, e conferir os vãos.
 - [x] **[T]** Artes aprovadas em 24/12, ver `10_kit-previa.html`.
 
