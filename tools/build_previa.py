@@ -14,7 +14,8 @@ PECAS = [
                         ('ig-post-09', 'Post 9 · Pergunta, 24/02')]),
     ('Papelaria', [('../aplicacoes/cartao-frente', 'Cartão, frente'), ('../aplicacoes/cartao-verso', 'Cartão, verso'),
                    ('../aplicacoes/papel-timbrado', 'Papel timbrado'), ('../aplicacoes/capa-proposta', 'Capa de proposta')]),
-    ('Reservas', [('ig-post-extra-taua', 'Tauá'), ('ig-post-extra-mutirao', 'Mutirão'), ('ig-post-extra-ia', 'IA com direção humana'),
+    ('Reservas', [('ig-post-extra-oka', 'Oka (foto real)'), ('ig-post-extra-bancada', 'Bancada (foto real)'), ('ig-post-extra-laboratorio', 'Laboratório (caminho de impressão real)'),
+                  ('quadro-video-bancada', 'Quadro de vídeo, bancada (foto real)'), ('ig-post-extra-taua', 'Tauá (imagem feita com IA)'), ('ig-post-extra-mutirao', 'Mutirão (imagem feita com IA)'), ('ig-post-extra-ia', 'IA com direção humana'),
                   ('ia-post-pigmentos', 'Pigmentos (imagem feita com IA)'), ('ia-quadro-video-colcha', 'Quadro de vídeo (imagem feita com IA)')]),
 ]
 CSS = '''*{box-sizing:border-box}body{margin:0;background:#F2F2F2;color:#2b1f24;font-family:"DM Sans",system-ui,sans-serif}

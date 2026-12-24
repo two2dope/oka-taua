@@ -117,6 +117,7 @@ Responder no mesmo dia e anotar no registro de `19`.
 - **R2 · Jig de tupia:** o gabarito em uso na bancada, depois de testado.
 - **R3 · Caso de cliente:** só com autorização por escrito.
 - **R4 · Com arte pronta:** `kit/ig-post-extra-taua.png`, `ig-post-extra-mutirao.png` e `ig-post-extra-ia.png`. As duas primeiras usam imagem feita com IA: avisar na legenda.
+- **R5 · Bancada e laboratório:** `ig-post-extra-oka.png`, `ig-post-extra-bancada.png` e `ig-post-extra-laboratorio.png`. As fotos são reais. A do laboratório é o caminho de impressão dos painéis da Okabox Kora: dizer que é projeto, enquanto a peça não estiver pronta. Para vídeo: `quadro-video-bancada.png`.
 
 ## O que produzir
 | Item | Quem | Até |

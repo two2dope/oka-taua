@@ -11,6 +11,7 @@ Formato livre, mais recente em cima. Datas em 2026.
 - Corrigido: as notas diziam que o CNPJ não é MEI. O contador trata como MEI.
 - Artes refeitas: posts 1 e 2, destaques, extras e quadro de vídeo. Novas: destaque "Projetos", carrossel `ig-post-07-1` a `4` e `ig-post-09`. Logo escrito não mudou.
 - **24/12:** símbolo construído (O, K e A no círculo) e palavra "oka" aprovados, em `logo/oka-simbolo-*` e `logo/oka-palavra-*`. Kit refeito em preto, com avatar, capa do Google, destaques, posts 1, 2, 7 e 9 e extras. O logo escrito v1 não mudou. O kit em aroeira ficou em `historico/kit-aroeira/`. Papelaria refeita: cartão, timbrado e capa de proposta. `tools/build_apps.py` passa a preencher a capa por cliente. Site saiu das peças até o domínio ser registrado.
+- Reservas de bancada e laboratório com foto e G-code reais (`kit/fonte/`, sem dados de local): `ig-post-extra-oka`, `-bancada`, `-laboratorio` e `quadro-video-bancada`.
 - Artes da Quatiá foram para `quatia/artes/`. O antigo `ig-post-04` virou `ig-post-extra-ia`.
 - `tools/build_previa.py` gera a prévia `10`. `gemini/DESIGN.md` e `diretrizes.txt` no novo escopo.
 

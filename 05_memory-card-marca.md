@@ -118,6 +118,7 @@ Elemento novo ao lado do logo v1, que não muda. Conceito: rasgo reto (industria
 
 ### No kit (24/12/2026)
 - Cada parte do símbolo tem sentido: rasgo = Oka, célula = Tauá, inteiro = Mutirão. Nas capas, a parte do assunto acende e o resto apaga. No carrossel, o símbolo se completa. Na pergunta, falta uma parte.
+- **Imagem precisa dos dois mundos.** Ressalva do Thomáz em 24/12: só textura orgânica (terra, tecido, pigmento) não basta. Incluir bancada (madeira usada, metal, paquímetro) e laboratório (malha, caminho de impressão, fatiador). Usar foto e arquivo reais antes de IA.
 - Sem linhas de borda nas peças pretas: as ripas do símbolo já fazem esse papel.
 - A regra de uma só cor terrosa por peça não vale para o símbolo, que tem cores fixas.
 

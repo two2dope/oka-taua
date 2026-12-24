@@ -89,6 +89,7 @@ Regras: **no máximo uma cor terrosa por peça**, fora as cores fixas do símbol
 ## Imagem e ilustração
 - Base **ancestral-terrosa**: argila, fibra, tecido de colcha, pigmento, mãos trabalhando, luz natural suave, textura de papel.
 - Linguagem do **Mutirão**: blocos, tiras e retalhos em composição calma, não em grade de quadrados coloridos.
+- **Equilíbrio obrigatório:** a cada imagem orgânica, uma de bancada ou laboratório. Bancada: madeira usada, metal, paquímetro, marca de tinta. Laboratório: malha, camada, caminho de impressão, peça eletrônica.
 - **Oficina** entra como matéria: veio da madeira, camadas da impressão 3D, ferramenta de mão, bancada. Peça que se apresenta como feita pelo estúdio pede foto real, nunca IA.
 - Fotos e ilustrações **sem texto embutido**. O nome e o logo são colocados depois, em arquivo.
 
