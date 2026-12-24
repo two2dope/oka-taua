@@ -2,6 +2,10 @@
 
 Formato livre, mais recente em cima. Datas em 2026.
 
+## [v2.2] 2026-12-24: página de entrada e vitrine
+- `site/index.html`: página de entrada em arquivo único. A abertura desenha o caminho de impressão real da Okabox Kora, com uma emenda que corre entre rasgo (Oka) e célula (Tauá). Com `noindex` até o anúncio.
+- README com capa, os três nomes, peças e paleta. Imagens em `docs/vitrine/`.
+
 ## [v2.1] 2026-12-24: pasta própria
 - A marca atual passa a viver em `02_design-marcas\oka-estudio`. `..\virtual` fica como arquivo, sem mudanças.
 - Saíram desta pasta: Quatiá, carômetro, kit da Artesania, kit em aroeira, AR Boards, naming, handoffs, estudos do símbolo e a palavra "oka" sozinha. Os caminhos citados nas entradas abaixo podem existir só no arquivo.
